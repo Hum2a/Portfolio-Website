@@ -15,9 +15,10 @@ const REDIRECT_HOSTS = new Set([
   'humza-butt.com',
   'www.humza-butt.com',
   'humza-butt.onrender.com',
-  'humza.website',
-  'www.humza.website',
 ]);
+
+/** Second domain: its apex serves the site; only its www redirects, to that apex. */
+const SECONDARY_HOST = 'humza.website';
 
 function isLocalDevHost(host: string): boolean {
   return (
@@ -53,10 +54,13 @@ function canonicalRedirect(request: Request): Response | null {
   if (host === CANONICAL_HOST || isLocalDevHost(host) || isStagingHost(host)) {
     return null;
   }
-  if (!REDIRECT_HOSTS.has(host) && !host.endsWith('.onrender.com')) return null;
+  const isSecondaryWww = host === `www.${SECONDARY_HOST}`;
+  if (!isSecondaryWww && !REDIRECT_HOSTS.has(host) && !host.endsWith('.onrender.com')) {
+    return null;
+  }
 
   url.protocol = 'https:';
-  url.hostname = CANONICAL_HOST;
+  url.hostname = isSecondaryWww ? SECONDARY_HOST : CANONICAL_HOST;
   url.port = '';
   return Response.redirect(url.toString(), 301);
 }

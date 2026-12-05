@@ -5,6 +5,15 @@
   "main": "worker/index.ts",
   // Keep dashboard plain-text vars across deploys (secrets are already preserved).
   "keep_vars": true,
+  // Every public hostname. Deploy creates the DNS record and certificate.
+  "routes": [
+    { "pattern": "humza-butt.space", "custom_domain": true },
+    { "pattern": "www.humza-butt.space", "custom_domain": true },
+    { "pattern": "humza.website", "custom_domain": true },
+    { "pattern": "www.humza.website", "custom_domain": true }
+  ],
+  // Declaring routes would otherwise switch the workers.dev URL off.
+  "workers_dev": true,
   "observability": {
     "enabled": true
   },
