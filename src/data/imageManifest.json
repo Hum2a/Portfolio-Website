@@ -1822,9 +1822,9 @@
     "webp": "/images/PngToSvg/hero.webp",
     "avif": "/images/PngToSvg/hero.avif",
     "blur": "/images/_blur/PngToSvg/hero.blur.webp",
-    "width": 1200,
-    "height": 675,
-    "dominantColor": "#081828"
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8e8"
   },
   "/images/PokemonBattleSimulator/detail.png": {
     "src": "/images/PokemonBattleSimulator/detail.png",
@@ -1852,6 +1852,24 @@
     "width": 1240,
     "height": 1200,
     "dominantColor": "#080818"
+  },
+  "/images/PokemonJs/detail.png": {
+    "src": "/images/PokemonJs/detail.png",
+    "webp": "/images/PokemonJs/detail.webp",
+    "avif": "/images/PokemonJs/detail.avif",
+    "blur": "/images/_blur/PokemonJs/detail.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8e8"
+  },
+  "/images/PokemonJs/hero.png": {
+    "src": "/images/PokemonJs/hero.png",
+    "webp": "/images/PokemonJs/hero.webp",
+    "avif": "/images/PokemonJs/hero.avif",
+    "blur": "/images/_blur/PokemonJs/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#d80828"
   },
   "/images/portfolio-preview.jpg": {
     "src": "/images/portfolio-preview.jpg",

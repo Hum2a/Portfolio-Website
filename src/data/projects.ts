@@ -49,6 +49,8 @@ export interface Project {
   dateUpdated?: string;
   liveUrl?: string;
   repoUrl?: string;
+  /** Published npm package name, for example `pngtosvg.js` or `@hum2a/dadjoke`. */
+  npm?: string;
   /** When true, attempt iframe embed; default false — never ship a failing iframe */
   embeddable?: boolean;
   /** Case study published but product not publicly launched — locks grid/featured cards */
@@ -200,6 +202,18 @@ export const getAdjacentProjects = (
     next: idx < list.length - 1 ? list[idx + 1] : null,
   };
 };
+
+/** Registry page for a published package name, including scoped names. */
+export const getNpmPackageUrl = (packageName: string): string =>
+  `https://www.npmjs.com/package/${packageName}`;
+
+/**
+ * Live version badge. shields.io resolves the version, so mid-release packages
+ * are not pinned in the portfolio copy.
+ * https://img.shields.io/npm/v/<pkg>
+ */
+export const getNpmVersionBadgeUrl = (packageName: string): string =>
+  `https://img.shields.io/npm/v/${packageName}`;
 
 /** Logo public path helper */
 export const getProjectLogoSrc = (project: Project): string | null => {

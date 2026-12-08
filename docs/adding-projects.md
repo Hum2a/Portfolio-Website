@@ -83,6 +83,7 @@ Append the object to the `projects` array. `route` starts with `/` and should ma
 | `featured`, `priority` | optional | Homepage stack. `priority` 1 surfaces first. Omitted priority sorts as 99. |
 | `dateAdded`, `dateUpdated` | usual | `YYYY-MM-DD`. |
 | `liveUrl`, `repoUrl` | optional | Omit when there is no public URL or the repo cannot be shared. |
+| `npm` | optional | Published package name, for example `pngtosvg.js` or `@hum2a/dadjoke`. The case study adds an npm link, styled like Repository, and a shields.io version badge (`https://img.shields.io/npm/v/<pkg>`). Do not hardcode the version. |
 | `embeddable` | usual | Default `false`. `true` only after you have confirmed the live origin allows framing. See [Deployment → CSP](deployment.md#content-security-policy). |
 | `comingSoon` | optional | `true` only when the case study is public and the product is not launched. Do not infer it from a missing `liveUrl`. On launch, set it false and add `liveUrl`. |
 | `caseStudy` | for a full page | `claim`, `role`, `timeline`, `metrics`, `problem`, `sections`, `decisions`, `outcome`. |
