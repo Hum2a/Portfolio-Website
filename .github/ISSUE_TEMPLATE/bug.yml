@@ -1,0 +1,55 @@
+name: Bug report
+description: Something on the portfolio site or in this repo is broken.
+title: "bug: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please omit secrets, analytics exports, and personal data that is not already public.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: What you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Page on humza-butt.space, or a file path in this repo.
+      placeholder: https://humza-butt.space/projects
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Live site (humza-butt.space)
+        - Staging (portfolio-staging.humza-butt.space)
+        - Local dev
+        - Build, CI, or deploy
+        - Docs
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, viewport, and whether motion or a cookie banner was involved.
+      placeholder: Chrome 131, macOS, 1440×900
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, console errors, or a projects.json id if a case study is wrong.

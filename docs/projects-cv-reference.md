@@ -1,5 +1,7 @@
 # Humza Butt — Projects Reference for CV & Cover Letter Tailoring
 
+> **Canonical catalogue:** [`src/config/projects.json`](../src/config/projects.json). Headline and role copy on the site come from [`src/config/linkedin.json`](../src/config/linkedin.json). This note can lag both files.
+
 > **Purpose:** Feed this document to a ChatGPT project (or similar) when tailoring CVs and cover letters for job applications. It contains every project in Humza's portfolio with what each does, technologies covered, live links, and guidance on when to highlight each one.
 
 ---

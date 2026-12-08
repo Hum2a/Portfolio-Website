@@ -1,5 +1,7 @@
 # Project Page Layout Audit
 
+> **Historical.** Case studies are no longer per-project components in `src/projects/`. They render from `src/config/projects.json` through one shared page. See [adding-projects.md](adding-projects.md).
+
 > Read-only audit of every project case-study page in `src/projects/`, mapping shared
 > scaffolding vs per-page variation so a `<ProjectLayout>` component can be designed
 > with confidence. **No files were changed.**

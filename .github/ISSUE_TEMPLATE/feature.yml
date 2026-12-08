@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a change to the site, the project catalogue, or the repo.
+title: "feat: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project listings are JSON in `src/config/projects.json`. A new case study does not need a new React page. See [docs/adding-projects.md](https://github.com/Hum2a/Portfolio-Website/blob/master/docs/adding-projects.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or awkward today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change, and which page or file it touches.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Site UI
+        - Project catalogue (projects.json)
+        - Analytics or contact
+        - Build, CI, or deploy
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered.

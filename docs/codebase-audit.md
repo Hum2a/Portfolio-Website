@@ -1,5 +1,7 @@
 # Codebase Audit — Portfolio
 
+> **Historical.** This audit describes the Create React App layout (`react-scripts`). The site is now Vite + React + TypeScript on a Cloudflare Worker. Current structure: [architecture.md](architecture.md).
+
 > Read-only audit. No source files were modified to produce this document.
 > Generated for the repository at `e:\Humza\Programming\portfolio`.
 
