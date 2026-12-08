@@ -3512,6 +3512,114 @@
         ],
         "outcome": "Free Parking Finder is live at https://freeparkingfinder.aden.website as v0.2.0. It covers Great Britain and Northern Ireland with 74 council layers and 200,025 OpenStreetMap on-street features, plus live car parks, EV chargers, taxi ranks and 3,541 speed cameras. Sign reports are switched on. The desktop layout, bay timeline, parking timer, offline cache and Camden suspension checks are all in the live build.\n\nTwo gaps are worth stating. The phone and landscape layout from pull request #11 (map above the list, bay card as a bottom sheet) is merged on master but was not in the live Worker as of 23 November 2026. Coverage is also bounded by reusable licences: D-TRO and the National Parking Platform are not on the map, several councils remain class B with per-file switches, and Northern Ireland has no council kerb file at all — only the national OSM layer."
       }
+    },
+    {
+      "id": "bombaclart",
+      "name": "bombaclart.js",
+      "description": "Eighteen original bombaclart clips, typed for the browser, Node, and the terminal.",
+      "logo": "Bombaclart.svg",
+      "gradient": "linear-gradient(135deg, #1c1914 0%, #3f4d1c 50%, #d6f25a 100%)",
+      "route": "/bombaclart",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Cloudflare Workers",
+        "npm",
+        "CLI",
+        "ESM",
+        "Vitest",
+        "GitHub Actions",
+        "tsup",
+        "ESLint",
+        "Wrangler",
+        "shadcn/ui",
+        "Audio",
+        "Soundboard",
+        "MIT",
+        "WebApp"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "library",
+        "website"
+      ],
+      "dateAdded": "2026-12-08",
+      "dateUpdated": "2026-12-08",
+      "embeddable": true,
+      "liveUrl": "https://bombaclart.humza.website",
+      "repoUrl": "https://github.com/Hum2a/bombaclart.js",
+      "caseStudy": {
+        "claim": "Eighteen original bombaclart clips, typed for the browser, Node, and the terminal.",
+        "role": "Sole author — sound library, CLI, React hook, docs site, and Cloudflare deploy.",
+        "timeline": "Shipped December 2026 · live at bombaclart.humza.website · npm 1.0.0",
+        "metrics": [
+          {
+            "value": "18",
+            "label": "original clips"
+          },
+          {
+            "value": "0",
+            "label": "runtime dependencies"
+          },
+          {
+            "value": "1.0.0",
+            "label": "on npm"
+          },
+          {
+            "value": "Node 18+",
+            "label": "engines field"
+          }
+        ],
+        "problem": "A bombaclart sting is the kind of thing people paste in from a ripped meme: no types, no licence, and a file that may not survive a bundler. That is a bad dependency for a button, an error hook, or a CLI joke.\n\nHumza wanted the phrase as a small library he could actually ship: original audio, one typed play() call, and the same ids in the browser, in Node, and from npx.",
+        "sections": [
+          {
+            "title": "A typed clip, three runtimes",
+            "body": "play(\"classic\") is the whole API surface that matters. Omit the id and it picks at random. The handle can stop, loop, change rate, and resolve when playback ends. The browser build uses an audio element. Node shells out to afplay, Windows MediaPlayer, or Linux ffplay / mpg123 / paplay, and throws BombaclartError with NO_PLAYER when none of those exist.\n\nEach file is a static new URL(...), so Vite and webpack can bundle soundUrl() or bombaclart.js/sounds/hype.mp3. React is optional: useBombaclart from bombaclart.js/react stops playback on unmount.",
+            "image": "/images/Bombaclart/hero.png",
+            "imageAlt": "bombaclart.js docs homepage with the title, a play button, clip count 18, and zero runtime dependencies."
+          },
+          {
+            "title": "Soundboard on the docs site",
+            "body": "The docs are a Vite app on the Worker bombaclart, at bombaclart.humza.website. The home page is a soundboard of every clip: duration, description, copy, and a volume slider. Keys 1–9 play the first nine when shortcuts are on.\n\nGetting started, CLI, React, frameworks, FAQ, and credits sit beside that board. The package homepage field points at this origin.",
+            "image": "/images/Bombaclart/detail.png",
+            "imageAlt": "Soundboard grid of bombaclart clips, including classic, hype, whisper, echo, and airhorn, with durations and copy buttons."
+          },
+          {
+            "title": "API reference",
+            "body": "The API page lists play, chaos, bombaclartOnError, list / get / sounds, and the path helpers. chaos runs a short burst of random clips. bombaclartOnError plays disbelief on the next uncaught error and, in Node, still lets the process exit with code 1.\n\nOptions are narrow on purpose: volume 0–1, playback rate 0.25–4, loop as a boolean or a count, and mp3 or ogg.",
+            "image": "/images/Bombaclart/api.png",
+            "imageAlt": "API reference page with a table of bombaclart.js exports and a short options section."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Zero runtime dependencies",
+            "why": "The package should install into a browser button or a CLI without pulling an audio framework.",
+            "tradeoff": "Node playback depends on an OS player already on the machine. Rate control is exact in the browser and with ffplay, and ignored by mpg123 and paplay."
+          },
+          {
+            "choice": "Kokoro-82M speech, mastered in-repo, shipped as MIT audio",
+            "why": "The clips had to be original. The README states they are not ripped memes. The model is Apache-2.0; the audio in the package is MIT, © Humza Butt.",
+            "tradeoff": "They are synthetic reads, not a recorded voice. Loudness is normalised (about −16 LUFS) so a random pick does not jump in level."
+          },
+          {
+            "choice": "MP3 and Ogg, both in the published files list",
+            "why": "MP3 is the practical default. Ogg covers players and bundlers that want Vorbis. afplay and the Windows player do not decode Ogg, so those paths use ffplay.",
+            "tradeoff": "Eighteen clips times two formats increases package size versus a single encode."
+          },
+          {
+            "choice": "Docs as a separate workspace on a Cloudflare Worker",
+            "why": "The library stays free of React, Tailwind, and Vite. The site can play the real package and deploy with wrangler to a custom domain.",
+            "tradeoff": "Two TypeScript projects and a docs prebuild that compiles the library first. The Worker is static assets plus SPA fallback, not a dynamic API."
+          }
+        ],
+        "outcome": "bombaclart.js 1.0.0 is on the public npm registry. The docs and soundboard are live at https://bombaclart.humza.website. GitHub Releases are set up to publish later versions with provenance. There is no hosted multiplayer board, no account system, and no separate HTTP API."
+      }
     }
   ]
 }
