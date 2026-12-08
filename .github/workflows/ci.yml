@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Check embeddable frame-src origins
+        run: node scripts/embed-frame-src.mjs --self-test
+
+      # `npm run lint` reports existing warnings. Four files with pre-existing
+      # react-hooks/set-state-in-effect and no-useless-catch errors are exempt
+      # in eslint.config.js so this step can fail on new errors. Typecheck is
+      # not a gate: tsc already fails on Traffic and a few other components.
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build

@@ -1,0 +1,55 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Deploy target
+        required: true
+        type: choice
+        options:
+          - production
+          - staging
+        default: production
+
+# One Cloudflare deploy at a time. A second run waits; it is not cancelled.
+concurrency:
+  group: portfolio-cloudflare-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || 'e6d408ebc85e159e6e22ee963641d342' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      # Same build as `npm run deploy` / `npm run deploy:staging`.
+      - name: Build
+        run: npm run build
+
+      # Same Wrangler flags as those scripts. Production on push to master;
+      # workflow_dispatch selects production or staging.
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || 'e6d408ebc85e159e6e22ee963641d342' }}
+          packageManager: npm
+          command: ${{ (github.event_name == 'workflow_dispatch' && inputs.environment == 'staging') && 'deploy --env staging --keep-vars' || 'deploy --keep-vars' }}

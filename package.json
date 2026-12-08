@@ -29,7 +29,7 @@
   "scripts": {
     "dev": "vite",
     "start": "vite",
-    "build": "npm run images && npm run og && npm run sitemap && vite build && npm run shells",
+    "build": "npm run images && npm run og && npm run sitemap && vite build && npm run shells && node scripts/embed-frame-src.mjs --check",
     "images": "node scripts/optimize-images.mjs",
     "shots": "node scripts/capture-live-screenshots.mjs",
     "cards": "node scripts/generate-project-cards.mjs",

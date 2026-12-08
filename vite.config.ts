@@ -5,12 +5,41 @@ import compression from 'vite-plugin-compression';
 import { visualizer } from 'rollup-plugin-visualizer';
 import path from 'node:path';
 import fs from 'node:fs';
+import {
+  applyEmbedFrameSrc,
+  loadEmbeddableLiveOrigins,
+} from './scripts/embed-frame-src.mjs';
 
 function isPathSegment(id: string, name: string): boolean {
   return (
     id.includes(`/node_modules/${name}/`) ||
     id.includes(`\\node_modules\\${name}\\`)
   );
+}
+
+const CSP_META_RE =
+  /(<meta\s+http-equiv="Content-Security-Policy"\s+content=")([^"]*)("\s*\/?>)/i;
+
+/** Append embeddable project liveUrl origins to frame-src. Other directives stay put. */
+function embedFrameSrcPlugin() {
+  const origins = loadEmbeddableLiveOrigins(
+    path.resolve(__dirname, 'src/config/projects.json')
+  );
+  return {
+    name: 'embed-frame-src',
+    transformIndexHtml(html: string) {
+      if (!CSP_META_RE.test(html)) {
+        throw new Error(
+          'index.html is missing the Content-Security-Policy meta tag'
+        );
+      }
+      return html.replace(
+        CSP_META_RE,
+        (_match, open, csp, close) =>
+          `${open}${applyEmbedFrameSrc(csp, origins)}${close}`
+      );
+    },
+  };
 }
 
 const verifyBundle = process.env.VERIFY_BUNDLE === '1';
@@ -20,6 +49,7 @@ if (verifyBundle) {
 
 export default defineConfig({
   plugins: [
+    embedFrameSrcPlugin(),
     react(),
     tailwindcss(),
     compression({ algorithm: 'brotliCompress' }),

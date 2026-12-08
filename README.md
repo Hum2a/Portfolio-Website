@@ -28,7 +28,18 @@ This is a modern, responsive personal portfolio website built with React. It sho
 - Custom Analytics Implementation
 
 ### DevOps
-- GitHub Actions for CI/CD
+- GitHub Actions for CI (`.github/workflows/ci.yml`) and Cloudflare Worker deploys (`.github/workflows/deploy.yml`)
+
+## Deploy secrets
+
+`deploy.yml` deploys on every push to `master`, and it can be run by hand (`workflow_dispatch`) with an environment of `production` or `staging`. Production runs `wrangler deploy --keep-vars` (the same flags as `npm run deploy`). Staging runs `wrangler deploy --env staging --keep-vars` (the same flags as `npm run deploy:staging`). Deploys share one concurrency group so they do not overlap.
+
+Add these repository secrets under **Settings → Secrets and variables → Actions**. Do not commit the token.
+
+| Secret | Required | Value |
+| --- | --- | --- |
+| `CLOUDFLARE_API_TOKEN` | Yes | Cloudflare API token. In the dashboard, create a token from the **Edit Cloudflare Workers** template (the template Wrangler’s CI docs tell you to use). Scope it to account `e6d408ebc85e159e6e22ee963641d342` and to the zones `humza-butt.space` and `humza.website`, because `wrangler.jsonc` attaches custom domains on those zones. |
+| `CLOUDFLARE_ACCOUNT_ID` | No | `e6d408ebc85e159e6e22ee963641d342`. If this secret is unset, the workflow uses that account id. The API token still has to be stored as a secret. |
 
 ## 📁 Project Structure
 
