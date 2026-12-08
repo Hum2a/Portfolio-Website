@@ -440,6 +440,33 @@
     "height": 720,
     "dominantColor": "#080808"
   },
+  "/images/Bombaclart/api.png": {
+    "src": "/images/Bombaclart/api.png",
+    "webp": "/images/Bombaclart/api.webp",
+    "avif": "/images/Bombaclart/api.avif",
+    "blur": "/images/_blur/Bombaclart/api.blur.webp",
+    "width": 1280,
+    "height": 800,
+    "dominantColor": "#f8f8e8"
+  },
+  "/images/Bombaclart/detail.png": {
+    "src": "/images/Bombaclart/detail.png",
+    "webp": "/images/Bombaclart/detail.webp",
+    "avif": "/images/Bombaclart/detail.avif",
+    "blur": "/images/_blur/Bombaclart/detail.blur.webp",
+    "width": 1280,
+    "height": 800,
+    "dominantColor": "#f8f8e8"
+  },
+  "/images/Bombaclart/hero.png": {
+    "src": "/images/Bombaclart/hero.png",
+    "webp": "/images/Bombaclart/hero.webp",
+    "avif": "/images/Bombaclart/hero.avif",
+    "blur": "/images/_blur/Bombaclart/hero.blur.webp",
+    "width": 1280,
+    "height": 800,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/Breathapplyser/breathapp.png": {
     "src": "/images/Breathapplyser/breathapp.png",
     "webp": "/images/Breathapplyser/breathapp.webp",
