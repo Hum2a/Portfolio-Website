@@ -1,171 +1,238 @@
-# Personal Portfolio Website
+# Humza Butt
 
-## 🚀 Overview
+Cloud Engineer at 501 Fun · Full Stack Software Engineer. Personal portfolio for work shipped across the web, mobile, desktop, extensions, npm, and games — including enterprise platform work for Shell, the BBC, the NHS, and the Home Office.
 
-This is a modern, responsive personal portfolio website built with React. It showcases my projects, skills, and professional experience with a **subtle, professional design** featuring coding-inspired aesthetics, typewriter animations, and terminal-style effects. The site includes detailed analytics tracking to monitor visitor engagement while respecting privacy.
+**Live:** [humza-butt.space](https://humza-butt.space) · also [humza.website](https://humza.website)
 
-## ✨ Features
+[![CI](https://github.com/Hum2a/Portfolio-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/Hum2a/Portfolio-Website/actions/workflows/ci.yml)
+[![Deploy](https://github.com/Hum2a/Portfolio-Website/actions/workflows/deploy.yml/badge.svg)](https://github.com/Hum2a/Portfolio-Website/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Live](https://img.shields.io/badge/live-humza--butt.space-0a0e27)](https://humza-butt.space)
 
-- **Responsive Design**: Fully responsive layout that works across desktop, tablet, and mobile devices
-- **Project Showcase**: Detailed project pages with descriptions, technologies used, and links
-- **Professional UI**: Subtle, professional design with coding-inspired aesthetics
-- **Typewriter Animations**: Terminal-style text animations and typewriter effects
-- **Project Management**: Centralized project data system using JSON configuration
-- **Contact Form**: Direct communication channel for potential clients and collaborators
+<p align="center">
+  <img src=".github/social-preview.png" alt="Homepage of humza-butt.space: Humza Butt, Cloud Engineer at 501 Fun, with a typewriter code editor" width="100%">
+</p>
 
-## 🛠️ Technologies Used
+## Contents
 
-### Frontend
-- React 19
-- React Router 7
-- Framer Motion (animations)
-- CSS Variables (theme system)
-- Responsive Design
-- Typewriter & Terminal animations
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Screenshots](#screenshots)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+- [Scripts](#scripts)
+- [Adding a project](#adding-a-project)
+- [Deployment](#deployment)
+- [Content Security Policy](#content-security-policy)
+- [Contact](#contact)
+- [License](#license)
 
-### Analytics & Backend
-- Firebase Firestore
-- Custom Analytics Implementation
+## Features
 
-### DevOps
-- GitHub Actions for CI (`.github/workflows/ci.yml`) and Cloudflare Worker deploys (`.github/workflows/deploy.yml`)
+- JSON catalogue in [`src/config/projects.json`](src/config/projects.json). One shared case-study page. No per-project route file.
+- Work grid with search, surface filters (`website`, `mobile`, `desktop`, `extension`, `library`, `game`), and tech tags.
+- Homepage featured stack (`featured` + `priority`), career section from [`src/config/linkedin.json`](src/config/linkedin.json), and GitHub activity.
+- Motion: code-editor typewriter, calling-card peel on project cards, comic-wipe navigation, coming-soon tape for unreleased work.
+- Contact form and first-party analytics in Firebase. `/traffic` is an in-app dashboard gated to the `humza` role.
+- Build writes image variants, Open Graph images, a sitemap, and prerendered HTML shells.
+- Cloudflare Worker in front of the assets: canonical host redirects, `noindex` on staging, and `POST /api/traffic-notify`.
 
-## Deploy secrets
+## Tech stack
 
-`deploy.yml` deploys on every push to `master`, and it can be run by hand (`workflow_dispatch`) with an environment of `production` or `staging`. Production runs `wrangler deploy --keep-vars` (the same flags as `npm run deploy`). Staging runs `wrangler deploy --env staging --keep-vars` (the same flags as `npm run deploy:staging`). Deploys share one concurrency group so they do not overlap.
+| | |
+| --- | --- |
+| UI | React 19, TypeScript, React Router 7, Vite 6 |
+| Style | Tailwind CSS 4, CSS variables in `src/styles/themes/` |
+| Motion | Framer Motion, plus the animation modules under `src/components/animations/` |
+| Data | Firebase Auth and Firestore. Career and projects are committed JSON. |
+| Edge | Cloudflare Workers, [Hono](worker/index.ts), Wrangler. Assets served from `build/`. |
+| Quality | ESLint, Playwright, Lighthouse, and axe scripts under `scripts/verify/` |
+| CI | GitHub Actions on Node 22. [`.github/workflows/ci.yml`](.github/workflows/ci.yml), [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) |
 
-Add these repository secrets under **Settings → Secrets and variables → Actions**. Do not commit the token.
+## Screenshots
+
+Desktop homepage, mobile homepage, and the Work grid. The archive slip on each card is the calling-card peel; it lifts when the card is opened.
+
+<p align="center">
+  <img src=".github/images/readme-desktop.png" alt="Desktop homepage with navigation, introduction, and code editor" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="32%" valign="top">
+      <img src=".github/images/readme-mobile.png" alt="Mobile homepage with the same introduction stacked above the code editor" width="100%">
+    </td>
+    <td width="68%" valign="top">
+      <img src=".github/images/readme-projects.png" alt="Projects page with surface filters and the first row of cards" width="100%">
+    </td>
+  </tr>
+</table>
+
+## Project structure
+
+<details>
+<summary>Repository map</summary>
+
+```
+.
+├── index.html                  # document shell and CSP meta tag
+├── vite.config.ts              # Vite, Tailwind, embed-frame-src plugin
+├── wrangler.jsonc              # Worker names, domains, staging env
+├── worker/                     # Hono: redirects, noindex, /api/traffic-notify
+├── public/                     # logos, case-study images, CV, sitemap
+├── scripts/                    # images, OG, sitemap, shells, CSP check, verify
+├── src/
+│   ├── config/projects.json    # every portfolio entry
+│   ├── config/linkedin.json    # career copy
+│   ├── data/projects.ts        # types and selectors
+│   ├── routes/AppRoutes.tsx    # routes, including one per project
+│   ├── pages/                  # home, work, case study, contact, traffic
+│   ├── components/             # layout, case study, animations
+│   ├── services/               # Firebase, analytics, GitHub
+│   └── styles/                 # theme tokens
+├── docs/                       # architecture, catalogue, deployment
+└── .github/workflows/          # ci.yml, deploy.yml
+```
+
+</details>
+
+Deeper notes: [docs/architecture.md](docs/architecture.md).
+
+## Getting started
+
+Node.js 22 and npm. CI uses Node 22.
+
+```bash
+git clone https://github.com/Hum2a/Portfolio-Website.git
+cd Portfolio-Website
+npm ci
+cp .env.example .env
+npm run dev
+```
+
+Open [http://127.0.0.1:3000](http://127.0.0.1:3000). `npm start` is the same dev server.
+
+Firebase keys are optional for clicking around the site. Contact submissions, analytics, and `/traffic` need the `VITE_FIREBASE_*` values from [`.env.example`](.env.example). `VITE_*` is what the client reads. Older `REACT_APP_*` names are mapped in [`src/utils/env.ts`](src/utils/env.ts).
+
+Firestore rules, when you are changing them:
+
+```bash
+npx firebase deploy --only firestore:rules
+```
+
+The rules in [`firestore.rules`](firestore.rules) currently allow open read and write for this portfolio’s analytics and contact data. The dashboard UI is still behind login. Deploying rules is separate from `npm run deploy`.
+
+## Scripts
+
+| Script | What it does |
+| --- | --- |
+| `npm run dev` / `npm start` | Vite dev server on port 3000 |
+| `npm run build` | Images, OG, sitemap, Vite build, HTML shells, CSP check |
+| `npm run preview` | Preview `build/` on port 4173 |
+| `npm run preview:cf` | Build, then `wrangler dev` |
+| `npm run deploy` | Build and `wrangler deploy --keep-vars` (production) |
+| `npm run deploy:staging` | Build and `wrangler deploy --env staging --keep-vars` |
+| `npm run lint` | ESLint on `src/`. Warnings exist; this is what CI runs |
+| `npm run secrets:sync` | Upsert `.env` keys to Worker secrets. Never deletes others |
+| `npm run og` / `images` / `sitemap` / `shells` | Individual build steps |
+| `npm run shots` | Capture live-project heroes into `public/images/` |
+
+<details>
+<summary>Verify and extra lint scripts</summary>
+
+| Script | What it does |
+| --- | --- |
+| `npm run verify:lh` | Lighthouse |
+| `npm run verify:axe` | axe accessibility |
+| `npm run verify:contrast` | Contrast checks |
+| `npm run verify:prefs` | Preference media (reduced motion and similar) |
+| `npm run verify:throttle` | Throttled pass |
+| `npm run verify:anim` | Animation checks |
+| `npm run verify:urls` | URL checks |
+| `npm run verify:bundle` | Bundle budget (`VERIFY_BUNDLE=1` writes a visualiser under `tmp/verify/`) |
+| `npm run verify:notify` | Traffic-notify route |
+| `npm run lint:ci` | ESLint with `--max-warnings 0` |
+| `npm run lint:strict` | Same warning gate, without `CI=true` |
+| `npm run secrets:sync:deploy` | Sync secrets, then deploy |
+| `npm run secrets:sync:staging` | Worker-only secrets on the staging Worker |
+| `npm run sync:branches` | Local helper to sync branches with `master` |
+
+</details>
+
+## Adding a project
+
+Merge one object into `src/config/projects.json` and drop a logo plus section images into `public/`. Routes are created from `route`. The full field list, the coming-soon flag, and the external-repo brief are in [docs/adding-projects.md](docs/adding-projects.md).
+
+The prompt to paste into another codebase is [`.cursor/portfolio-entry-brief-agent-prompt.md`](.cursor/portfolio-entry-brief-agent-prompt.md). It asks that repo for a Markdown brief whose last JSON block matches the schema. Keep `embeddable` false unless you have confirmed the live origin allows an iframe.
+
+Short version of the object:
+
+```json
+{
+  "id": "slug-here",
+  "name": "Display Name",
+  "description": "One-line card description.",
+  "logo": "FileName.svg",
+  "gradient": "linear-gradient(135deg, #111 0%, #333 100%)",
+  "route": "/slug-here",
+  "tags": ["TypeScript", "React"],
+  "visible": true,
+  "featured": false,
+  "priority": 2,
+  "categories": ["website"],
+  "dateAdded": "2026-09-12",
+  "dateUpdated": "2026-09-12",
+  "embeddable": false,
+  "liveUrl": "https://example.com",
+  "caseStudy": { "claim": "…", "role": "…", "timeline": "…", "metrics": [], "problem": "…", "sections": [], "decisions": [], "outcome": "…" }
+}
+```
+
+`categories` must be from `website` | `mobile` | `desktop` | `extension` | `library` | `game`. `logo` is a filename under `public/logos/`. Section images are paths such as `/images/SlugHere/hero.png`.
+
+## Deployment
+
+Pushing to `master` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds and deploys the production Worker `humza-butt-portfolio` (`wrangler deploy --keep-vars`).
+
+Staging is manual: **Actions → Deploy → Run workflow**, environment `staging`. That deploys `humza-butt-portfolio-staging` to [portfolio-staging.humza-butt.space](https://portfolio-staging.humza-butt.space). Deploys share one concurrency group and do not cancel each other.
+
+Local equivalents:
+
+```bash
+npm run deploy           # production
+npm run deploy:staging   # staging
+```
+
+### Actions secrets
+
+**Settings → Secrets and variables → Actions.** Do not commit the token.
 
 | Secret | Required | Value |
 | --- | --- | --- |
-| `CLOUDFLARE_API_TOKEN` | Yes | Cloudflare API token. In the dashboard, create a token from the **Edit Cloudflare Workers** template (the template Wrangler’s CI docs tell you to use). Scope it to account `e6d408ebc85e159e6e22ee963641d342` and to the zones `humza-butt.space` and `humza.website`, because `wrangler.jsonc` attaches custom domains on those zones. |
+| `CLOUDFLARE_API_TOKEN` | Yes | Cloudflare API token from the **Edit Cloudflare Workers** template. Scope it to account `e6d408ebc85e159e6e22ee963641d342` and to the zones `humza-butt.space` and `humza.website`, because `wrangler.jsonc` attaches custom domains on those zones. |
 | `CLOUDFLARE_ACCOUNT_ID` | No | `e6d408ebc85e159e6e22ee963641d342`. If this secret is unset, the workflow uses that account id. The API token still has to be stored as a secret. |
 
-## 📁 Project Structure
+Hosts, Worker secrets (`RESEND_API_KEY`, `NOTIFY_SECRET`), and the legacy Render redirect are documented in [docs/deployment.md](docs/deployment.md).
 
-```
-src/
-├── components/        # Reusable UI components
-│   ├── animations/   # Animation components (Typewriter, Terminal, CodeBlock)
-│   ├── layout/        # Layout components (Navbar, Footer, etc.)
-│   └── ui/            # UI components (Buttons, Cards, etc.)
-├── config/            # Configuration files
-│   └── projects.json  # Centralized project data
-├── data/              # Data management
-│   └── projects.js    # Project data utilities
-├── pages/             # Main page components
-├── projects/          # Individual project detail pages
-├── routes/            # Routing configuration
-├── services/          # Firebase and analytics services
-├── styles/            # Global styles and themes
-│   ├── themes/        # Theme files (colors, typography)
-│   └── components/    # Component-specific styles
-└── utils/             # Helper functions and utilities
-```
+## Content Security Policy
 
-## 📊 Analytics Implementation
+The policy is the CSP meta tag in [`index.html`](index.html). At dev and build time, [`scripts/embed-frame-src.mjs`](scripts/embed-frame-src.mjs) appends the origin of every project with `embeddable: true` and an `https` `liveUrl` onto `frame-src` only. Wildcards are rejected. Other directives stay as written.
 
-The portfolio includes a custom analytics solution built with Firebase Firestore that:
+- CI runs `node scripts/embed-frame-src.mjs --self-test`.
+- `npm run build` ends with `node scripts/embed-frame-src.mjs --check`, which fails if any HTML shell under `build/` does not carry that exact `frame-src`.
 
-- Tracks visitors with anonymized IPs to respect privacy
-- Collects detailed device and browser information
-- Monitors user engagement through scroll depth and time tracking
-- Records specific events like button clicks and form submissions
-- Organizes data in Firestore for easy querying and visualization
+`embeddable: false` is the default. The case study then shows a screenshot and an outbound link instead of an iframe. Detail: [docs/deployment.md#content-security-policy](docs/deployment.md#content-security-policy).
 
-## 🔧 Setup and Installation
+## Contact
 
-1. **Clone the repository**
-   ```
-   git clone https://github.com/yourusername/portfolio.git
-   cd portfolio
-   ```
+- Email: [Humzabutt1711@hotmail.com](mailto:Humzabutt1711@hotmail.com)
+- LinkedIn: [humza-butt-201057208](https://www.linkedin.com/in/humza-butt-201057208/)
+- GitHub: [@Hum2a](https://github.com/Hum2a)
+- Site form: [humza-butt.space/contact](https://humza-butt.space/contact)
+- CV: [Humza-Butt-CV.pdf](https://humza-butt.space/Humza-Butt-CV.pdf)
 
-2. **Install dependencies**
-   ```
-   npm install
-   ```
+Security reports use the same email. See [SECURITY.md](SECURITY.md) and <https://humza-butt.space/.well-known/security.txt>.
 
-3. **Configure Firebase**
-   - Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
-   - Enable Firestore
-   - Add your Firebase configuration to `src/utils/env.js` (via environment variables)
-   - Deploy Firestore security rules (see below)
+## License
 
-4. **Deploy Firestore Security Rules**
-   
-   The project includes Firestore security rules to protect sensitive analytics data. To deploy:
-   
-   ```bash
-   # Install Firebase CLI (if not already installed)
-   npm install -g firebase-tools
-   
-   # Login to Firebase
-   firebase login
-   
-   # Initialize Firebase (if not already done)
-   firebase init firestore
-   
-   # Deploy the rules
-   firebase deploy --only firestore:rules
-   ```
-   
-   **Security Rules Overview:**
-   - Analytics collections (`analytics_visitors`, `analytics_pageviews`, `analytics_events`, `analytics_stats`) are only readable by users with the "humza" role
-   - Analytics collections allow write access to anyone (for anonymous visitor tracking)
-   - Users collection allows users to read/update their own document
-   - All other collections are publicly accessible (read/write)
-
-5. **Start the development server**
-   ```
-   npm start
-   ```
-
-6. **Build for production**
-   ```
-   npm run build
-   ```
-
-## 📱 Featured Projects
-
-The portfolio showcases several key projects:
-
-- **Breathapplyser**: An AI-driven application that analyzes breath samples
-- **BiasLens**: Tool for detecting bias in news articles and media content
-- **LifeSmart**: Smart home automation system with AI integration
-- **Mentage**: Mentorship platform connecting professionals with students
-- **Therabot**: AI therapeutic chatbot for mental health support
-- **CulinAIry**: AI-powered recipe suggestion and meal planning app
-- **DadJokeGenerator**: Fun application that generates dad jokes on demand
-- **Contrarian**: Opinion analysis tool for identifying diverse perspectives
-- **And more...**
-
-## 📈 Performance Optimization
-
-The site is optimized for performance through:
-
-- Code splitting and lazy loading of components
-- Image optimization
-- Efficient CSS with minimal dependencies
-- Analytics code that doesn't impact page load times
-
-## 🔒 Privacy Considerations
-
-This portfolio takes privacy seriously:
-
-- IP addresses are anonymized before storage
-- Detailed cookie consent mechanism is implemented
-- Data collection is transparent and minimal
-- No third-party analytics tools that might track users across sites
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📞 Contact
-
-Feel free to reach out through the contact form on the website or connect on social media.
-
----
-
-© 2024 All Rights Reserved.
+[MIT](LICENSE) © 2024–2026 Humza Butt

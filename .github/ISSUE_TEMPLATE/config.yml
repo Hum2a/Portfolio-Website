@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://humza-butt.space/.well-known/security.txt
+    about: Report a vulnerability by email. Please do not file a public issue. See SECURITY.md.
+  - name: Portfolio contact form
+    url: https://humza-butt.space/contact
+    about: Work and collaboration enquiries belong on the site, not in this tracker.

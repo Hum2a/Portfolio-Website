@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- Nothing yet
+
+- Repository guides under `docs/` (architecture, adding a project, deployment) and a README that matches the Vite app, Worker deploy, and `projects.json` schema.
+- Standard repo files: `LICENSE` (MIT), `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, issue forms, pull request template, `CODEOWNERS`, Dependabot, and `.editorconfig`.
+- README screenshots and a GitHub social-preview image under `.github/`. The social preview still has to be uploaded in the repository About settings.
 
 ## [v2.0.0] - 2026-08-04
 
@@ -71,9 +74,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Phase 0a (2f60711)
 
 
-## Added
-- Nothing yet
-
 ## [v1.1.0] - 2026-06-18
 
 ### ✨ Features
@@ -87,9 +87,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update caniuse-lite dependency version in package-lock.json (9ca12b3)
 - Update project configurations and enhance code readability (2820cd6)
 
-
-## Added
-- Nothing yet
 
 ## [v1.0.1] - 2026-05-31
 
@@ -181,9 +178,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhance project display and filtering capabilities (1d8858e)
 
 
-## Added
-- Nothing yet
-
 ## [v1.0.0] - 2026-02-24
 
 ### ✨ Features
@@ -214,18 +208,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhance Traffic page with sorting functionality for visitors, page views, events, and more (d4f988a)
 
 
-## Added
-- Nothing yet
-
 ## [v0.3.2] - 2026-01-19
 
 ### 📝 Other Changes
 
 - Enhance changelog functionality to include existing releases (60b8539)
 
-
-## Added
-- Nothing yet
 
 ## [v0.3.1] - 2026-01-19
 
