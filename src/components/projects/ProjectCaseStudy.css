@@ -59,7 +59,14 @@
 .case-study-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.75rem;
+}
+
+.case-study-npm-badge {
+  display: block;
+  height: 1.25rem;
+  width: auto;
 }
 
 .case-study-section {

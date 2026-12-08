@@ -11,6 +11,8 @@ import {
 import Seo, { DEFAULT_DESCRIPTION } from '../seo/Seo';
 import {
   getAdjacentProjects,
+  getNpmPackageUrl,
+  getNpmVersionBadgeUrl,
   getProjectLogoSrc,
   getProjectPreviewSrc,
   type Project,
@@ -102,6 +104,22 @@ const ProjectCaseStudy: React.FC<Props> = ({ project }) => {
                   rel="noopener noreferrer"
                 >
                   Repository
+                </a>
+              </Button>
+            )}
+            {project.npm && (
+              <Button asChild variant="outline" className="rounded-full">
+                <a
+                  href={getNpmPackageUrl(project.npm)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.npm} on npm`}
+                >
+                  <img
+                    className="case-study-npm-badge"
+                    src={getNpmVersionBadgeUrl(project.npm)}
+                    alt=""
+                  />
                 </a>
               </Button>
             )}

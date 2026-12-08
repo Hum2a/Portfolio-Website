@@ -49,6 +49,8 @@ const FOLDER_ALIASES = {
   pnggancar: ['DoppelganCar'],
   'stockfish-studio': ['StockfishStudio'],
   'pokemon-battle-simulator': ['PokemonBattleSimulator'],
+  'pokemon-js': ['PokemonJs'],
+  pngtosvg: ['PngToSvg'],
   'free-parking-finder': ['FreeParkingFinder'],
 };
 

@@ -2891,22 +2891,26 @@
         "Ember.js",
         "Node.js",
         "Render",
+        "npm",
         "JokeTech"
       ],
       "visible": true,
       "featured": false,
       "priority": 3,
       "categories": [
-        "website"
+        "website",
+        "library"
       ],
       "dateAdded": "2024-04-10",
-      "dateUpdated": "2026-05-02",
+      "dateUpdated": "2026-12-08",
       "embeddable": false,
-      "liveUrl": "https://dad-joke-generator-68xz.onrender.com",
+      "liveUrl": "https://dadjokes.humza.website",
+      "repoUrl": "https://github.com/Hum2a/dad-joke-generator",
+      "npm": "@hum2a/dadjoke",
       "caseStudy": {
         "claim": "One-button dad joke generator — a deliberately tiny Ember.js app built to learn the framework end to end.",
         "role": "Sole developer",
-        "timeline": "2024 · live at dad-joke-generator-68xz.onrender.com",
+        "timeline": "2024 · live at dadjokes.humza.website · on npm",
         "metrics": [
           {
             "value": "1",
@@ -2939,7 +2943,7 @@
             "tradeoff": "Cold start on the first request after it goes idle."
           }
         ],
-        "outcome": "Live at dad-joke-generator-68xz.onrender.com — a finished, single-purpose Ember app that served its real purpose of learning the framework."
+        "outcome": "Live at dadjokes.humza.website — a finished, single-purpose Ember app that served its real purpose of learning the framework. The joke client is published on npm as @hum2a/dadjoke: a typed, zero-dependency client for the browser, Node, and the terminal, with random jokes, search, and an offline fallback."
       }
     },
     {
@@ -2954,22 +2958,26 @@
         "Node.js",
         "React.js",
         "Render",
+        "npm",
         "JokeTech"
       ],
       "visible": true,
       "featured": false,
       "priority": 3,
       "categories": [
-        "website"
+        "website",
+        "library"
       ],
       "dateAdded": "2024-05-08",
-      "dateUpdated": "2026-05-02",
+      "dateUpdated": "2026-12-08",
       "embeddable": false,
-      "liveUrl": "https://infinite-useless-scroll.onrender.com",
+      "liveUrl": "https://doomscroll.humza.website",
+      "repoUrl": "https://github.com/Hum2a/infinite-scroll-facts",
+      "npm": "doomscroll-facts",
       "caseStudy": {
         "claim": "Infinite feed of useless facts — a parody of the doomscroll loop, built to understand the mechanics that make feeds hard to leave.",
         "role": "Sole developer",
-        "timeline": "2024 · live at infinite-useless-scroll.onrender.com",
+        "timeline": "2024 · live at doomscroll.humza.website · on npm",
         "metrics": [
           {
             "value": "∞",
@@ -3002,7 +3010,7 @@
             "tradeoff": "Free-tier cold starts."
           }
         ],
-        "outcome": "Live at infinite-useless-scroll.onrender.com — a deliberately harmless infinite feed that never runs out of facts."
+        "outcome": "Live at doomscroll.humza.website — a deliberately harmless infinite feed that never runs out of facts. The facts client is the npm package doomscroll-facts: random facts from the Useless Facts API, an offline fallback, a React infinite-scroll hook, and a CLI."
       }
     },
     {
@@ -3155,57 +3163,62 @@
     {
       "id": "pngtosvg",
       "name": "PNG to SVG",
-      "description": "Web tool to convert PNG's to SVG's",
+      "description": "Trace a PNG, JPG, or WebP into an SVG in the browser or in Node. The image never leaves the device.",
       "logo": "PNGtoSVG.png",
       "gradient": "linear-gradient(135deg, #06B6D4 0%, #22D3EE 50%, #67E8F9 100%)",
       "route": "/pngtosvg",
       "tags": [
         "JavaScript",
-        "Angular",
-        "Node.js"
+        "TypeScript",
+        "Vite",
+        "Node.js",
+        "npm"
       ],
       "visible": true,
       "featured": false,
       "priority": 3,
       "categories": [
-        "website"
+        "website",
+        "library"
       ],
       "dateAdded": "2024-07-31",
-      "dateUpdated": "2026-05-02",
+      "dateUpdated": "2026-12-08",
       "embeddable": false,
-      "liveUrl": "https://pngtosvg-ulmg.onrender.com",
+      "liveUrl": "https://pngtosvg.humza.website",
+      "repoUrl": "https://github.com/Hum2a/PNGtoSVG",
+      "npm": "pngtosvg.js",
       "caseStudy": {
-        "claim": "Browser tool that traces uploaded PNGs into scalable SVG paths, with no install and no upload to a third party.",
-        "role": "Sole developer",
-        "timeline": "2024 · Angular utility deployed at pngtosvg-ulmg.onrender.com",
+        "claim": "Trace a PNG, JPG, or WebP into an SVG in the browser. The image never leaves the device.",
+        "role": "Sole developer — tracer package, page, and Cloudflare deploy.",
+        "timeline": "2024 · live at pngtosvg.humza.website · on npm",
         "metrics": [],
-        "problem": "Raster logos fall apart the moment they are scaled up, and desktop tracing tools are overkill for a one-off conversion.\n\nPNG to SVG does the trace in a browser tab, so a designer or developer can convert an asset without installing anything.",
+        "problem": "Raster logos fall apart the moment they are scaled up, and desktop tracing tools are overkill for a one-off conversion.\n\nPNG to SVG does the trace in a browser tab, so a designer or developer can convert an asset without installing anything. The same tracer is the pngtosvg.js package, for Node and the command line.",
         "sections": [
           {
             "title": "Upload, trace, download",
-            "body": "Drop in a PNG, trace it to vector paths, and download the resulting SVG.\n\nThe hosted free-tier instance was not returning a renderable page when this case study was captured, so it leads with a product card rather than a screenshot.",
-            "image": "/images/PNGtoSVG/hero.png",
-            "imageAlt": "PNG to SVG product card — browser-based raster-to-vector conversion utility"
+            "body": "Choose, drop, or paste a PNG, JPG, or WebP. The page draws it, calls trace from pngtosvg.js, and shows the SVG beside the original.\n\nMonochrome mode thresholds luminance. Colour mode posterises. You can download the SVG, copy the markup, or zip several at once. A transparent background drops the paper colour.",
+            "image": "/images/PngToSvg/hero.png",
+            "imageAlt": "PNG to SVG page with a drop zone for PNG, JPG, or WebP and controls for monochrome threshold, ink colour, posterise levels, and noise."
           }
         ],
         "decisions": [
           {
             "choice": "Tracing in the browser",
             "why": "Uploaded artwork does not need to leave the machine for a vector trace.",
-            "tradeoff": "Large images are limited by the device’s CPU."
+            "tradeoff": "Large images are limited by the device’s CPU. A long trace runs on the main thread and pauses the page until it finishes."
           },
           {
-            "choice": "Angular for the tool shell",
-            "why": "Built around Angular’s form and file-handling primitives for a self-contained utility.",
-            "tradeoff": "A heavy framework for a single-purpose converter."
+            "choice": "pngtosvg.js over a Node potrace server",
+            "why": "The first version uploaded images to Express and traced them with Potrace. That server cannot run on a static Worker, and Potrace is GPL-2.0. The published package uses @homotope/engine (MIT) in the browser and in Node.",
+            "tradeoff": "Colour mode posterises flat colours. Photographs stay usable as posters, not as hand-drawn reconstructions. The command line reads PNG and JPG; WebP is decoded in the browser."
           },
           {
-            "choice": "Free-tier hosting on Render",
-            "why": "The right cost for an occasional-use utility with no revenue.",
-            "tradeoff": "Cold starts, and the instance can be unavailable between uses."
+            "choice": "A static Cloudflare Worker",
+            "why": "The page is assets only, on the Worker pngtosvg, at pngtosvg.humza.website. There is no Node server to host.",
+            "tradeoff": "GIF, AVIF, and SVG are not accepted as input. The longest edge on the page is capped at 2000 px."
           }
         ],
-        "outcome": "A working browser-based PNG-to-vector converter deployed at pngtosvg-ulmg.onrender.com, kept as a small utility rather than a maintained product."
+        "outcome": "Live at https://pngtosvg.humza.website. The tracer is published on npm as pngtosvg.js, for the browser, Node, and the command line."
       }
     },
     {
@@ -3351,17 +3364,19 @@
         "HTML",
         "CSS",
         "Local Storage",
-        "npm Workspaces"
+        "npm Workspaces",
+        "npm"
       ],
       "visible": true,
       "featured": false,
       "priority": 2,
-      "categories": ["website", "extension"],
+      "categories": ["website", "extension", "library"],
       "dateAdded": "2026-10-20",
-      "dateUpdated": "2026-10-21",
+      "dateUpdated": "2026-12-08",
       "embeddable": true,
       "liveUrl": "https://stockfish.humza.website/",
       "repoUrl": "https://github.com/Hum2a/Stockfish",
+      "npm": "@hum2a/stockfish-studio",
       "caseStudy": {
         "claim": "Compare Stockfish's strongest moves on the board and play through the ideas behind them.",
         "role": "Developer — chess studio, browser extension, and Cloudflare deployment setup.",
@@ -3409,7 +3424,7 @@
             "tradeoff": "Mirroring has a short delay. Midgame captures can need manual position setup, and site markup changes can affect compatibility."
           }
         ],
-        "outcome": "The browser studio is live with on-device Stockfish analysis, a position editor, and FEN and PGN workflows. The Chromium extension is available as an unpacked build from the public source and can open the same studio or follow a supported analysis or replay board.\n\nUse board tracking for study and replay where the source site's rules allow engine assistance. The repository documents limitations for canvas-only and video sources."
+        "outcome": "The browser studio is live with on-device Stockfish analysis, a position editor, and FEN and PGN workflows. The Chromium extension is available as an unpacked build from the public source and can open the same studio or follow a supported analysis or replay board.\n\nThe typed analysis client is published on npm as @hum2a/stockfish-studio: on-device Stockfish 19 for study and review, in the browser and in Node. It is not for use during a game you are playing.\n\nUse board tracking for study and replay where the source site's rules allow engine assistance. The repository documents limitations for canvas-only and video sources."
       }
     },
     {
@@ -3553,10 +3568,11 @@
       "embeddable": true,
       "liveUrl": "https://bombaclart.humza.website",
       "repoUrl": "https://github.com/Hum2a/bombaclart.js",
+      "npm": "bombaclart.js",
       "caseStudy": {
         "claim": "Eighteen original bombaclart clips, typed for the browser, Node, and the terminal.",
         "role": "Sole author — sound library, CLI, React hook, docs site, and Cloudflare deploy.",
-        "timeline": "Shipped December 2026 · live at bombaclart.humza.website · npm 1.0.0",
+        "timeline": "Shipped December 2026 · live at bombaclart.humza.website · on npm",
         "metrics": [
           {
             "value": "18",
@@ -3565,10 +3581,6 @@
           {
             "value": "0",
             "label": "runtime dependencies"
-          },
-          {
-            "value": "1.0.0",
-            "label": "on npm"
           },
           {
             "value": "Node 18+",
@@ -3618,7 +3630,94 @@
             "tradeoff": "Two TypeScript projects and a docs prebuild that compiles the library first. The Worker is static assets plus SPA fallback, not a dynamic API."
           }
         ],
-        "outcome": "bombaclart.js 1.0.0 is on the public npm registry. The docs and soundboard are live at https://bombaclart.humza.website. GitHub Releases are set up to publish later versions with provenance. There is no hosted multiplayer board, no account system, and no separate HTTP API."
+        "outcome": "bombaclart.js is on the public npm registry. The docs and soundboard are live at https://bombaclart.humza.website. GitHub Releases are set up to publish later versions with provenance. There is no hosted multiplayer board, no account system, and no separate HTTP API."
+      }
+    },
+    {
+      "id": "pokemon-js",
+      "name": "pokemon.js",
+      "description": "Import any Pokémon and get everything: typed, tree-shakeable Pokédex data, learnsets, stats, teams, damage calc and real Showdown battles.",
+      "logo": "PokemonJs.svg",
+      "gradient": "linear-gradient(135deg, #1b2838 0%, #3b4cca 52%, #ffcb05 100%)",
+      "route": "/pokemon-js",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "ESM",
+        "npm",
+        "Vitest",
+        "tsup",
+        "Pokémon Showdown"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "library",
+        "website"
+      ],
+      "dateAdded": "2026-12-08",
+      "dateUpdated": "2026-12-08",
+      "embeddable": false,
+      "liveUrl": "https://pokemonjs.humza.website",
+      "repoUrl": "https://github.com/Hum2a/pokemon.js",
+      "npm": "@hum2a/pokemon.js",
+      "caseStudy": {
+        "claim": "Import any Pokémon and get everything. Stats, types, matchups, abilities, learnsets, evolutions, sprites, cries, teams, damage calc, and real Showdown battles.",
+        "role": "Sole author — Pokédex library and docs site.",
+        "timeline": "2026 · docs at pokemonjs.humza.website · on npm",
+        "metrics": [
+          {
+            "value": "1,327",
+            "label": "Pokémon and formes"
+          },
+          {
+            "value": "5",
+            "label": "entry points"
+          },
+          {
+            "value": "Node 18+",
+            "label": "engines field"
+          }
+        ],
+        "problem": "Pokémon data is scattered across a dex, a damage calculator, and a battle simulator, and most of it ships as one bundle whether you imported Pikachu or the whole roster.\n\nHumza wanted one typed package: a tree-shakeable import for a single Pokémon, and separate entry points for learnsets, teams, damage rolls, and real Showdown battles.",
+        "sections": [
+          {
+            "title": "A named export for every Pokémon",
+            "body": "Every one of the 1,327 Pokémon and formes is a frozen, typed object, including megas, Gigantamax, regional variants, battle formes, Paradoxes, and Ogerpon masks. import { pikachu } keeps Pikachu and drops the rest of the dex.\n\nLookup is fuzzy. Evolution chains, learnsets per generation, natures, items, and abilities sit on the main entry. Sprites and cries are Pokémon Showdown CDN URLs, not files in the package.",
+            "image": "/images/PokemonJs/hero.png",
+            "imageAlt": "pokemon.js homepage with the headline Import any Pokémon. Get everything, Pikachu on a handheld screen, and an import snippet for @hum2a/pokemon.js."
+          },
+          {
+            "title": "Docs that run the package",
+            "body": "The site at pokemonjs.humza.website is the docs: a Pokédex, a playground, the API reference, and install. The same tour ships in the package README.\n\n@hum2a/pokemon.js/calc rolls damage with @smogon/calc. @hum2a/pokemon.js/battle runs real battles on @pkmn/sim. Learnsets load in chunks. The main entry does not pull those engines in.",
+            "image": "/images/PokemonJs/detail.png",
+            "imageAlt": "pokemon.js feature cards for tree-shaking, Showdown data, real battles, and TypeScript, above the Pokédex heading."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Named exports that tree-shake",
+            "why": "import { pikachu } should keep one Pokémon, not the whole dex. CI fails the build if that path grows past 8 KB minified or 3 KB gzip.",
+            "tradeoff": "The published tarball is larger than the tree-shaken import. Bundlephobia measures the tarball, which is a different number."
+          },
+          {
+            "choice": "Split entry points for calc and battle",
+            "why": "Damage rolls and simulated battles need @smogon/calc and @pkmn/sim. Keeping them on their own imports leaves the Pokédex entry free of those dependencies.",
+            "tradeoff": "Five entry points to document, and a consumer who wants a battle has to import @hum2a/pokemon.js/battle on purpose."
+          },
+          {
+            "choice": "Sprites and cries as Showdown CDN URLs",
+            "why": "The artwork is not in this repository. The URLs point at the Pokémon Showdown CDN, so the package stays data and code.",
+            "tradeoff": "A sprite or cry needs that CDN to be reachable. They are not bundled for offline use."
+          },
+          {
+            "choice": "Data compiled from a vendored Showdown snapshot",
+            "why": "The dex is generated at build time from a snapshot of Pokémon Showdown's data directory, the same fork the Pokémon Trainer Tournament Simulator uses. It tracks smogon/pokemon-showdown.",
+            "tradeoff": "A weekly refresh can open a pull request, but the published package only moves when that snapshot is rebuilt and released."
+          }
+        ],
+        "outcome": "Published on npm as @hum2a/pokemon.js. The docs, Pokédex, and playground are at https://pokemonjs.humza.website. ESM and CommonJS, with full TypeScript types. It is an unofficial fan project and is not affiliated with or endorsed by Nintendo, Creatures, or GAME FREAK."
       }
     }
   ]
