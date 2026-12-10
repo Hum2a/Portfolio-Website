@@ -73,6 +73,14 @@
   margin-bottom: 3rem;
 }
 
+.case-study-highlights {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  max-width: 68ch;
+}
+
 .case-study-h2 {
   margin: 0 0 1.25rem;
   font-size: clamp(1.5rem, 3vw, 2rem);

@@ -1,0 +1,67 @@
+# Weekly portfolio refresh. Opens or updates a pull request for review.
+# It does not merge, and it does not deploy.
+
+name: Sync projects
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: portfolio-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Sync metadata and screenshots
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PORTFOLIO_SYNC_TOKEN: ${{ secrets.PORTFOLIO_SYNC_TOKEN }}
+        run: node scripts/sync-projects.mjs --screenshots
+
+      - name: Optimise screenshots
+        run: node scripts/optimize-images.mjs
+
+      - name: Open or update the review pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ github.token }}
+          branch: chore/portfolio-sync
+          delete-branch: true
+          commit-message: 'chore: sync portfolio project metadata'
+          title: 'chore: sync portfolio project metadata'
+          body: |
+            Weekly sync of GitHub, npm, and `portfolio.json` metadata into `src/config/projects.json`, plus screenshots of live URLs that responded.
+
+            Review the diff before merging. This workflow does not merge and does not deploy.
+
+            Fields that already have copy stay put unless that entry lists them in `sync.unlock`. Case studies are protected. `sync.observed` is the machine snapshot (description, topics, homepage, latest release, last push, recent merged pull titles, npm version, optional weekly downloads).
+
+            `GITHUB_TOKEN` reads public repositories. Add an optional Actions secret named `PORTFOLIO_SYNC_TOKEN` (a fine-grained PAT with public-repo read) if the anonymous-equivalent rate limit is too low or a private repo should be included. The sync script prefers that secret when it is set.
+          add-paths: |
+            src/config/projects.json
+            src/data/imageManifest.json
+            public/images/**

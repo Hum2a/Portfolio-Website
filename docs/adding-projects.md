@@ -84,6 +84,9 @@ Append the object to the `projects` array. `route` starts with `/` and should ma
 | `dateAdded`, `dateUpdated` | usual | `YYYY-MM-DD`. |
 | `liveUrl`, `repoUrl` | optional | Omit when there is no public URL or the repo cannot be shared. |
 | `npm` | optional | Published package name, for example `pngtosvg.js` or `@hum2a/dadjoke`. The case study adds an npm link, styled like Repository, and a shields.io version badge (`https://img.shields.io/npm/v/<pkg>`). Do not hardcode the version. |
+| `status` | optional | `live`, `deploying`, or `published`. Shown on the card and the case study. Use `deploying` when there is no public URL yet. |
+| `highlights` | optional | Short sentences for the “What’s new” list. Only facts the source repo shows. |
+| `sync` | optional | Written by `npm run sync:projects`. `observed` is the last GitHub and npm snapshot. `unlock` lists fields a remote `portfolio.json` may replace. |
 | `embeddable` | usual | Default `false`. `true` only after you have confirmed the live origin allows framing. See [Deployment → CSP](deployment.md#content-security-policy). |
 | `comingSoon` | optional | `true` only when the case study is public and the product is not launched. Do not infer it from a missing `liveUrl`. On launch, set it false and add `liveUrl`. |
 | `caseStudy` | for a full page | `claim`, `role`, `timeline`, `metrics`, `problem`, `sections`, `decisions`, `outcome`. |

@@ -6,6 +6,7 @@ import {
   getProjectCategories,
   isProjectComingSoon,
   PROJECT_CATEGORY_META,
+  PROJECT_STATUS_LABEL,
   type Project,
 } from '../../data/projects';
 import { ComingSoonLockedSurface } from '../animations/coming-soon-tape';
@@ -56,6 +57,14 @@ export function ProjectTile({
           })}
         </div>
         <h2 className="project-tile__name">{project.name}</h2>
+        {project.status && PROJECT_STATUS_LABEL[project.status] && (
+          <p className="project-tile__dates">
+            <span className="project-tile__date">
+              <span className="project-tile__date-label">Status</span>
+              <span>{PROJECT_STATUS_LABEL[project.status]}</span>
+            </span>
+          </p>
+        )}
         {(formatProjectDate(project.dateAdded) ||
           formatProjectDate(project.dateUpdated)) && (
           <p className="project-tile__dates" aria-label="Project timeline">
