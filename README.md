@@ -136,6 +136,9 @@ The rules in [`firestore.rules`](firestore.rules) currently allow open read and 
 | `npm run secrets:sync` | Upsert `.env` keys to Worker secrets. Never deletes others |
 | `npm run og` / `images` / `sitemap` / `shells` | Individual build steps |
 | `npm run shots` | Capture live-project heroes into `public/images/` |
+| `npm run sync:projects` | Refresh GitHub, npm, and `portfolio.json` metadata |
+| `npm test` | Schema check for `projects.json`, plus the sync merge tests |
+| `npm run typecheck` | `tsc --noEmit` |
 
 <details>
 <summary>Verify and extra lint scripts</summary>
@@ -158,6 +161,18 @@ The rules in [`firestore.rules`](firestore.rules) currently allow open read and 
 | `npm run sync:branches` | Local helper to sync branches with `master` |
 
 </details>
+
+## Updating the portfolio
+
+Project copy lives in [`src/config/projects.json`](src/config/projects.json). The page reads that file. Three ways to change it:
+
+1. **By hand.** Edit the JSON, then `npm run dev` and open the project route. Field notes are in [docs/adding-projects.md](docs/adding-projects.md). `status` is `live`, `deploying`, or `published`. `highlights` is a short list of what changed. `npm` is the published package name.
+2. **With the script.** `npm run sync:projects` reads each entry’s GitHub repo (description, topics, homepage, latest release, last push, recent merged pull requests), `portfolio.json` or the `portfolio` field in that repo’s `package.json`, and npm (latest version and, when the registry answers, weekly downloads). It writes `sync.observed` and fills empty fields. Text you already wrote stays unless that entry lists the field in `sync.unlock`. Add `--screenshots` to recapture live URLs with Playwright, then `npm run images` for WebP and AVIF. `--dry-run` prints the plan. `--only=imposter,pngtosvg` limits the run.
+3. **From Actions.** [`.github/workflows/sync-projects.yml`](.github/workflows/sync-projects.yml) runs every Monday at 09:00 UTC, and whenever you start it with **Run workflow**. It syncs, optimises images, and opens or updates a pull request on `chore/portfolio-sync`. It does not merge and it does not deploy.
+
+`GITHUB_TOKEN` is enough for public repositories. Optional secret `PORTFOLIO_SYNC_TOKEN` is a personal access token the script uses instead, for a higher rate limit or a private repo. The pull request itself is still opened with `GITHUB_TOKEN`.
+
+Other repos can keep their own `portfolio.json`. The schema is [`schemas/portfolio-entry.schema.json`](schemas/portfolio-entry.schema.json), the starter is [`templates/portfolio.json`](templates/portfolio.json), and [`templates/AGENTS-portfolio.md`](templates/AGENTS-portfolio.md) is the snippet to paste into that repo’s `AGENTS.md`.
 
 ## Adding a project
 

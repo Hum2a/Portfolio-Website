@@ -356,10 +356,22 @@
         "role": "Sole engineer — Durable Object room engine, 10+ game mechanics, Three.js kart racer, operator console, and deploy",
         "timeline": "Sep – Nov 2026 · shipped 21 Nov at 26.humza.website",
         "metrics": [
-          { "value": "80", "label": "player cap per room" },
-          { "value": "12+", "label": "round mechanics" },
-          { "value": "49", "label": "live troll gags" },
-          { "value": "203k", "label": "handwritten LOC" }
+          {
+            "value": "80",
+            "label": "player cap per room"
+          },
+          {
+            "value": "12+",
+            "label": "round mechanics"
+          },
+          {
+            "value": "49",
+            "label": "live troll gags"
+          },
+          {
+            "value": "203k",
+            "label": "handwritten LOC"
+          }
         ],
         "problem": "Off-the-shelf party quiz tools break down when you want custom round mechanics, live audience sabotage, projector-synchronised photo walls, and a 3D racing finale under unreliable venue Wi-Fi. Typical quiz apps either lock content behind rigid templates, leak answer keys to the client, or lose room state when mobile browsers sleep and reconnect mid-round.\n\nI built a bespoke party platform where a presenter drives the big screen, an operator cues and moderates the show from a live desk, and up to 80 guests play individually on their own phones with zero app installs or accounts.",
         "sections": [
@@ -411,7 +423,7 @@
     {
       "id": "specimen-archive",
       "name": "Specimen Archive",
-      "description": "A catalogue of 651 portable motion specimens: live previews, one-click recreation prompts, and a playground for exporting new ones.",
+      "description": "A catalogue of 651 motion specimens, plus the typed @hum2a/playground 0.2.0 React kit, styles, and a specimen CLI for coding agents.",
       "logo": "specimen-archive.svg",
       "gradient": "linear-gradient(135deg, #0E1015 0%, #1B1E26 55%, #2C313C 100%)",
       "route": "/specimen-archive",
@@ -426,6 +438,7 @@
         "GitHub Actions",
         "Vitest",
         "Playwright",
+        "npm",
         "WebApp",
         "Developer Tools",
         "Design System",
@@ -438,24 +451,41 @@
       "visible": true,
       "featured": true,
       "priority": 1,
-      "categories": ["website"],
+      "categories": [
+        "website",
+        "library"
+      ],
       "dateAdded": "2026-08-06",
-      "dateUpdated": "2026-11-07",
+      "dateUpdated": "2026-12-10",
       "embeddable": false,
       "liveUrl": "https://playground.humza-butt.space",
       "repoUrl": "https://github.com/Hum2a/playground",
       "caseStudy": {
-        "claim": "651 motion specimens, each archived with its source, its contract, and a prompt that rebuilds it anywhere.",
-        "role": "Sole engineer — catalogue UX and design system, sandboxed preview harness, 651-specimen registry, prompt builder, playground editor with zip export, and the Cloudflare Pages deploy pipeline.",
-        "timeline": "Aug–Nov 2026 · live at playground.humza-butt.space",
+        "claim": "651 motion specimens, and a typed React kit that ships the same catalogue, prompts, and source for coding agents.",
+        "role": "Sole engineer — catalogue, sandboxed previews, playground editor, and the @hum2a/playground package.",
+        "timeline": "Aug–Dec 2026 · Pages hostname playground.humza-butt.space · npm @hum2a/playground 0.2.0",
         "metrics": [
-          { "value": "651", "label": "specimens archived" },
-          { "value": "22", "label": "franchise families" },
-          { "value": "555k", "label": "lines in repo" },
-          { "value": "3", "label": "prompt modes" }
+          {
+            "value": "651",
+            "label": "specimens in the catalogue and the npm package"
+          },
+          {
+            "value": "0.2.0",
+            "label": "@hum2a/playground on npm"
+          },
+          {
+            "value": "24",
+            "label": "named React exports in @hum2a/playground 0.2.0"
+          }
         ],
         "problem": "Motion detail is the first thing lost between projects. A hover, a transition, a completion burst gets built once in one codebase, then survives only as a screen recording or a Slack link — not as something a future agent or teammate can re-run and re-use. Screenshots cannot be pasted into a new repo, and \"make it feel like the reference\" is not a specification.\n\nThe second problem is mechanical. These artifacts are arbitrary CSS with global class names, loud palettes, and infinite loops. They cannot share a document with the site chrome: one * { } reset or a .track collision and the host page eats itself. The archive had to isolate styling completely without editing a single line of the specimen.",
         "sections": [
+          {
+            "title": "A typed kit, a stylesheet, and the catalogue on npm",
+            "body": "@hum2a/playground 0.2.0 adds the React components named in the changelog: PlaygroundRoot, Button, Card, Meter, Dialogue, Dialog, Tabs, Countdown, SpecimenEmbed, and the rest of that list. Props and variants are typed. React 18 or 19 is a peer dependency and is not bundled.\n\n@import or import @hum2a/playground/styles.css once. Class names start with pg-. The file uses @layer components. Catalogue lookup stays on the package root and on @hum2a/playground/specimens, which does not import React. @hum2a/playground/catalog reads one specimen at a time for agents: search, prompts, and source. The published tarball also includes catalog/index.json, catalog/specimens, and llms-full.txt. `npx playground specimen` prints the same prompt, source, and copy commands.",
+            "image": "/images/SpecimenArchive/hero.png",
+            "imageAlt": "Specimen Archive catalogue in the light theme: 651 specimens, facet filters, and a grid of plates."
+          },
           {
             "title": "Sandboxed previews that never touch the chrome",
             "body": "Every preview renders inside an iframe srcdoc with sandbox=\"allow-scripts\" and nothing else. That one decision buys true style isolation, so specimen CSS stays verbatim and portable instead of scoped, renamed, or restyled. Playback, reduced-motion emulation, viewport, and background all run against the frame's own document.\n\nThe frame is also the control surface: restart and replay are postMessage commands, and playback rate is applied through document.getAnimations() inside the sandbox. Because the frame has no same-origin access, the harness cannot reach in and fix a specimen — which is exactly the property that keeps copied code honest.",
@@ -495,9 +525,71 @@
             "choice": "Static site with content in git, no backend",
             "why": "A specimen is files — diffable, lintable, copyable. Keeping the catalogue as repo content means every published artifact is reviewable in a pull request, and the whole site is a static Cloudflare Pages deploy with no runtime to secure or pay for.",
             "tradeoff": "No accounts, no server-side search, no saved collections, no analytics; publishing requires a commit."
+          },
+          {
+            "choice": "Ship a React kit beside the catalogue data",
+            "why": "The 0.1.0 package exported lookup helpers and iframe props, not components. 0.2.0 adds a typed kit for new chrome while specimen CSS stays in sandboxed frames.",
+            "tradeoff": "Importing the package root loads the components, so that entry needs the React peer. Data-only Node scripts use @hum2a/playground/specimens or @hum2a/playground/catalog."
           }
         ],
-        "outcome": "Live at https://playground.humza-butt.space — 651 specimens across 22 franchise families, browsable by kind, tech, scope, intensity and inspiration, with four preview densities and per-plate playback. Every entry can be copied out as a prompt or opened in the playground, and new specimens can be authored and exported in the browser. The repo is public and deploys automatically from main.\n\nKnown edges: there is no backend, so no accounts, saved collections, or server-side search; three scaffolded folders are not yet registered; and a share link is a snapshot, not a live document. A 20-second launch video exists but is not embedded on the site."
+        "outcome": "The archive is served from the Cloudflare Pages project playground. The hostname that resolves is https://playground.humza-butt.space. The package homepage and the wrangler comment name https://playground.humza.website, and that name has no DNS record.\n\n@hum2a/playground 0.2.0 is on npm with the component kit, styles.css, the 651-specimen catalogue, and the specimen CLI. The site is still a static catalogue: no accounts, no server-side search, and publishing the site is a commit."
+      },
+      "npm": "@hum2a/playground",
+      "status": "live",
+      "highlights": [
+        "@hum2a/playground 0.2.0 ships a typed React kit: PlaygroundRoot, Button, IconButton, Card, Badge, Meter, Stat, Dialogue, SelectList, Tabs, TextField, Toggle, Notice, Dialog, ResultBanner, Countdown, Chip, Kbd, Spinner, Tooltip, LockPlate, Portrait, Tray, and SpecimenEmbed.",
+        "Styles ship as @hum2a/playground/styles.css, in @layer components, for use on its own or after Tailwind v4.",
+        "The package bundles the 651-specimen catalogue with source, spec, contract, recreate prompts, and adapt prompts, plus a React-free @hum2a/playground/catalog API.",
+        "The CLI is `npx playground specimen` with list, search, show, prompt, source, and copy. The package bin name is playground."
+      ],
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:12:57.080Z",
+          "repo": "Hum2a/playground",
+          "description": "A catalogue of portable motion specimens with sandboxed previews and recreation prompts.",
+          "topics": [
+            "animation",
+            "catalogue",
+            "css",
+            "design-system",
+            "motion",
+            "specimens",
+            "ui"
+          ],
+          "homepage": "https://playground.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-10T10:12:39Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 16,
+              "title": "Ship React components in @hum2a/playground 0.2.0",
+              "mergedAt": "2026-12-10T08:37:35Z"
+            },
+            {
+              "number": 1,
+              "title": "Package the Specimen Archive as @hum2a/playground",
+              "mergedAt": "2026-12-08T07:13:45Z"
+            },
+            {
+              "number": 2,
+              "title": "Document Playground npm usage for humans and coding agents",
+              "mergedAt": "2026-12-08T09:28:34Z"
+            },
+            {
+              "number": 9,
+              "title": "License the archive under MIT and deploy from master",
+              "mergedAt": "2026-12-08T12:14:28Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@hum2a/playground",
+            "version": "0.2.0",
+            "weeklyDownloads": null
+          },
+          "error": null
+        }
       }
     },
     {
@@ -1347,7 +1439,7 @@
       "dateUpdated": "2026-06-18",
       "embeddable": false,
       "liveUrl": "https://501fun.humza-butt.space",
-      "repoUrl": "https://github.com/Hum2a/feature-cards",
+      "repoUrl": "https://github.com/Hum2a/501Fun-feature-cards",
       "caseStudy": {
         "claim": "Accessible, CMS-agnostic Web Component replacing hard-coded landing-page stat cards—vanilla JS, Shadow DOM, live editor demo.",
         "role": "Sole engineer and maintainer of the open-source component",
@@ -1395,7 +1487,8 @@
           }
         ],
         "outcome": "Published as an installable npm Web Component with a live editor demo at 501fun.humza-butt.space, replacing hard-coded stat cards with accessible, CMS-editable ones."
-      }
+      },
+      "npm": "@techystuff/feature-cards"
     },
     {
       "id": "monzo1pchallenge",
@@ -1475,7 +1568,8 @@
           }
         ],
         "outcome": "Live at monzo-1p-challenge-calculator.online with three calculation modes, magic-link accounts, saved plans, Vitest and Playwright coverage, and offline-capable PWA install."
-      }
+      },
+      "repoUrl": "https://github.com/Hum2a/Monzo-1p-Challenge-Calculator"
     },
     {
       "id": "brute-forcer",
@@ -1789,12 +1883,13 @@
           }
         ],
         "outcome": "Live at recount.world: an MV3 extension capturing time by domain, a Next.js dashboard and admin, a Supabase-backed API on Express and Hono, Stripe billing, and AI-written activity reports."
-      }
+      },
+      "repoUrl": "https://github.com/Hum2a/Recount"
     },
     {
       "id": "imposter",
       "name": "Imposter",
-      "description": "Real-time multiplayer word imposter party game: Discord Activity (voice-channel embedded) and standalone web/PWA, one React client and authoritative PartyKit server",
+      "description": "Word-imposter party game for the web and Discord. PartyKit owns the rooms, the site wraps the table, and each socket only learns its own role until the reveal.",
       "logo": "Imposter.svg",
       "gradient": "linear-gradient(135deg, #0a0a0f 0%, #5c1010 45%, #ff3b3b 100%)",
       "route": "/imposter",
@@ -1814,6 +1909,9 @@
         "PWA",
         "i18next",
         "Playwright",
+        "React Bits",
+        "Magic UI",
+        "Motion",
         "Game",
         "Realtime"
       ],
@@ -1825,56 +1923,99 @@
         "game"
       ],
       "dateAdded": "2023-06-07",
-      "dateUpdated": "2026-07-13",
+      "dateUpdated": "2026-12-10",
       "embeddable": false,
       "liveUrl": "https://imposter-game.site",
       "caseStudy": {
-        "claim": "Server-authoritative PartyKit multiplayer word-imposter game with Discord Activity support.",
+        "claim": "Server-authoritative word-imposter game for the browser and a Discord Activity, with each player’s role kept off the other sockets.",
         "role": "Sole engineer — React client, PartyKit server, and Discord Activity integration",
-        "timeline": "Shipped 2023 · Discord Activity and PWA surfaces added 2026",
+        "timeline": "Shipped 2023 · site, role-leak fix, playful UI, and Discord /imposter command in December 2026",
         "metrics": [
           {
             "value": "2",
-            "label": "surfaces from one client: Discord Activity and web/PWA"
+            "label": "surfaces from one client: Discord Activity and the website"
           },
           {
             "value": "1",
-            "label": "authoritative PartyKit server owning every room"
+            "label": "PartyKit server owning every room"
           }
         ],
         "problem": "A word imposter game only works if nobody can peek, so the secret word and role assignment cannot live in the client.\n\nIt also had to run where people already talk — inside a Discord voice channel — without maintaining a second codebase for the web version.",
         "sections": [
           {
-            "title": "One client, two surfaces",
-            "body": "The same React client runs standalone as an installable PWA and embedded in a Discord voice channel through the Embedded App SDK.\n\nOnly the auth and context shim differs between them.",
+            "title": "A site around the table",
+            "body": "The game loop already ran. December 2026 added a landing page, about, how to play, and a 404. /play and ?room= still enter the table. Inside Discord, and when VITE_DISCORD_MOCK=1, the app still loads the game from /, so the Activity iframe and Playwright stay on the lobby.\n\nEmpty or invalid vote tallies return to clue writing instead of opening the reveal. Win, skip, clue, and host-rotation rules live in server/src/game-rules.ts.",
             "image": "/images/Imposter/hero.png",
-            "imageAlt": "Imposter game lobby with room join options in the web client"
+            "imageAlt": "Imposter landing page with the headline Someone at the table has the wrong word, and links for Play, How to play, and About."
           },
           {
-            "title": "Server-authoritative rounds",
-            "body": "PartyKit holds room state over WebSockets: role assignment, the secret word, turn order, and voting all resolve on the server.\n\nSupabase persists results, and i18next keeps the game playable beyond English.",
+            "title": "Roles stay on the right socket",
+            "body": "PartyKit still holds the room: role assignment, the secret word, turn order, and voting resolve on the server. redactSecretsForViewer sends each connection only that player’s isImposter flag and only their own word. Spectators and unknown connections get neither. Both words and every flag are sent when the phase is reveal.\n\nSupabase remains the optional store for web profiles, round history, and saved word lists. i18next covers the English copy, with new strings in src/i18n/locales/en.json.",
             "image": "/images/Imposter/detail.png",
-            "imageAlt": "Imposter web client showing game setup options further down the page"
+            "imageAlt": "Imposter how to play page explaining the secret word, clues, and the vote."
+          },
+          {
+            "title": "A louder UI, and a Discord launch command",
+            "body": "The restyle puts React Bits across the shell and screens, a Magic UI border beam, and Motion. shadcn stays on inputs, switches, and alerts. SplashCursor is not mounted on the live table or in the Discord Activity. Specimen previews from @hum2a/playground stay in sandboxed frames because that package, at the version the game installed, exports catalogue data rather than host components.\n\nInside Discord, the PartyKit socket uses the iframe host at /party so the Activity proxy can forward it. POST /api/interactions verifies Discord’s signature and answers /imposter with a launch button. scripts/register-discord-commands.mjs registers the command. The pull request that added it says nothing in that change was deployed.",
+            "image": "/images/Imposter/detail.png",
+            "imageAlt": "Imposter how to play heading above a card that says One word. Make it count."
           }
         ],
         "decisions": [
           {
             "choice": "Server-authoritative PartyKit rooms",
-            "why": "The imposter’s role and the secret word must never be inferable from the client bundle or the network tab.",
+            "why": "The imposter’s role and the secret word must never be inferable from the client bundle. server/package.json still depends on partykit.",
             "tradeoff": "Every state change is a round trip; the client cannot resolve rounds optimistically."
           },
           {
-            "choice": "One React client for Discord and the web",
-            "why": "Discord’s Embedded App SDK renders a normal web app, so both surfaces share everything but the auth shim.",
-            "tradeoff": "Discord’s iframe sandbox and CSP constrain what the web build can assume."
+            "choice": "Redact role and word per socket",
+            "why": "A previous payload told every client who the imposter was. Each viewer now receives only their own flag and word until reveal.",
+            "tradeoff": "Spectators cannot see the secret during the round, which is the point of the fix."
           },
           {
-            "choice": "i18next from the start",
-            "why": "Party games spread by word of mouth, which crosses languages quickly.",
-            "tradeoff": "Every copy change becomes a translation change."
+            "choice": "React Bits, Magic UI, and Motion for the chrome",
+            "why": "The previous UI read as a settings panel. These libraries carry the party-game tone, with reduced motion handled inside the React Bits components.",
+            "tradeoff": "The vendored React Bits files are outside the normal ESLint rules. Specimen CSS stays in iframes and is not the button system."
           }
         ],
-        "outcome": "Playable at imposter-game.site and as a Discord Activity inside voice channels, with server-authoritative rounds on PartyKit, Supabase persistence, PWA install, and Playwright coverage."
+        "outcome": "The repository homepage is https://imposter-game.site, and that hostname resolves. The client is a React app on Cloudflare Pages, with PartyKit as the game server and an optional Supabase profile store.\n\nThe December 2026 merges finish the site pages, stop the role leak, restyle the UI, and add the /imposter Discord command in the Worker source. The pull request that added the command says that change was not deployed. The game server dependency is still PartyKit."
+      },
+      "repoUrl": "https://github.com/Hum2a/imposter-game",
+      "status": "live",
+      "highlights": [
+        "Landing, about, how to play, and a 404 sit around the table. /play and ?room= still enter the game. Discord and the Playwright mock still load the table from /.",
+        "Each socket receives only that player’s word and isImposter flag. Both words and every flag go out only in the reveal phase (redactSecretsForViewer).",
+        "The UI pass uses React Bits, Magic UI, and Motion. @hum2a/playground specimens on the marketing pages stay in sandboxed iframes.",
+        "The Discord Activity connects PartyKit through /party on the iframe host. The Worker answers /imposter with a launch button. The pull request that added the command says that Worker was not deployed."
+      ],
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:12:58.032Z",
+          "repo": "Hum2a/imposter-game",
+          "description": "Real-time “imposter” word game for Discord Activities: React + Vite client, Partykit game server, Discord Embedded App SDK, and a small Cloudflare Worker for OAuth token exchange.",
+          "topics": [
+            "css",
+            "html",
+            "plpgsql",
+            "python",
+            "supabase",
+            "typescript"
+          ],
+          "homepage": "https://imposter-game.site",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-10T10:11:33Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 27,
+              "title": "Restyle Imposter so it feels like a party game",
+              "mergedAt": "2026-12-10T07:32:36Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -2122,7 +2263,9 @@
       "visible": true,
       "featured": true,
       "priority": 1,
-      "categories": ["website"],
+      "categories": [
+        "website"
+      ],
       "dateAdded": "2026-10-29",
       "dateUpdated": "2026-10-29",
       "embeddable": false,
@@ -2132,10 +2275,22 @@
         "role": "Lead engineer — Next.js 16 architecture, Cloudflare Workers migration, interactive UI, forms, and automated QA",
         "timeline": "2026 · Squarespace cutover to Cloudflare Workers (lifesmartfinance.com)",
         "metrics": [
-          { "value": "18", "label": "App Router pages" },
-          { "value": "100", "label": "Lighthouse mobile accessibility" },
-          { "value": "16", "label": "legacy Squarespace 301 redirects" },
-          { "value": "0", "label": "CMS, database, or tracking cookies" }
+          {
+            "value": "18",
+            "label": "App Router pages"
+          },
+          {
+            "value": "100",
+            "label": "Lighthouse mobile accessibility"
+          },
+          {
+            "value": "16",
+            "label": "legacy Squarespace 301 redirects"
+          },
+          {
+            "value": "0",
+            "label": "CMS, database, or tracking cookies"
+          }
         ],
         "problem": "LifeSmart Education Ltd runs gamified financial education programmes across UK schools, corporate and public-sector partners (including SP ZeroFinance and the Bank of England), and community charities—but its legacy Squarespace site could not deliver bespoke interactive showcases, strict privacy controls, or edge performance.\n\nThe rebuild had to communicate three distinct offerings without a CMS or database, preserve high-authority inbound links from institutional partners, collect zero student data across all enquiry flows, and remain completely usable before hydration or with JavaScript disabled.",
         "sections": [
@@ -2944,6 +3099,55 @@
           }
         ],
         "outcome": "Live at dadjokes.humza.website — a finished, single-purpose Ember app that served its real purpose of learning the framework. The joke client is published on npm as @hum2a/dadjoke: a typed, zero-dependency client for the browser, Node, and the terminal, with random jokes, search, and an offline fallback."
+      },
+      "status": "live",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:12:59.647Z",
+          "repo": "Hum2a/dad-joke-generator",
+          "description": "Ember app that shows one dad joke at a time from the icanhazdadjoke API.",
+          "topics": [
+            "cloudflare-workers",
+            "css",
+            "dad-jokes",
+            "ember",
+            "emberjs",
+            "github-pages",
+            "humor",
+            "icanhazdadjoke",
+            "javascript",
+            "jokes",
+            "nodejs"
+          ],
+          "homepage": "https://dadjokes.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T17:18:12Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 3,
+              "title": "Deploy to dadjokes.humza.website on Cloudflare Workers",
+              "mergedAt": "2026-12-08T17:18:12Z"
+            },
+            {
+              "number": 2,
+              "title": "Add @hum2a/dadjoke, a zero-dependency joke client and CLI",
+              "mergedAt": "2026-12-08T13:38:02Z"
+            },
+            {
+              "number": 1,
+              "title": "Polish GitHub docs for Dad Joke Generator",
+              "mergedAt": "2026-12-08T12:34:52Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@hum2a/dadjoke",
+            "version": "0.1.0",
+            "weeklyDownloads": 203
+          },
+          "error": null
+        }
       }
     },
     {
@@ -3011,6 +3215,57 @@
           }
         ],
         "outcome": "Live at doomscroll.humza.website — a deliberately harmless infinite feed that never runs out of facts. The facts client is the npm package doomscroll-facts: random facts from the Useless Facts API, an offline fallback, a React infinite-scroll hook, and a CLI."
+      },
+      "status": "live",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:13:00.852Z",
+          "repo": "Hum2a/infinite-scroll-facts",
+          "description": "Cyberpunk React app that endlessly scrolls random facts from the Useless Facts API.",
+          "topics": [
+            "cloudflare-workers",
+            "create-react-app",
+            "css",
+            "cyberpunk",
+            "doomscroll",
+            "fun-facts",
+            "infinite-scroll",
+            "javascript",
+            "node",
+            "react",
+            "trivia",
+            "useless-facts",
+            "web-app"
+          ],
+          "homepage": "https://doomscroll.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T17:18:24Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 3,
+              "title": "Deploy to doomscroll.humza.website on Cloudflare Workers",
+              "mergedAt": "2026-12-08T17:18:24Z"
+            },
+            {
+              "number": 2,
+              "title": "Add the doomscroll-facts npm package",
+              "mergedAt": "2026-12-08T13:38:13Z"
+            },
+            {
+              "number": 1,
+              "title": "Document DoomScroll and add GitHub community files",
+              "mergedAt": "2026-12-08T12:37:05Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "doomscroll-facts",
+            "version": "0.1.0",
+            "weeklyDownloads": null
+          },
+          "error": null
+        }
       }
     },
     {
@@ -3219,6 +3474,54 @@
           }
         ],
         "outcome": "Live at https://pngtosvg.humza.website. The tracer is published on npm as pngtosvg.js, for the browser, Node, and the command line."
+      },
+      "status": "live",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:13:02.179Z",
+          "repo": "Hum2a/PNGtoSVG",
+          "description": "Angular and Express app that traces a PNG with Potrace and previews the SVG.",
+          "topics": [
+            "angular",
+            "express",
+            "expressjs",
+            "image-conversion",
+            "jimp",
+            "multer",
+            "ngx-file-drop",
+            "nodejs",
+            "png",
+            "potrace",
+            "scss",
+            "sharp",
+            "svg",
+            "typescript",
+            "vector-graphics"
+          ],
+          "homepage": "https://pngtosvg.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T21:39:57Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 2,
+              "title": "Trace PNG, JPG, and WebP to SVG in the browser",
+              "mergedAt": "2026-12-08T13:37:51Z"
+            },
+            {
+              "number": 1,
+              "title": "Document PNGtoSVG and add GitHub community files",
+              "mergedAt": "2026-12-08T12:40:19Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "pngtosvg.js",
+            "version": "1.0.0",
+            "weeklyDownloads": 278
+          },
+          "error": null
+        }
       }
     },
     {
@@ -3370,7 +3673,11 @@
       "visible": true,
       "featured": false,
       "priority": 2,
-      "categories": ["website", "extension", "library"],
+      "categories": [
+        "website",
+        "extension",
+        "library"
+      ],
       "dateAdded": "2026-10-20",
       "dateUpdated": "2026-12-08",
       "embeddable": true,
@@ -3382,9 +3689,18 @@
         "role": "Developer — chess studio, browser extension, and Cloudflare deployment setup.",
         "timeline": "October 2026 · web studio and browser extension",
         "metrics": [
-          { "value": "2", "label": "Ways to open the studio" },
-          { "value": "5", "label": "Maximum engine lines" },
-          { "value": "8–30", "label": "Search depth range" }
+          {
+            "value": "2",
+            "label": "Ways to open the studio"
+          },
+          {
+            "value": "5",
+            "label": "Maximum engine lines"
+          },
+          {
+            "value": "8–30",
+            "label": "Search depth range"
+          }
         ],
         "problem": "When teaching chess, you often need to pause at a position and ask what would happen if a player chose a different move. A useful lesson needs a board students can follow, candidate moves they can compare, and a way to return to the game.\n\nPositions can come from a diagram, a saved game, or an analysis tab. The studio brings them onto one board so teachers and learners can explore the same position and share it for later study.",
         "sections": [
@@ -3425,6 +3741,59 @@
           }
         ],
         "outcome": "The browser studio is live with on-device Stockfish analysis, a position editor, and FEN and PGN workflows. The Chromium extension is available as an unpacked build from the public source and can open the same studio or follow a supported analysis or replay board.\n\nThe typed analysis client is published on npm as @hum2a/stockfish-studio: on-device Stockfish 19 for study and review, in the browser and in Node. It is not for use during a game you are playing.\n\nUse board tracking for study and replay where the source site's rules allow engine assistance. The repository documents limitations for canvas-only and video sources."
+      },
+      "status": "live",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:13:03.901Z",
+          "repo": "Hum2a/Stockfish",
+          "description": "On-device Stockfish 19 chess studio for teaching: local analysis board, a Chromium extension that records and comments on broadcasts and finished games. Engine help stays off during your own games.",
+          "topics": [
+            "browser-extension",
+            "chess",
+            "chess-analysis",
+            "cloudflare-workers",
+            "edtech",
+            "javascript",
+            "manifest-v3",
+            "stockfish",
+            "teaching",
+            "webassembly"
+          ],
+          "homepage": "https://stockfish.humza.website/",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T13:38:34Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 4,
+              "title": "Add @hum2a/stockfish-studio analysis package",
+              "mergedAt": "2026-12-08T13:38:35Z"
+            },
+            {
+              "number": 3,
+              "title": "Document the chess studio and add community files",
+              "mergedAt": "2026-12-08T12:36:22Z"
+            },
+            {
+              "number": 2,
+              "title": "Follow a chosen tab and detect the page automatically",
+              "mergedAt": "2026-11-28T16:48:12Z"
+            },
+            {
+              "number": 1,
+              "title": "Add a Chess.com commentary overlay for spectating and streams",
+              "mergedAt": "2026-11-28T14:47:30Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@hum2a/stockfish-studio",
+            "version": "0.1.0",
+            "weeklyDownloads": 193
+          },
+          "error": null
+        }
       }
     },
     {
@@ -3461,7 +3830,9 @@
       "visible": true,
       "featured": true,
       "priority": 2,
-      "categories": ["website"],
+      "categories": [
+        "website"
+      ],
       "dateAdded": "2026-11-12",
       "dateUpdated": "2026-11-12",
       "embeddable": false,
@@ -3471,10 +3842,22 @@
         "role": "Engineering contributor — parking data pipeline, rules engine, map UI, and Cloudflare deploy.",
         "timeline": "Started 2025 · UK-wide v0.2.0 live November 2026",
         "metrics": [
-          { "value": "200,025", "label": "OSM on-street features" },
-          { "value": "74", "label": "council parking layers" },
-          { "value": "3,541", "label": "UK speed cameras" },
-          { "value": "8,849", "label": "Camden bays mapped" }
+          {
+            "value": "200,025",
+            "label": "OSM on-street features"
+          },
+          {
+            "value": "74",
+            "label": "council parking layers"
+          },
+          {
+            "value": "3,541",
+            "label": "UK speed cameras"
+          },
+          {
+            "value": "8,849",
+            "label": "Camden bays mapped"
+          }
         ],
         "problem": "UK kerbside parking is split across hundreds of council portals, AppyWay snapshots and OpenStreetMap. Most products fill the gaps with a guess: an untagged road looks free, a controlled zone looks like a street, and the driver only finds out after a ticket.\n\nFree Parking Finder takes the opposite position. A blank road is not free parking. A zone is never a free street. A missing OpenStreetMap tag is not drawn. The result is a UK-wide map that is honest about what it does not know, and fast enough to use at the kerb.",
         "sections": [
@@ -3531,7 +3914,7 @@
     {
       "id": "bombaclart",
       "name": "bombaclart.js",
-      "description": "Eighteen original bombaclart clips, typed for the browser, Node, and the terminal.",
+      "description": "Thirty original bombaclart clips in the repository. npm 1.0.0 and the live docs still ship the first eighteen.",
       "logo": "Bombaclart.svg",
       "gradient": "linear-gradient(135deg, #1c1914 0%, #3f4d1c 50%, #d6f25a 100%)",
       "route": "/bombaclart",
@@ -3564,27 +3947,27 @@
         "website"
       ],
       "dateAdded": "2026-12-08",
-      "dateUpdated": "2026-12-08",
+      "dateUpdated": "2026-12-10",
       "embeddable": true,
       "liveUrl": "https://bombaclart.humza.website",
       "repoUrl": "https://github.com/Hum2a/bombaclart.js",
       "npm": "bombaclart.js",
       "caseStudy": {
-        "claim": "Eighteen original bombaclart clips, typed for the browser, Node, and the terminal.",
+        "claim": "Original bombaclart clips for the browser, Node, and the terminal. The repo now has thirty; npm 1.0.0 still ships eighteen.",
         "role": "Sole author — sound library, CLI, React hook, docs site, and Cloudflare deploy.",
-        "timeline": "Shipped December 2026 · live at bombaclart.humza.website · on npm",
+        "timeline": "December 2026 · live at bombaclart.humza.website · npm bombaclart.js 1.0.0",
         "metrics": [
           {
+            "value": "30",
+            "label": "clips in the repository after the Kokoro voices"
+          },
+          {
             "value": "18",
-            "label": "original clips"
+            "label": "clips in npm 1.0.0 and on the live docs"
           },
           {
             "value": "0",
             "label": "runtime dependencies"
-          },
-          {
-            "value": "Node 18+",
-            "label": "engines field"
           }
         ],
         "problem": "A bombaclart sting is the kind of thing people paste in from a ripped meme: no types, no licence, and a file that may not survive a bundler. That is a bad dependency for a button, an error hook, or a CLI joke.\n\nHumza wanted the phrase as a small library he could actually ship: original audio, one typed play() call, and the same ids in the browser, in Node, and from npx.",
@@ -3593,7 +3976,7 @@
             "title": "A typed clip, three runtimes",
             "body": "play(\"classic\") is the whole API surface that matters. Omit the id and it picks at random. The handle can stop, loop, change rate, and resolve when playback ends. The browser build uses an audio element. Node shells out to afplay, Windows MediaPlayer, or Linux ffplay / mpg123 / paplay, and throws BombaclartError with NO_PLAYER when none of those exist.\n\nEach file is a static new URL(...), so Vite and webpack can bundle soundUrl() or bombaclart.js/sounds/hype.mp3. React is optional: useBombaclart from bombaclart.js/react stops playback on unmount.",
             "image": "/images/Bombaclart/hero.png",
-            "imageAlt": "bombaclart.js docs homepage with the title, a play button, clip count 18, and zero runtime dependencies."
+            "imageAlt": "bombaclart.js docs homepage with an 18-clip badge, a play button, and a clip count of 18."
           },
           {
             "title": "Soundboard on the docs site",
@@ -3622,7 +4005,7 @@
           {
             "choice": "MP3 and Ogg, both in the published files list",
             "why": "MP3 is the practical default. Ogg covers players and bundlers that want Vorbis. afplay and the Windows player do not decode Ogg, so those paths use ffplay.",
-            "tradeoff": "Eighteen clips times two formats increases package size versus a single encode."
+            "tradeoff": "Two encodes per clip increases package size versus a single format. afplay and the Windows player do not decode Ogg, so those paths use ffplay."
           },
           {
             "choice": "Docs as a separate workspace on a Cloudflare Worker",
@@ -3630,7 +4013,67 @@
             "tradeoff": "Two TypeScript projects and a docs prebuild that compiles the library first. The Worker is static assets plus SPA fallback, not a dynamic API."
           }
         ],
-        "outcome": "bombaclart.js is on the public npm registry. The docs and soundboard are live at https://bombaclart.humza.website. GitHub Releases are set up to publish later versions with provenance. There is no hosted multiplayer board, no account system, and no separate HTTP API."
+        "outcome": "bombaclart.js 1.0.0 is on npm, and the docs site is at https://bombaclart.humza.website. The repository README counts thirty clips and says the live site still shows the 1.0.0 board of eighteen until the docs workflow deploys current main. There is no hosted multiplayer board and no separate HTTP API."
+      },
+      "status": "live",
+      "highlights": [
+        "Twelve new synthetic Kokoro voices landed in the repo (pull request #4), taking the clip list from 18 to 30.",
+        "The published package is still bombaclart.js 1.0.0, whose registry description says eighteen noises. The README says the live docs stay on that 18-clip board until the docs deploy runs."
+      ],
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-10T10:13:05.322Z",
+          "repo": "Hum2a/bombaclart.js",
+          "description": "Thirty bombaclart noises, typed for the browser, Node, and the terminal.",
+          "topics": [
+            "audio",
+            "cli",
+            "javascript",
+            "meme",
+            "npm",
+            "react",
+            "soundboard",
+            "typescript"
+          ],
+          "homepage": "https://bombaclart.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-10T07:04:56Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 6,
+              "title": "Document the package and add the standard community files",
+              "mergedAt": "2026-12-08T12:28:14Z"
+            },
+            {
+              "number": 5,
+              "title": "Add Cloudflare deploy workflow for the docs site",
+              "mergedAt": "2026-12-08T10:49:32Z"
+            },
+            {
+              "number": 4,
+              "title": "Add 12 new synthetic Kokoro voices (18 -> 30 sounds)",
+              "mergedAt": "2026-12-08T10:00:08Z"
+            },
+            {
+              "number": 3,
+              "title": "Add portfolio entry brief for bombaclart.js",
+              "mergedAt": "2026-12-08T07:13:34Z"
+            },
+            {
+              "number": 2,
+              "title": "Link the published npm package and docs site",
+              "mergedAt": "2026-12-08T01:18:38Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "bombaclart.js",
+            "version": "1.0.0",
+            "weeklyDownloads": 326
+          },
+          "error": null
+        }
       }
     },
     {

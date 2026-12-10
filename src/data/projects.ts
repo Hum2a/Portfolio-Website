@@ -8,6 +8,15 @@ export type ProjectCategoryId =
   | 'library'
   | 'game';
 
+/** Publication state shown on cards and case studies. */
+export type ProjectStatus = 'live' | 'deploying' | 'published';
+
+export const PROJECT_STATUS_LABEL: Record<ProjectStatus, string> = {
+  live: 'Live',
+  deploying: 'Deploying',
+  published: 'Published',
+};
+
 export type CaseStudyMetric = { value: string; label: string };
 export type CaseStudySection = {
   title: string;
@@ -51,6 +60,18 @@ export interface Project {
   repoUrl?: string;
   /** Published npm package name, for example `pngtosvg.js` or `@hum2a/dadjoke`. */
   npm?: string;
+  /** live, deploying, or published. Omitted when the entry has no status to show. */
+  status?: ProjectStatus;
+  /** Short, sourced notes about what changed recently. */
+  highlights?: string[];
+  /**
+   * Sync metadata. `unlock` names fields a remote portfolio.json may overwrite.
+   * `observed` is the last GitHub and npm snapshot and is not rendered.
+   */
+  sync?: {
+    unlock?: string[];
+    observed?: Record<string, unknown>;
+  };
   /** When true, attempt iframe embed; default false — never ship a failing iframe */
   embeddable?: boolean;
   /** Case study published but product not publicly launched — locks grid/featured cards */

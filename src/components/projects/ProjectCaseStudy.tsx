@@ -15,6 +15,7 @@ import {
   getNpmVersionBadgeUrl,
   getProjectLogoSrc,
   getProjectPreviewSrc,
+  PROJECT_STATUS_LABEL,
   type Project,
 } from '../../data/projects';
 import '../../projects/project-shared.css';
@@ -76,6 +77,12 @@ const ProjectCaseStudy: React.FC<Props> = ({ project }) => {
             <span>{cs.role}</span>
             <span aria-hidden="true">·</span>
             <span>{cs.timeline}</span>
+            {project.status && PROJECT_STATUS_LABEL[project.status] && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>Status: {PROJECT_STATUS_LABEL[project.status]}</span>
+              </>
+            )}
           </div>
           <ul className="case-study-tags" aria-label="Tech stack">
             {techPills.map((tag) => (
@@ -153,6 +160,21 @@ const ProjectCaseStudy: React.FC<Props> = ({ project }) => {
               <li key={m.label} className="case-study-metric surface-2">
                 <span className="case-study-metric-value">{m.value}</span>
                 <span className="case-study-metric-label">{m.label}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {project.highlights && project.highlights.length > 0 && (
+        <section className="case-study-section" aria-labelledby="highlights-heading">
+          <h2 id="highlights-heading" className="case-study-h2">
+            What&apos;s new
+          </h2>
+          <ul className="case-study-highlights">
+            {project.highlights.map((item) => (
+              <li key={item} className="case-study-prose">
+                {item}
               </li>
             ))}
           </ul>

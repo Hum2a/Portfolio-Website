@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://humza-butt.space/schemas/portfolio-entry.schema.json",
+  "title": "Remote portfolio entry",
+  "description": "Drop this file in a project repo as portfolio.json, or nest the same object under the package.json key \"portfolio\". The portfolio sync reads it and will not overwrite locked fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "summary"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Display name."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "One-line card description. No features that are not in the repo."
+    },
+    "highlights": {
+      "type": "array",
+      "maxItems": 8,
+      "description": "What changed recently. One sentence each, sourced from merged work.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "enum": ["website", "mobile", "desktop", "extension", "library", "game"]
+      }
+    },
+    "liveUrl": {
+      "type": "string",
+      "pattern": "^https://",
+      "description": "Public site. Omit when there is no deployment yet."
+    },
+    "repoUrl": {
+      "type": "string",
+      "pattern": "^https://github\\.com/"
+    },
+    "npm": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Published package name, including the scope, for example @hum2a/playground."
+    },
+    "status": {
+      "enum": ["live", "deploying", "published"],
+      "description": "deploying when the product is not publicly reachable yet."
+    },
+    "screenshots": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hero": { "type": "string" },
+        "detail": { "type": "string" },
+        "mobile": { "type": "string" }
+      }
+    }
+  }
+}

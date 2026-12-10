@@ -458,13 +458,22 @@
     "height": 800,
     "dominantColor": "#f8f8e8"
   },
+  "/images/Bombaclart/hero-mobile.png": {
+    "src": "/images/Bombaclart/hero-mobile.png",
+    "webp": "/images/Bombaclart/hero-mobile.webp",
+    "avif": "/images/Bombaclart/hero-mobile.avif",
+    "blur": "/images/_blur/Bombaclart/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/Bombaclart/hero.png": {
     "src": "/images/Bombaclart/hero.png",
     "webp": "/images/Bombaclart/hero.webp",
     "avif": "/images/Bombaclart/hero.avif",
     "blur": "/images/_blur/Bombaclart/hero.blur.webp",
     "width": 1280,
-    "height": 800,
+    "height": 720,
     "dominantColor": "#f8f8e8"
   },
   "/images/Breathapplyser/breathapp.png": {
@@ -800,6 +809,15 @@
     "height": 1916,
     "dominantColor": "#282838"
   },
+  "/images/DadJokeGenerator/hero-mobile.png": {
+    "src": "/images/DadJokeGenerator/hero-mobile.png",
+    "webp": "/images/DadJokeGenerator/hero-mobile.webp",
+    "avif": "/images/DadJokeGenerator/hero-mobile.avif",
+    "blur": "/images/_blur/DadJokeGenerator/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f86868"
+  },
   "/images/DadJokeGenerator/hero.png": {
     "src": "/images/DadJokeGenerator/hero.png",
     "webp": "/images/DadJokeGenerator/hero.webp",
@@ -844,6 +862,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#f8f8f8"
+  },
+  "/images/DoomScroll/hero-mobile.png": {
+    "src": "/images/DoomScroll/hero-mobile.png",
+    "webp": "/images/DoomScroll/hero-mobile.webp",
+    "avif": "/images/DoomScroll/hero-mobile.avif",
+    "blur": "/images/_blur/DoomScroll/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080808"
   },
   "/images/DoomScroll/hero.png": {
     "src": "/images/DoomScroll/hero.png",
@@ -1068,6 +1095,15 @@
     "blur": "/images/_blur/Imposter/detail.blur.webp",
     "width": 1280,
     "height": 720,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/Imposter/hero-mobile.png": {
+    "src": "/images/Imposter/hero-mobile.png",
+    "webp": "/images/Imposter/hero-mobile.webp",
+    "avif": "/images/Imposter/hero-mobile.avif",
+    "blur": "/images/_blur/Imposter/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
     "dominantColor": "#f8f8f8"
   },
   "/images/Imposter/hero.png": {
@@ -1817,6 +1853,15 @@
     "height": 720,
     "dominantColor": "#081818"
   },
+  "/images/PngToSvg/hero-mobile.png": {
+    "src": "/images/PngToSvg/hero-mobile.png",
+    "webp": "/images/PngToSvg/hero-mobile.webp",
+    "avif": "/images/PngToSvg/hero-mobile.avif",
+    "blur": "/images/_blur/PngToSvg/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/PngToSvg/hero.png": {
     "src": "/images/PngToSvg/hero.png",
     "webp": "/images/PngToSvg/hero.webp",
@@ -1898,14 +1943,23 @@
     "height": 889,
     "dominantColor": "#181818"
   },
+  "/images/SpecimenArchive/hero-mobile.png": {
+    "src": "/images/SpecimenArchive/hero-mobile.png",
+    "webp": "/images/SpecimenArchive/hero-mobile.webp",
+    "avif": "/images/SpecimenArchive/hero-mobile.avif",
+    "blur": "/images/_blur/SpecimenArchive/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/SpecimenArchive/hero.png": {
     "src": "/images/SpecimenArchive/hero.png",
     "webp": "/images/SpecimenArchive/hero.webp",
     "avif": "/images/SpecimenArchive/hero.avif",
     "blur": "/images/_blur/SpecimenArchive/hero.blur.webp",
     "width": 1280,
-    "height": 800,
-    "dominantColor": "#181818"
+    "height": 720,
+    "dominantColor": "#f8f8e8"
   },
   "/images/SpecimenArchive/playground.png": {
     "src": "/images/SpecimenArchive/playground.png",
@@ -1925,13 +1979,22 @@
     "height": 1023,
     "dominantColor": "#181818"
   },
+  "/images/StockfishStudio/hero-mobile.png": {
+    "src": "/images/StockfishStudio/hero-mobile.png",
+    "webp": "/images/StockfishStudio/hero-mobile.webp",
+    "avif": "/images/StockfishStudio/hero-mobile.avif",
+    "blur": "/images/_blur/StockfishStudio/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/StockfishStudio/hero.png": {
     "src": "/images/StockfishStudio/hero.png",
     "webp": "/images/StockfishStudio/hero.webp",
     "avif": "/images/StockfishStudio/hero.avif",
     "blur": "/images/_blur/StockfishStudio/hero.blur.webp",
-    "width": 1065,
-    "height": 1023,
+    "width": 1280,
+    "height": 720,
     "dominantColor": "#f8f8e8"
   },
   "/images/StockfishStudio/tracking.png": {

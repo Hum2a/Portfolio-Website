@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Hum2a/Portfolio-Website/master/schemas/portfolio-entry.schema.json",
+  "title": "Project name",
+  "summary": "One sentence a stranger can verify from this repository.",
+  "highlights": [
+    "What merged recently, in one sentence."
+  ],
+  "tags": ["TypeScript", "React"],
+  "categories": ["website"],
+  "liveUrl": "https://example.com",
+  "npm": "@scope/package",
+  "status": "live",
+  "screenshots": {
+    "hero": "docs/media/hero.png",
+    "mobile": "docs/media/mobile.png"
+  }
+}
