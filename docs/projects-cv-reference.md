@@ -28,7 +28,7 @@
 | **Auth** | Auth.js, Better Auth, Supabase Auth, magic links, OAuth (Google, Discord), RLS |
 | **Payments & Email** | Stripe (checkout + webhooks), Resend |
 | **AI / ML** | OpenAI API, NLP, sentiment analysis, AI report generation |
-| **Realtime** | WebSockets, PartyKit, Firebase Realtime Database |
+| **Realtime** | WebSockets, PartyServer, Durable Objects, Firebase Realtime Database |
 | **Geospatial** | OpenLayers, PostGIS, ST_DWithin geography queries |
 | **DevOps** | Cloudflare Workers/Pages/Containers, Docker, GitHub Actions, Render, Vercel, Wrangler, OpenNext |
 | **Testing** | Vitest, Playwright, Supertest, xUnit |
@@ -173,16 +173,16 @@ Ministry of Justice · Doppelgan-Car · Tindev
 | | |
 |---|---|
 | **Type** | Real-time multiplayer party game (Discord Activity + web/PWA) |
-| **What it does** | Word imposter party game — players get a secret word (or a different word if they're the imposter), submit one-word clues across timed rounds, then vote. Ships as a Discord Activity embedded in voice channels and as a standalone web/PWA. One React client, one authoritative PartyKit game server validating every phase, clue, and vote. |
+| **What it does** | Word imposter party game — players get a secret word (or a different word if they're the imposter), submit one-word clues across timed rounds, then vote. Ships as a web/PWA and as a Discord Activity client. One React client, one PartyServer Durable Object validating every phase, clue, and vote. The Discord portal URL mapping is still pending, so the `/imposter` command is not live in Discord yet. |
 | **Live URL** | https://imposter-game.site |
 | **Featured** | Yes |
-| **Best for roles mentioning** | Realtime, WebSockets, PartyKit, Discord, games, React, Cloudflare, multiplayer state machines |
+| **Best for roles mentioning** | Realtime, WebSockets, PartyServer, Durable Objects, Discord, games, React, Cloudflare, multiplayer state machines |
 
-**Technologies:** React 19, Vite 8, TypeScript 5.9, Tailwind CSS v4, PartyKit, partysocket, @discord/embedded-app-sdk, Cloudflare Pages + Worker (OAuth proxy), Supabase (optional profiles/history), i18next, Playwright, GitHub Actions
+**Technologies:** React 19, Vite 8, TypeScript 5.9, Tailwind CSS v4, PartyServer, Durable Objects, partysocket, @discord/embedded-app-sdk, Cloudflare Pages + Workers (game server and OAuth), Supabase (optional profiles/history), i18next, Playwright, GitHub Actions
 
 **Key features / talking points:**
 - Authoritative server-side game state machine (lobby → clues → voting → reveal)
-- Same React app in Discord iframe and browser — shared PartyKit host
+- Same React app in the Discord iframe and the browser — shared PartyServer host (`imposter-party`)
 - Cloudflare Worker proxies Discord OAuth (client secret never in browser)
 - Join hardening: Discord verification, party JWT, rate limits
 - Guest play on web; optional cloud profiles with RLS
@@ -587,7 +587,8 @@ Use this table to find which projects demonstrate a given technology:
 | **Stripe** | Recount, Networth Tool, BakesByOlayide |
 | **OpenAI / AI** | Recount, Mentage, Therabot, CulinAIry, Contrarian, BiasLens (NLP), Doppelgan-Car |
 | **Chrome Extension** | Recount |
-| **PartyKit / WebSockets** | Imposter, Bgr8 (messaging), Tindev (WebRTC) |
+| **PartyServer / Durable Objects** | Imposter |
+| **WebSockets** | Imposter, Bgr8 (messaging), Tindev (WebRTC) |
 | **Discord SDK** | Imposter |
 | **OpenLayers / GIS** | FireWatch |
 | **PWA** | Monzo 1p, Networth Tool, Imposter, Breathapplyser |
