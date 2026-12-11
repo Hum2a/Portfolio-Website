@@ -455,16 +455,16 @@
     "avif": "/images/Bombaclart/detail.avif",
     "blur": "/images/_blur/Bombaclart/detail.blur.webp",
     "width": 1280,
-    "height": 800,
-    "dominantColor": "#f8f8e8"
+    "height": 720,
+    "dominantColor": "#f8f8f8"
   },
   "/images/Bombaclart/hero-mobile.png": {
     "src": "/images/Bombaclart/hero-mobile.png",
     "webp": "/images/Bombaclart/hero-mobile.webp",
     "avif": "/images/Bombaclart/hero-mobile.avif",
     "blur": "/images/_blur/Bombaclart/hero-mobile.blur.webp",
-    "width": 780,
-    "height": 1688,
+    "width": 390,
+    "height": 844,
     "dominantColor": "#f8f8e8"
   },
   "/images/Bombaclart/hero.png": {
@@ -1087,6 +1087,24 @@
     "width": 565,
     "height": 881,
     "dominantColor": "#181828"
+  },
+  "/images/Herald/detail.png": {
+    "src": "/images/Herald/detail.png",
+    "webp": "/images/Herald/detail.webp",
+    "avif": "/images/Herald/detail.avif",
+    "blur": "/images/_blur/Herald/detail.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#181818"
+  },
+  "/images/Herald/hero.png": {
+    "src": "/images/Herald/hero.png",
+    "webp": "/images/Herald/hero.webp",
+    "avif": "/images/Herald/hero.avif",
+    "blur": "/images/_blur/Herald/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#080808"
   },
   "/images/Imposter/detail.png": {
     "src": "/images/Imposter/detail.png",
@@ -2005,6 +2023,33 @@
     "width": 1065,
     "height": 1023,
     "dominantColor": "#181818"
+  },
+  "/images/TakeYourDay/detail.png": {
+    "src": "/images/TakeYourDay/detail.png",
+    "webp": "/images/TakeYourDay/detail.webp",
+    "avif": "/images/TakeYourDay/detail.avif",
+    "blur": "/images/_blur/TakeYourDay/detail.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#280808"
+  },
+  "/images/TakeYourDay/hero.png": {
+    "src": "/images/TakeYourDay/hero.png",
+    "webp": "/images/TakeYourDay/hero.webp",
+    "avif": "/images/TakeYourDay/hero.avif",
+    "blur": "/images/_blur/TakeYourDay/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#380818"
+  },
+  "/images/TakeYourDay/settings.png": {
+    "src": "/images/TakeYourDay/settings.png",
+    "webp": "/images/TakeYourDay/settings.webp",
+    "avif": "/images/TakeYourDay/settings.avif",
+    "blur": "/images/_blur/TakeYourDay/settings.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#080808"
   },
   "/images/Tetris/detail.png": {
     "src": "/images/Tetris/detail.png",

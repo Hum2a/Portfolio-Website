@@ -456,7 +456,7 @@
         "library"
       ],
       "dateAdded": "2026-08-06",
-      "dateUpdated": "2026-12-10",
+      "dateUpdated": "2026-12-11",
       "embeddable": false,
       "liveUrl": "https://playground.humza-butt.space",
       "repoUrl": "https://github.com/Hum2a/playground",
@@ -532,7 +532,7 @@
             "tradeoff": "Importing the package root loads the components, so that entry needs the React peer. Data-only Node scripts use @hum2a/playground/specimens or @hum2a/playground/catalog."
           }
         ],
-        "outcome": "The archive is served from the Cloudflare Pages project playground. The hostname that resolves is https://playground.humza-butt.space. The package homepage and the wrangler comment name https://playground.humza.website, and that name has no DNS record.\n\n@hum2a/playground 0.2.0 is on npm with the component kit, styles.css, the 651-specimen catalogue, and the specimen CLI. The site is still a static catalogue: no accounts, no server-side search, and publishing the site is a commit."
+        "outcome": "The archive is served from the Cloudflare Pages project playground. The hostname that resolves is https://playground.humza-butt.space. The package homepage and the wrangler comment name https://playground.humza.website, and that name has no DNS record.\n\n@hum2a/playground 0.2.0 is on npm with the component kit, styles.css, the 651-specimen catalogue, and the specimen CLI. The site is still a static catalogue: no accounts, no server-side search, and publishing the site is a commit.\n\nGitHub release playground-v0.3.0 was published on 11 December 2026, and the package source on that tag is version 0.3.0. The npm registry latest is still 0.2.0. Release Please on master now publishes @hum2a/playground from the release job (pull request #19). That publish step was not in the workflow when the 0.3.0 GitHub release was created, so npm was not bumped. https://playground.humza.website still has no DNS record. The hostname that resolves is still https://playground.humza-butt.space."
       },
       "npm": "@hum2a/playground",
       "status": "live",
@@ -540,11 +540,12 @@
         "@hum2a/playground 0.2.0 ships a typed React kit: PlaygroundRoot, Button, IconButton, Card, Badge, Meter, Stat, Dialogue, SelectList, Tabs, TextField, Toggle, Notice, Dialog, ResultBanner, Countdown, Chip, Kbd, Spinner, Tooltip, LockPlate, Portrait, Tray, and SpecimenEmbed.",
         "Styles ship as @hum2a/playground/styles.css, in @layer components, for use on its own or after Tailwind v4.",
         "The package bundles the 651-specimen catalogue with source, spec, contract, recreate prompts, and adapt prompts, plus a React-free @hum2a/playground/catalog API.",
-        "The CLI is `npx playground specimen` with list, search, show, prompt, source, and copy. The package bin name is playground."
+        "The CLI is `npx playground specimen` with list, search, show, prompt, source, and copy. The package bin name is playground.",
+        "GitHub release playground-v0.3.0 (11 Dec 2026) tags the package at 0.3.0, including the kit accessibility fixes for dialog focus and meter readouts. The npm registry latest is still 0.2.0. Release Please now publishes from that release job (pull request #19); the 0.3.0 GitHub release was created before that publish step existed."
       ],
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:12:57.080Z",
+          "syncedAt": "2026-12-11T13:25:00.000Z",
           "repo": "Hum2a/playground",
           "description": "A catalogue of portable motion specimens with sandboxed previews and recreation prompts.",
           "topics": [
@@ -558,35 +559,39 @@
           ],
           "homepage": "https://playground.humza.website",
           "defaultBranch": "master",
-          "lastPush": "2026-12-10T10:12:39Z",
-          "latestRelease": null,
+          "lastPush": "2026-12-11T11:39:36Z",
+          "latestRelease": {
+            "tag": "playground-v0.3.0",
+            "name": "playground: v0.3.0",
+            "publishedAt": "2026-12-11T10:45:45Z"
+          },
           "recentPulls": [
+            {
+              "number": 19,
+              "title": "Publish @hum2a/playground from the Release Please job",
+              "mergedAt": "2026-12-11T11:39:30Z"
+            },
+            {
+              "number": 18,
+              "title": "chore: release master",
+              "mergedAt": "2026-12-11T10:45:36Z"
+            },
+            {
+              "number": 17,
+              "title": "Cut npm releases from Actions without a second publish",
+              "mergedAt": "2026-12-11T10:00:52Z"
+            },
             {
               "number": 16,
               "title": "Ship React components in @hum2a/playground 0.2.0",
               "mergedAt": "2026-12-10T08:37:35Z"
-            },
-            {
-              "number": 1,
-              "title": "Package the Specimen Archive as @hum2a/playground",
-              "mergedAt": "2026-12-08T07:13:45Z"
-            },
-            {
-              "number": 2,
-              "title": "Document Playground npm usage for humans and coding agents",
-              "mergedAt": "2026-12-08T09:28:34Z"
-            },
-            {
-              "number": 9,
-              "title": "License the archive under MIT and deploy from master",
-              "mergedAt": "2026-12-08T12:14:28Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "@hum2a/playground",
             "version": "0.2.0",
-            "weeklyDownloads": null
+            "weeklyDownloads": 457
           },
           "error": null
         }
@@ -3920,7 +3925,7 @@
     {
       "id": "bombaclart",
       "name": "bombaclart.js",
-      "description": "Thirty original bombaclart clips in the repository. npm 1.0.0 and the live docs still ship the first eighteen.",
+      "description": "Thirty original bombaclart clips for the browser, Node, and the terminal. npm 1.0.1 and the live docs both ship all thirty.",
       "logo": "Bombaclart.svg",
       "gradient": "linear-gradient(135deg, #1c1914 0%, #3f4d1c 50%, #d6f25a 100%)",
       "route": "/bombaclart",
@@ -3953,23 +3958,23 @@
         "website"
       ],
       "dateAdded": "2026-12-08",
-      "dateUpdated": "2026-12-10",
+      "dateUpdated": "2026-12-11",
       "embeddable": true,
       "liveUrl": "https://bombaclart.humza.website",
       "repoUrl": "https://github.com/Hum2a/bombaclart.js",
       "npm": "bombaclart.js",
       "caseStudy": {
-        "claim": "Original bombaclart clips for the browser, Node, and the terminal. The repo now has thirty; npm 1.0.0 still ships eighteen.",
+        "claim": "Original bombaclart clips for the browser, Node, and the terminal. The repository, npm 1.0.1, and the live docs all ship thirty.",
         "role": "Sole author — sound library, CLI, React hook, docs site, and Cloudflare deploy.",
-        "timeline": "December 2026 · live at bombaclart.humza.website · npm bombaclart.js 1.0.0",
+        "timeline": "December 2026 · live at bombaclart.humza.website · npm bombaclart.js 1.0.1",
         "metrics": [
           {
             "value": "30",
-            "label": "clips in the repository after the Kokoro voices"
+            "label": "clips in the repo, in npm 1.0.1, and on the live docs"
           },
           {
-            "value": "18",
-            "label": "clips in npm 1.0.0 and on the live docs"
+            "value": "1.0.1",
+            "label": "bombaclart.js on npm, published 10 Dec 2026"
           },
           {
             "value": "0",
@@ -3982,13 +3987,13 @@
             "title": "A typed clip, three runtimes",
             "body": "play(\"classic\") is the whole API surface that matters. Omit the id and it picks at random. The handle can stop, loop, change rate, and resolve when playback ends. The browser build uses an audio element. Node shells out to afplay, Windows MediaPlayer, or Linux ffplay / mpg123 / paplay, and throws BombaclartError with NO_PLAYER when none of those exist.\n\nEach file is a static new URL(...), so Vite and webpack can bundle soundUrl() or bombaclart.js/sounds/hype.mp3. React is optional: useBombaclart from bombaclart.js/react stops playback on unmount.",
             "image": "/images/Bombaclart/hero.png",
-            "imageAlt": "bombaclart.js docs homepage with an 18-clip badge, a play button, and a clip count of 18."
+            "imageAlt": "bombaclart.js docs homepage with a 30-clip badge, a play button, and a clip count of 30."
           },
           {
             "title": "Soundboard on the docs site",
             "body": "The docs are a Vite app on the Worker bombaclart, at bombaclart.humza.website. The home page is a soundboard of every clip: duration, description, copy, and a volume slider. Keys 1–9 play the first nine when shortcuts are on.\n\nGetting started, CLI, React, frameworks, FAQ, and credits sit beside that board. The package homepage field points at this origin.",
             "image": "/images/Bombaclart/detail.png",
-            "imageAlt": "Soundboard grid of bombaclart clips, including classic, hype, whisper, echo, and airhorn, with durations and copy buttons."
+            "imageAlt": "Soundboard grid of bombaclart clips, including the newer Kokoro voices bright, calm, cheeky, posh, and storyteller."
           },
           {
             "title": "API reference",
@@ -4019,16 +4024,16 @@
             "tradeoff": "Two TypeScript projects and a docs prebuild that compiles the library first. The Worker is static assets plus SPA fallback, not a dynamic API."
           }
         ],
-        "outcome": "bombaclart.js 1.0.0 is on npm, and the docs site is at https://bombaclart.humza.website. The repository README counts thirty clips and says the live site still shows the 1.0.0 board of eighteen until the docs workflow deploys current main. There is no hosted multiplayer board and no separate HTTP API."
+        "outcome": "bombaclart.js 1.0.1 is on npm. The registry description is \"Thirty bombaclart noises,\" and the published tarball contains 30 MP3 clips. The docs site at https://bombaclart.humza.website was redeployed on 11 December 2026 and the homepage reads \"30 clips · zero runtime dependencies,\" with a clip count of 30. There is no hosted multiplayer board and no separate HTTP API."
       },
       "status": "live",
       "highlights": [
-        "Twelve new synthetic Kokoro voices landed in the repo (pull request #4), taking the clip list from 18 to 30.",
-        "The published package is still bombaclart.js 1.0.0, whose registry description says eighteen noises. The README says the live docs stay on that 18-clip board until the docs deploy runs."
+        "npm bombaclart.js 1.0.1 (published 10 Dec 2026) ships all thirty clips. The 1.0.0 tarball had stopped at eighteen.",
+        "The docs workflow was dispatched on 11 Dec 2026. The live homepage now shows a 30-clip badge and a soundboard that includes the later Kokoro voices."
       ],
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:13:05.322Z",
+          "syncedAt": "2026-12-11T13:25:00.000Z",
           "repo": "Hum2a/bombaclart.js",
           "description": "Thirty bombaclart noises, typed for the browser, Node, and the terminal.",
           "topics": [
@@ -4043,18 +4048,13 @@
           ],
           "homepage": "https://bombaclart.humza.website",
           "defaultBranch": "main",
-          "lastPush": "2026-12-10T07:04:56Z",
+          "lastPush": "2026-12-11T10:00:52Z",
           "latestRelease": null,
           "recentPulls": [
             {
-              "number": 6,
-              "title": "Document the package and add the standard community files",
-              "mergedAt": "2026-12-08T12:28:14Z"
-            },
-            {
-              "number": 5,
-              "title": "Add Cloudflare deploy workflow for the docs site",
-              "mergedAt": "2026-12-08T10:49:32Z"
+              "number": 12,
+              "title": "Publish bombaclart.js from the Actions tab",
+              "mergedAt": "2026-12-11T10:00:52Z"
             },
             {
               "number": 4,
@@ -4062,21 +4062,21 @@
               "mergedAt": "2026-12-08T10:00:08Z"
             },
             {
-              "number": 3,
-              "title": "Add portfolio entry brief for bombaclart.js",
-              "mergedAt": "2026-12-08T07:13:34Z"
+              "number": 5,
+              "title": "Add Cloudflare deploy workflow for the docs site",
+              "mergedAt": "2026-12-08T10:49:32Z"
             },
             {
-              "number": 2,
-              "title": "Link the published npm package and docs site",
-              "mergedAt": "2026-12-08T01:18:38Z"
+              "number": 6,
+              "title": "Document the package and add the standard community files",
+              "mergedAt": "2026-12-08T12:28:14Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "bombaclart.js",
-            "version": "1.0.0",
-            "weeklyDownloads": 326
+            "version": "1.0.1",
+            "weeklyDownloads": 473
           },
           "error": null
         }
@@ -4167,6 +4167,192 @@
           }
         ],
         "outcome": "Published on npm as @hum2a/pokemon.js. The docs, Pokédex, and playground are at https://pokemonjs.humza.website. ESM and CommonJS, with full TypeScript types. It is an unofficial fan project and is not affiliated with or endorsed by Nintendo, Creatures, or GAME FREAK."
+      }
+    },
+    {
+      "id": "take-your-day",
+      "name": "Take Your Day",
+      "description": "A Persona-inspired habit tracker: three slots a day, five social stats, Confidants, and opt-in email reminders, on one Cloudflare Worker.",
+      "logo": "TakeYourDay.svg",
+      "gradient": "linear-gradient(135deg, #14080b 0%, #6e1024 52%, #ff2a2a 100%)",
+      "route": "/take-your-day",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Cloudflare Workers",
+        "Hono",
+        "Neon",
+        "Drizzle ORM",
+        "Better Auth",
+        "PostgreSQL",
+        "PWA",
+        "WebApp"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "website"
+      ],
+      "dateAdded": "2026-12-11",
+      "dateUpdated": "2026-12-11",
+      "embeddable": false,
+      "liveUrl": "https://take-your-day.humza.website",
+      "repoUrl": "https://github.com/Hum2a/take-your-day",
+      "status": "live",
+      "highlights": [
+        "One Worker, take-your-day-api, serves the app and /api at https://take-your-day.humza.website. /api/health reports database neon, magic-link sign-in, and Google.",
+        "Signed out, the app stays on this device and says \"Local only, not saved to an account.\"",
+        "A 9–5 life stage renames the three slots to Before work, Work + lunch, and After work. Persona 5, 3, and 4 themes each have their own sound pack.",
+        "Email reminders are in Settings and on the Worker cron. Signed out, the panel says nothing is emailed until you sign in and turn them on. The footer reads Take Your Day v0.0.1."
+      ],
+      "caseStudy": {
+        "claim": "Three slots a day, five social stats, and an account on the same Cloudflare Worker that serves the page.",
+        "role": "Sole designer and engineer — the app, the Worker API, per-user auth, and the reminder cron.",
+        "timeline": "December 2026 · live at take-your-day.humza.website · footer v0.0.1",
+        "metrics": [
+          {
+            "value": "1",
+            "label": "Cloudflare Worker for the app and the API"
+          },
+          {
+            "value": "neon",
+            "label": "database reported by /api/health"
+          },
+          {
+            "value": "v0.0.1",
+            "label": "version in the footer"
+          }
+        ],
+        "problem": "A day planner that only lives in one browser is easy to lose, and a planner that requires an account before the first task is easy to abandon.\n\nTake Your Day needed both: the day itself on the device, and a per-user save once someone signs in, without a second host for the API.",
+        "sections": [
+          {
+            "title": "Sign in on the same origin as the day",
+            "body": "The live app is https://take-your-day.humza.website. One Worker, take-your-day-api, serves the page and /api. The workers.dev fallback https://take-your-day-api.humzab.workers.dev answers as well. The old Pages project is gone.\n\nSigned out, the header says Local only, and the page says the day is not saved to an account. Sign-in on the page is an email magic link or Continue with Google. /api/health reports database neon and both of those auth methods.",
+            "image": "/images/TakeYourDay/hero.png",
+            "imageAlt": "Take Your Day on 11 December 2026, signed out, with Local only, an email magic-link form, Continue with Google, and the Today header."
+          },
+          {
+            "title": "A workday with three slots",
+            "body": "Today is Morning, Afternoon, and Evening until a life stage says otherwise. Choosing 9–5 worker renames them Before work, Work + lunch, and After work. Weather sits above the slots. Fill my day offers a workday shape and says it will not overwrite what is already there.\n\nThe same screen plans tomorrow, and the tab bar reaches Mementos, Stats, Confidants, Calendar, Velvet, and Hideout. The footer reads Take Your Day v0.0.1 · Persona 5 theme. Settings can switch to the Persona 3 moonlight theme or the Persona 4 Midnight Channel theme, each with its own sound pack. The sounds are original and synthesized. The app icon on the live site is the Phantom Thieves mark, used there at the owner's request.",
+            "image": "/images/TakeYourDay/detail.png",
+            "imageAlt": "Today view with sunny weather, Fill my day, and empty Before work, Work + lunch, and After work slots."
+          },
+          {
+            "title": "Reminders wait until you opt in",
+            "body": "Settings → Reminders says email reminders need an account, and that nothing is emailed until you sign in and turn them on. The same settings panel holds life stage, workdays, presets, sound packs, music, theme, and seasonal touches.\n\nThe Worker cron and the reminder routes shipped with the account work. The signed-out screen does not pretend a reminder will send.",
+            "image": "/images/TakeYourDay/settings.png",
+            "imageAlt": "Settings open on Reminders, which says email reminders need an account, above the sound pack picker for Persona 5 and Persona 3."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "One Worker for the page and the API",
+            "why": "A separate Pages project and a separate API host made the session cookie and the service worker harder to reason about. Same-origin /api keeps the save on the host that rendered the page.",
+            "tradeoff": "The SPA and the API deploy together. A static-only outage and an API outage are the same deploy."
+          },
+          {
+            "choice": "Per-user state in Neon, with the day still usable signed out",
+            "why": "The health check on the live Worker reports database neon, and the signed-out UI keeps the day on the device instead of blocking on an account.",
+            "tradeoff": "A signed-out day is not on the server. The page says so, and a failed save after sign-in has to be retried from this device."
+          },
+          {
+            "choice": "Email reminders default off",
+            "why": "A cron that emails as soon as an item exists would surprise someone who only opted in one task. The live settings copy says nothing is emailed until sign-in and the reminder switch.",
+            "tradeoff": "The reminder UI is visible before it can send. Signed out, it explains the account requirement instead of offering a working picker."
+          }
+        ],
+        "outcome": "Live at https://take-your-day.humza.website, with https://take-your-day-api.humzab.workers.dev as the workers.dev fallback. /api/health returns ok, database neon, and auth for magic link and Google. The footer is v0.0.1. Signed out, the day stays on the device. Email reminders are present and stay off until an account turns them on."
+      }
+    },
+    {
+      "id": "herald",
+      "name": "Herald",
+      "description": "Framework-agnostic What's New boards. @techystuff/herald-core 0.1.0 is on npm, with JSON, GitHub, and RSS adapters, and docs at herald-docs.pages.dev.",
+      "logo": "Herald.svg",
+      "gradient": "linear-gradient(135deg, #0b0d12 0%, #1c2433 55%, #3b82f6 100%)",
+      "route": "/herald",
+      "tags": [
+        "TypeScript",
+        "npm",
+        "React",
+        "Vue",
+        "Svelte",
+        "ESM",
+        "Cloudflare Pages",
+        "Library"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "library",
+        "website"
+      ],
+      "dateAdded": "2026-12-11",
+      "dateUpdated": "2026-12-11",
+      "embeddable": false,
+      "liveUrl": "https://herald-docs.pages.dev",
+      "repoUrl": "https://github.com/Hum2a/herald-npm",
+      "npm": "@techystuff/herald-core",
+      "status": "live",
+      "highlights": [
+        "@techystuff/herald-core 0.1.0, @techystuff/herald-adapter-json 0.1.0, @techystuff/herald-adapter-github 0.1.0, and @techystuff/herald-adapter-rss 0.1.0 were published on 10 Dec 2026.",
+        "@techystuff/herald-react is still 0.0.6 from June 2026. @techystuff/herald-vue, @techystuff/herald-svelte, and @techystuff/herald-adapter-atom are not on the registry.",
+        "The docs site https://herald-docs.pages.dev is live. Its changelog widget loads /releases/0.1.0.json. heraldjs.dev does not resolve."
+      ],
+      "caseStudy": {
+        "claim": "A zero-dependency core for What's New boards, with docs that render their own release notes through Herald.",
+        "role": "Sole author — core, adapters, framework packages, and the docs site.",
+        "timeline": "December 2026 · docs at herald-docs.pages.dev · npm @techystuff/herald-core 0.1.0",
+        "metrics": [
+          {
+            "value": "0.1.0",
+            "label": "@techystuff/herald-core on npm"
+          },
+          {
+            "value": "3",
+            "label": "adapter packages on npm: JSON, GitHub, RSS"
+          },
+          {
+            "value": "0.0.6",
+            "label": "@techystuff/herald-react, unchanged since June 2026"
+          }
+        ],
+        "problem": "A What's New panel usually arrives bolted to one framework, or as a changelog page that cannot tell a returning reader what they have not seen.\n\nHerald is the small core for that: fetch release notes from JSON, GitHub, RSS, or Atom, remember what was seen, and let a widget sit on top.",
+        "sections": [
+          {
+            "title": "Docs that name the install",
+            "body": "https://herald-docs.pages.dev is the public docs site. The homepage headline is \"What's New for any JavaScript app\" and the install snippet is npm install @techystuff/herald-core @techystuff/herald-react. Cards point at adapters, seen-state recipes, React, Vue, and Svelte, and a changelog.\n\nThe registry matches the core and three adapters. It does not yet match the rest of that sentence. @techystuff/herald-react is 0.0.6, published in June 2026. @techystuff/herald-vue, @techystuff/herald-svelte, and @techystuff/herald-adapter-atom return 404 from the registry. The README also names https://heraldjs.dev, and that hostname does not resolve.",
+            "image": "/images/Herald/hero.png",
+            "imageAlt": "Herald docs homepage with the headline What's New for any JavaScript app and an install snippet for herald-core and herald-react."
+          },
+          {
+            "title": "The changelog is a Herald widget",
+            "body": "The changelog page says it dogfoods Herald. Release notes load from /releases/0.1.0.json through jsonAdapter into HeraldWidget. Opening What's new shows four 0.1.0 notes dated 10 Dec 2026: Vue and Svelte bindings, adapter packages, polling and dispose(), and release packaging.\n\nThose notes describe the repo. On npm, the adapter packages that exist are JSON, GitHub Releases, and RSS, each at 0.1.0, published on 10 Dec 2026 alongside herald-core 0.1.0. The Atom adapter named in the note is not on the registry.",
+            "image": "/images/Herald/detail.png",
+            "imageAlt": "Herald changelog page with the What's new panel open on the 0.1.0 notes for Vue and Svelte bindings and adapter packages."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "A zero-dependency core, with framework packages beside it",
+            "why": "The read path — fetch notes, track what was seen — should install into any app. React, Vue, and Svelte wrappers can sit on top in their own packages.",
+            "tradeoff": "The docs install line names herald-react next to herald-core. The published React package is still 0.0.6, and the Vue and Svelte packages are not on npm yet, so the docs are ahead of the registry."
+          },
+          {
+            "choice": "Adapters in core and as their own packages",
+            "why": "githubReleases, jsonAdapter, and rssAdapter are useful on their own and also re-exported from core. Publishing @techystuff/herald-adapter-json, herald-adapter-github, and herald-adapter-rss at 0.1.0 makes that split real.",
+            "tradeoff": "The changelog copy says the Atom adapter shipped the same way. The registry has no @techystuff/herald-adapter-atom."
+          },
+          {
+            "choice": "Docs on Cloudflare Pages at herald-docs.pages.dev",
+            "why": "The site can render the widget against a JSON file in the same deploy. The Docs workflow on the herald-npm repo completed for the release-workflow commit on 11 Dec 2026.",
+            "tradeoff": "The README's heraldjs.dev hostname has no DNS. The pages.dev origin is the one that answers."
+          }
+        ],
+        "outcome": "Live docs at https://herald-docs.pages.dev. On npm: @techystuff/herald-core 0.1.0, @techystuff/herald-adapter-json 0.1.0, @techystuff/herald-adapter-github 0.1.0, and @techystuff/herald-adapter-rss 0.1.0, published 10 Dec 2026. @techystuff/herald-react remains 0.0.6. Vue, Svelte, and the Atom adapter are in the repo and on the docs site, and they are not in the registry. heraldjs.dev does not resolve."
       }
     }
   ]
