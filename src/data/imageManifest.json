@@ -1943,6 +1943,33 @@
     "height": 630,
     "dominantColor": "#080828"
   },
+  "/images/PostmarkValley/detail.png": {
+    "src": "/images/PostmarkValley/detail.png",
+    "webp": "/images/PostmarkValley/detail.webp",
+    "avif": "/images/PostmarkValley/detail.avif",
+    "blur": "/images/_blur/PostmarkValley/detail.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#284828"
+  },
+  "/images/PostmarkValley/hero.png": {
+    "src": "/images/PostmarkValley/hero.png",
+    "webp": "/images/PostmarkValley/hero.webp",
+    "avif": "/images/PostmarkValley/hero.avif",
+    "blur": "/images/_blur/PostmarkValley/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#182828"
+  },
+  "/images/PostmarkValley/pickup.png": {
+    "src": "/images/PostmarkValley/pickup.png",
+    "webp": "/images/PostmarkValley/pickup.webp",
+    "avif": "/images/PostmarkValley/pickup.avif",
+    "blur": "/images/_blur/PostmarkValley/pickup.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#284828"
+  },
   "/images/Recount/hero.png": {
     "src": "/images/Recount/hero.png",
     "webp": "/images/Recount/hero.webp",
