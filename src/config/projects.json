@@ -4354,6 +4354,105 @@
         ],
         "outcome": "Live docs at https://herald-docs.pages.dev. On npm: @techystuff/herald-core 0.1.0, @techystuff/herald-adapter-json 0.1.0, @techystuff/herald-adapter-github 0.1.0, and @techystuff/herald-adapter-rss 0.1.0, published 10 Dec 2026. @techystuff/herald-react remains 0.0.6. Vue, Svelte, and the Atom adapter are in the repo and on the docs site, and they are not in the registry. heraldjs.dev does not resolve."
       }
+    },
+    {
+      "id": "postmark-valley",
+      "name": "Postmark Valley",
+      "description": "An early build of a cosy, low-poly 3D game: you're a postman on a bike, delivering mail around a valley whose seasons change. Made in Godot and playable in a desktop browser.",
+      "logo": "PostmarkValley.svg",
+      "gradient": "linear-gradient(135deg, #7fb2e5 0%, #5da24e 55%, #c62f2b 100%)",
+      "route": "/postmark-valley",
+      "tags": [
+        "Godot",
+        "GDScript",
+        "3D",
+        "Game",
+        "WebAssembly",
+        "Cloudflare Workers",
+        "Brotli",
+        "IndexedDB",
+        "Keyboard Controls",
+        "Low Poly",
+        "Cosy Game",
+        "GitHub Actions"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "game",
+        "website"
+      ],
+      "dateAdded": "2026-12-12",
+      "dateUpdated": "2026-12-12",
+      "embeddable": false,
+      "liveUrl": "https://postmark.humza.website",
+      "repoUrl": "https://github.com/Hum2a/postmark-valley",
+      "status": "live",
+      "highlights": [
+        "Work in progress. Development started on 10 December 2026, and the web build at https://postmark.humza.website is an early version.",
+        "Daily rounds: pick up the parcels at the post office, ride to the cottages, deliver, and come back for the day summary.",
+        "Seasons turn every three days. In spring the low riverside path floods, and in winter the pond freezes into a shortcut and the hill turns icy.",
+        "The web build runs in a desktop browser with keyboard controls; there are no touch controls yet. Saves live in the browser's IndexedDB and survive a page reload."
+      ],
+      "caseStudy": {
+        "claim": "A cosy, low-poly 3D postman game where you ride a bike around a valley and the seasons change your routes. Early and in active development.",
+        "role": "Solo developer — game design, GDScript gameplay, the procedural village, and the web build.",
+        "timeline": "Started 10 December 2026 · early web build at postmark.humza.website",
+        "metrics": [
+          {
+            "value": "4",
+            "label": "seasons, turning every three in-game days"
+          },
+          {
+            "value": "5",
+            "label": "cottages on the delivery rounds"
+          },
+          {
+            "value": "~7 MB",
+            "label": "brotli-compressed engine file served to the browser"
+          }
+        ],
+        "problem": "Postmark Valley is a cosy, single-player game about being the new postman in a small valley village. Each day you pick up the parcels at the post office, ride your round on a bike, deliver to the cottages, and come back for the day summary. The bike is meant to feel fast and breezy.\n\nThe routes don't stay the same. Every few days the season turns, flooding paths, freezing the pond, and making the hill treacherous, so a round you rode yesterday can play differently tomorrow.",
+        "sections": [
+          {
+            "title": "Ride the round, deliver the parcels",
+            "body": "You're the new postman in a small valley village. A compass at the top of the screen always points at your next stop, with the distance, and floating parcels and light beacons mark the houses that are waiting. The round never fails: finish whenever, then start the next day from the summary screen.\n\nThe village has a post office, a village shop, five cottages, Valley Farm with sheep, a river with Brook Bridge, Mill Pond with a dock, and a rideable hill with a summit bench. Mabel's garden gate opens for you after your first delivery and stays open. Mabel, Old Tom, and Priya can be chatted with, and their lines change once the gate is open.",
+            "image": "/images/PostmarkValley/hero.png",
+            "imageAlt": "Postmark Valley title screen in front of the post office, with Start new game and the keyboard controls listed."
+          },
+          {
+            "title": "Seasons change the routes",
+            "body": "Seasons turn every three days, or can be tested from the pause menu. Spring has blossom-bright trees and floods the low riverside path, though the bridge stays dry. Summer is deep green with long evenings. Autumn brings orange trees and golden light. In winter there is snow on roofs and ground, the pond freezes into a shortcut, and the hill turns icy and slow.\n\nDay and night run through it all: windows glow, street lamps light, and the bike has a headlamp. Progress autosaves at each day summary, and trust and the garden gate persist across days.",
+            "image": "/images/PostmarkValley/detail.png",
+            "imageAlt": "Start of day 1 in spring: the postman on a blue bike outside the post office, with the compass asking to pick up 3 parcels and the day, parcels, trust, and speed panel."
+          },
+          {
+            "title": "A Godot game in the browser",
+            "body": "The game is built in Godot 4.7.2 with GDScript. Everything in the village is original procedural geometry and synthesised sound, with no downloaded assets. The project builds Windows and Linux versions, and the same game compiles to a WebAssembly web build.\n\nThe web build is single-threaded on purpose, so it needs no special cross-origin isolation headers and any plain static host works. It is hosted at https://postmark.humza.website on Cloudflare Workers Static Assets. The 37.7 MiB engine file is over Cloudflare's 25 MiB per-file limit, so it is shipped brotli-compressed, at about 7 MB, and a small Worker serves it with Content-Encoding: br. Browsers unpack it transparently.\n\nIn the browser, saves are stored in IndexedDB, so progress survives a page reload. Controls are keyboard-only for now, so a desktop browser is the target.",
+            "image": "/images/PostmarkValley/pickup.png",
+            "imageAlt": "The postman at the post office door beside stacked parcels, with the prompt E — Pick up today's parcels."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "A single-threaded web export",
+            "why": "With thread support off, the web build needs no COOP/COEP cross-origin isolation headers, so plain static hosting works.",
+            "tradeoff": "Some performance compared with a threaded build. On a desktop browser it runs fine."
+          },
+          {
+            "choice": "Serve the engine file pre-compressed with brotli",
+            "why": "The raw index.wasm is 37.7 MiB, over the 25 MiB per-file limit for Workers Static Assets. Brotli brings it to about 7 MB, and the browser decompresses it transparently.",
+            "tradeoff": "One file needs a small Worker instead of plain static serving, and the compressed copy has to be produced at deploy time."
+          },
+          {
+            "choice": "Procedural geometry and synthesised sound",
+            "why": "The whole village, its music, and its sound effects are generated in the project, so the game carries no downloaded assets.",
+            "tradeoff": "Every prop, tree, and sound has to be built and tuned in code."
+          }
+        ],
+        "outcome": "An early web build is live at https://postmark.humza.website and plays in a desktop browser with the keyboard. It boots to the title screen, a round can be started and ridden, and a quick save survives a page reload. The game is still a work in progress: touch controls don't exist yet, and the desktop builds for Windows and Linux are built from the repository."
+      }
     }
   ]
 }
