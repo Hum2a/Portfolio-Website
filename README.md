@@ -32,7 +32,7 @@ Cloud Engineer at 501 Fun · Full Stack Software Engineer. Personal portfolio fo
 - JSON catalogue in [`src/config/projects.json`](src/config/projects.json). One shared case-study page. No per-project route file.
 - Work grid with search, surface filters (`website`, `mobile`, `desktop`, `extension`, `library`, `game`), and tech tags.
 - Homepage featured stack (`featured` + `priority`), career section from [`src/config/linkedin.json`](src/config/linkedin.json), and GitHub activity.
-- Motion: code-editor typewriter, calling-card peel on project cards, comic-wipe navigation, coming-soon tape for unreleased work.
+- Motion: code-editor typewriter, calling-card peel on project cards, comic-wipe navigation, coming-soon tape for unreleased work. (One more thing may answer a curious mask, the Konami code, or the word *joker*.)
 - Contact form and first-party analytics in Firebase. `/traffic` is an in-app dashboard gated to the `humza` role.
 - Build writes image variants, Open Graph images, a sitemap, and prerendered HTML shells.
 - Cloudflare Worker in front of the assets: canonical host redirects, `noindex` on staging, and `POST /api/traffic-notify`.
@@ -226,6 +226,7 @@ npm run deploy:staging   # staging
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Yes | Cloudflare API token from the **Edit Cloudflare Workers** template. Scope it to account `e6d408ebc85e159e6e22ee963641d342` and to the zones `humza-butt.space` and `humza.website`, because `wrangler.jsonc` attaches custom domains on those zones. |
 | `CLOUDFLARE_ACCOUNT_ID` | No | `e6d408ebc85e159e6e22ee963641d342`. If this secret is unset, the workflow uses that account id. The API token still has to be stored as a secret. |
+| `P5_ASSETS_KEY` | No | Licence key for `@hum2a/persona5-assets`. CI and Deploy pass it into the build so a small curated art set can be pulled into gitignored `public/p5/`. Without it the site still builds; a text-only fallback keeps the hidden egg working. |
 
 Hosts, Worker secrets (`RESEND_API_KEY`, `NOTIFY_SECRET`), and the legacy Render redirect are documented in [docs/deployment.md](docs/deployment.md).
 

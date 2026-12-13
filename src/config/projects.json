@@ -456,9 +456,9 @@
         "library"
       ],
       "dateAdded": "2026-08-06",
-      "dateUpdated": "2026-12-11",
+      "dateUpdated": "2026-12-13",
       "embeddable": false,
-      "liveUrl": "https://playground.humza-butt.space",
+      "liveUrl": "https://playground.humza.website",
       "repoUrl": "https://github.com/Hum2a/playground",
       "caseStudy": {
         "claim": "651 motion specimens, and a typed React kit that ships the same catalogue, prompts, and source for coding agents.",
@@ -537,6 +537,7 @@
       "npm": "@hum2a/playground",
       "status": "live",
       "highlights": [
+        "Persona gallery at https://playground.humza.website/persona (627 curated licensed assets, 34 React Bits components) — see the Playground Persona portfolio entry.",
         "@hum2a/playground 0.2.0 ships a typed React kit: PlaygroundRoot, Button, IconButton, Card, Badge, Meter, Stat, Dialogue, SelectList, Tabs, TextField, Toggle, Notice, Dialog, ResultBanner, Countdown, Chip, Kbd, Spinner, Tooltip, LockPlate, Portrait, Tray, and SpecimenEmbed.",
         "Styles ship as @hum2a/playground/styles.css, in @layer components, for use on its own or after Tailwind v4.",
         "The package bundles the 651-specimen catalogue with source, spec, contract, recreate prompts, and adapt prompts, plus a React-free @hum2a/playground/catalog API.",
@@ -4452,6 +4453,347 @@
           }
         ],
         "outcome": "An early web build is live at https://postmark.humza.website and plays in a desktop browser with the keyboard. It boots to the title screen, a round can be started and ridden, and a quick save survives a page reload. The game is still a work in progress: touch controls don't exist yet, and the desktop builds for Windows and Linux are built from the repository."
+      }
+    },
+    {
+      "id": "persona5-assets",
+      "name": "Persona 5 Assets",
+      "description": "Public npm package @hum2a/persona5-assets (v2): offline manifest, query API and CLI for a licence-gated Cloudflare R2/Worker store of official Persona 5 art and models.",
+      "logo": "Persona5Assets.svg",
+      "gradient": "linear-gradient(135deg, #0a0a0a 0%, #3a0a10 50%, #e60012 100%)",
+      "route": "/persona5-assets",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "npm",
+        "CLI",
+        "Cloudflare Workers",
+        "Cloudflare R2",
+        "VitePress",
+        "ESM"
+      ],
+      "visible": true,
+      "featured": true,
+      "priority": 1,
+      "categories": [
+        "library",
+        "website"
+      ],
+      "dateAdded": "2026-12-13",
+      "dateUpdated": "2026-12-13",
+      "embeddable": false,
+      "liveUrl": "https://personaassets.humza.website",
+      "npm": "@hum2a/persona5-assets",
+      "status": "live",
+      "highlights": [
+        "@hum2a/persona5-assets 2.0.0 on npm ships code and manifest.json only — no images or models in the tarball.",
+        "Docs at https://personaassets.humza.website report 1,418 assets in the manifest (1,347 artwork images, 71 3D model zips, 6 games, 1.01 GB total size).",
+        "Asset files are served from a private R2 bucket behind https://persona5-assets-api.humzab.workers.dev (GET /v1/manifest, /v1/file/<key>) with a Bearer licence key.",
+        "Explorer UI at https://p5.humza.website. The package and Worker repositories are private and are not linked from this portfolio."
+      ],
+      "caseStudy": {
+        "claim": "A public npm manifest, query API and CLI for Humza’s privately licensed Persona 5 asset collection — downloads stay behind a personal licence key.",
+        "role": "Sole author — package, Worker API, R2 store, VitePress docs, and explorer.",
+        "timeline": "December 2026 · npm @hum2a/persona5-assets 2.0.0 · docs at personaassets.humza.website",
+        "metrics": [
+          {
+            "value": "1,418",
+            "label": "assets listed in the published manifest"
+          },
+          {
+            "value": "1,347",
+            "label": "artwork images in the manifest"
+          },
+          {
+            "value": "71",
+            "label": "3D model zips in the manifest"
+          },
+          {
+            "value": "2.0.0",
+            "label": "@hum2a/persona5-assets on npm"
+          }
+        ],
+        "problem": "Official Persona 5 artwork and ripped models cannot live in a public git repository, but several of Humza’s personal projects need a repeatable way to download a curated subset at build time.\n\nA package that only ships metadata, plus a licence-gated Worker in front of private R2, keeps the public surface legal while still giving Node scripts a typed pull() API.",
+        "sections": [
+          {
+            "title": "Manifest and CLI, no binaries",
+            "body": "The npm package exports list, find, pull, fileUrl, manifestUrl, fetchManifest, authHeaders, and local-cache helpers. Filter matching is case- and punctuation-insensitive. pull verifies every download against the manifest SHA-256 and skips matching files on disk.\n\nEnvironment variables are P5_ASSETS_KEY, optional P5_ASSETS_URL (default https://persona5-assets-api.humzab.workers.dev), and optional P5_ASSETS_DIR for a local cache. The package README states the key must never be committed or printed.",
+            "image": "/images/Persona5Assets/hero.png",
+            "imageAlt": "Generated portfolio card for Persona 5 Assets: npm package name and manifest-only claim on a red and black gradient."
+          },
+          {
+            "title": "Docs and explorer",
+            "body": "VitePress docs at https://personaassets.humza.website cover getting started, the JavaScript API, CLI flags, filters, the Worker, and recipes for Vite, Next, Astro and Cloudflare Pages. The homepage counts are generated from manifest.json at docs build time.\n\nhttps://p5.humza.website is the asset explorer. The Hum2a/persona5-assets and Hum2a/persona5-assets-worker repositories stay private; this portfolio links the public npm package, docs, and explorer only.",
+            "image": "/images/Persona5Assets/detail.png",
+            "imageAlt": "Generated portfolio card highlighting the licence-gated Worker API and public docs hostnames."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Ship metadata on npm; keep files in private R2",
+            "why": "A public package can still document and query the collection without redistributing ATLUS/SEGA art.",
+            "tradeoff": "Consumers need the personal licence key at build time. Forks and CI without the key get dry-run / skip behaviour only."
+          },
+          {
+            "choice": "Bearer licence on a Cloudflare Worker, not public object URLs",
+            "why": "Every file fetch goes through /v1/file/<key> with Authorization, so the bucket is not world-readable.",
+            "tradeoff": "Browser apps must not call the API with the key. Pulls are build-time or server-side only."
+          }
+        ],
+        "outcome": "@hum2a/persona5-assets 2.0.0 is on npm. Docs are live at https://personaassets.humza.website with the 1,418-asset manifest summary. The API Worker is https://persona5-assets-api.humzab.workers.dev. The explorer is https://p5.humza.website. Source repositories for the package and Worker are private."
+      }
+    },
+    {
+      "id": "playground-persona",
+      "name": "Playground Persona",
+      "description": "A flashy /persona gallery inside Specimen Archive: 627 curated licensed assets, 34 vendored React Bits effects, and build-time pulls from the Persona 5 Assets API.",
+      "logo": "PlaygroundPersona.svg",
+      "gradient": "linear-gradient(135deg, #12080a 0%, #4a0a12 48%, #e60012 100%)",
+      "route": "/playground-persona",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "React Bits",
+        "Cloudflare Pages",
+        "CSS Animation",
+        "Motion Design"
+      ],
+      "visible": true,
+      "featured": true,
+      "priority": 1,
+      "categories": [
+        "website"
+      ],
+      "dateAdded": "2026-12-13",
+      "dateUpdated": "2026-12-13",
+      "embeddable": false,
+      "liveUrl": "https://playground.humza.website/persona",
+      "repoUrl": "https://github.com/Hum2a/playground",
+      "status": "live",
+      "highlights": [
+        "Route /persona in Hum2a/playground is a separate chrome from the monochrome Specimen Archive catalogue.",
+        "src/persona/data/catalogue.json selects 627 art assets from the 1,418-entry @hum2a/persona5-assets manifest across 6 Persona 5 titles.",
+        "src/persona/vendor/react-bits/ vendors 34 React Bits components with ATTRIBUTION.md (Balatro, CircularText, CountUp, TrueFocus, and more).",
+        "scripts/pull-persona-assets.mjs downloads into gitignored public/persona/files/ when P5_ASSETS_KEY is set; missing key keeps a placeholder index and never clobbers a ready pull."
+      ],
+      "caseStudy": {
+        "claim": "A Persona-styled gallery on the Specimen Archive host that pulls Humza’s licensed art at build time and layers 34 React Bits effects on top.",
+        "role": "Sole engineer — gallery routes, asset catalogue, pull script, and React Bits integration inside playground.",
+        "timeline": "December 2026 · live at playground.humza.website/persona",
+        "metrics": [
+          {
+            "value": "627",
+            "label": "selected assets in catalogue.json"
+          },
+          {
+            "value": "34",
+            "label": "vendored React Bits components"
+          },
+          {
+            "value": "6",
+            "label": "Persona 5 titles in the selection"
+          },
+          {
+            "value": "1,418",
+            "label": "total assets in the upstream manifest"
+          }
+        ],
+        "problem": "The Specimen Archive chrome is deliberately monochrome so motion specimens stay the colour. A Persona 5 gallery needs the opposite: red/black comic panels, calling-card entry, and licensed character stills — without putting those binaries in git.\n\nThe /persona tree is therefore a separate experience on the same Pages project, with build-time pulls from the licence-gated Worker.",
+        "sections": [
+          {
+            "title": "Calling-card entry and thief select",
+            "body": "PersonaHome opens on a Balatro WebGL backdrop, CircularText orbit, CallingCard enter action, CountUp stats for selection / games / manifest total, TrueFocus headline, and ThiefSelect. Further routes cover character pages, Personas, and a lazy gallery.\n\nAssetMedia only renders files produced by the pull script. Character imagery is never redrawn in CSS or SVG; abstract red/black motifs are allowed when art is missing.",
+            "image": "/images/PlaygroundPersona/hero.png",
+            "imageAlt": "Generated portfolio card for Playground Persona describing the /persona gallery without character artwork."
+          },
+          {
+            "title": "Build-time pull, Pages-safe files",
+            "body": "npm run persona:pull hits https://persona5-assets-api.humzab.workers.dev with the Bearer key, skips files over 25 MiB, optionally resizes with sharp to WebP, and writes public/persona/index.json plus generated-paths.json.\n\nCI and deploy pass P5_ASSETS_KEY into both the pull step and the build step. If the key is missing but a ready pull already exists on disk, the script keeps it instead of wiping to placeholders.",
+            "image": "/images/PlaygroundPersona/detail.png",
+            "imageAlt": "Generated portfolio card noting 627 curated assets and build-time licence pulls."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Separate /persona chrome from the monochrome archive",
+            "why": "The catalogue must stay colour-neutral for specimens. Persona UI is intentionally loud and lives under its own layout.",
+            "tradeoff": "Two visual systems on one host, and a second pull pipeline beside the specimen registry."
+          },
+          {
+            "choice": "Vendor React Bits under src/persona/vendor with attribution",
+            "why": "The gallery can use 34 effects without a fragile CDN dependency, and ATTRIBUTION.md records the source.",
+            "tradeoff": "Vendored components need manual updates when React Bits changes upstream."
+          }
+        ],
+        "outcome": "The gallery is part of the playground Pages project and is linked at https://playground.humza.website/persona. Licensed stills appear only when the deploy secret is present; otherwise the UI stays in placeholder mode. Character art is not shown on this portfolio’s project cards — only abstract generated cards."
+      }
+    },
+    {
+      "id": "one-more",
+      "name": "One More!",
+      "description": "Unofficial Persona 5-style turn-based battle simulator: phone-first PWA with original SVG sprites, and optional licensed art pulled at build time.",
+      "logo": "OneMore.svg",
+      "gradient": "linear-gradient(135deg, #0b0b0f 0%, #2a0a12 50%, #e60012 100%)",
+      "route": "/one-more",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "PWA",
+        "Cloudflare Workers",
+        "WebAudio",
+        "Game"
+      ],
+      "visible": true,
+      "featured": true,
+      "priority": 1,
+      "categories": [
+        "game",
+        "website"
+      ],
+      "dateAdded": "2026-12-13",
+      "dateUpdated": "2026-12-13",
+      "embeddable": false,
+      "liveUrl": "https://one-more.humza.website",
+      "repoUrl": "https://github.com/Hum2a/one-more",
+      "status": "live",
+      "highlights": [
+        "Live on the Cloudflare Worker one-more at https://one-more.humza.website.",
+        "Quick Battle, Wave Mode, and boss fights (The Reaper, Alice); pick any four of eight Phantom Thieves.",
+        "Official art is not stored in the repository. With P5_ASSETS_KEY, predev/prebuild pulls a curated 26-asset set via @hum2a/persona5-assets into gitignored public/p5/; without the key the original SVG sprites remain.",
+        "Every sound is synthesized with WebAudio — no Atlus music or SFX."
+      ],
+      "caseStudy": {
+        "claim": "A phone-first Persona-style battle simulator with a pure TypeScript engine, original SVG presentation, and optional licensed art at deploy time.",
+        "role": "Sole engineer — battle engine, roster data, PWA UI, Worker deploy, and licensed-art wiring.",
+        "timeline": "December 2026 · live at one-more.humza.website",
+        "metrics": [
+          {
+            "value": "8",
+            "label": "playable Phantom Thieves"
+          },
+          {
+            "value": "26",
+            "label": "curated licensed art slots when the key is set"
+          },
+          {
+            "value": "3",
+            "label": "UI themes (Persona 5, 3, and 4)"
+          }
+        ],
+        "problem": "Fan battle simulators often ship ripped sprites and audio. Humza wanted the mechanics and writing to be original, the silhouettes to be original SVGs, and any official stills to arrive only through his licensed @hum2a/persona5-assets pull — never committed to the public repo.",
+        "sections": [
+          {
+            "title": "Battle engine on screen",
+            "body": "Battles run in an arena with party below and shadows above. The engine is pure TypeScript: state + action → new state + events, with a seeded RNG covered by npm test. Affinities, One More, Baton Pass, Hold Up, All-Out Attack, negotiation, guns, ailments, barriers, and Joker’s Wild Card stock are implemented in the README’s battle rules.\n\nDifficulty scales shadow stats. Themes switch menus, banners, and the battle groove between Persona 5, 3, and 4 palettes.",
+            "image": "/images/OneMore/hero.png",
+            "imageAlt": "Generated portfolio card for One More! describing the battle simulator without character artwork."
+          },
+          {
+            "title": "Licensed art as an optional build step",
+            "body": "scripts/p5-assets.mjs (merged in pull request #5) downloads party portraits, All-Out cards, Persona apparitions, and UI key art when P5_ASSETS_KEY is present, resizes to WebP, and regenerates a typed index. Missing key exits 0 with null paths so SVG fallbacks stay. The service worker does not precache /p5/.\n\nDeploy is dispatch-only: Actions → Deploy runs tests, builds with BASE_PATH=/, and wrangler-deploys the Worker. workers.dev and preview URLs are off.",
+            "image": "/images/OneMore/detail.png",
+            "imageAlt": "Generated portfolio card noting optional @hum2a/persona5-assets pulls and SVG fallbacks."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Original SVG sprites by default",
+            "why": "The public repository and forks stay art-free. Licensed stills are a deploy-time enhancement, not a git dependency.",
+            "tradeoff": "CI without the secret never exercises the art path; visual QA of licensed mode needs a keyed machine."
+          },
+          {
+            "choice": "Synthesized WebAudio only",
+            "why": "Atlus music and sound effects are not redistributed. The groove and SFX are generated live.",
+            "tradeoff": "No authentic in-game tracks; the soundtrack is an original approximation."
+          }
+        ],
+        "outcome": "One More! is live at https://one-more.humza.website as an unofficial fan project, not affiliated with Atlus. Source is https://github.com/Hum2a/one-more. This portfolio’s cards deliberately omit Persona character screenshots."
+      }
+    },
+    {
+      "id": "bounce-reel",
+      "name": "Bounce Reel",
+      "description": "Bouncing-ball melody reel maker: each wall bounce plays the next note, with MIDI upload, built-in tunes, and 1080×1920 video export.",
+      "logo": "BounceReel.svg",
+      "gradient": "linear-gradient(135deg, #10131c 0%, #1e3a5f 50%, #fbbf24 100%)",
+      "route": "/bounce-reel",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "WebAudio",
+        "Canvas",
+        "MediaRecorder",
+        "Cloudflare Workers",
+        "Vitest",
+        "MIDI"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "website"
+      ],
+      "dateAdded": "2026-12-13",
+      "dateUpdated": "2026-12-13",
+      "embeddable": false,
+      "liveUrl": "https://bounce.humza.website",
+      "repoUrl": "https://github.com/Hum2a/bounce-reel",
+      "status": "live",
+      "highlights": [
+        "Live on the Cloudflare Worker bounce-reel at https://bounce.humza.website.",
+        "Styles: Classic, Ring Escape, Grow, and Gravity Flip — deterministic from a seed on a fixed simulation clock.",
+        "Built-in public-domain tunes plus in-browser MIDI upload via @tonejs/midi; melody track flattened to the top note of each chord.",
+        "Export records canvas + audio with MediaRecorder at 1080×1920 (preview is 540×960)."
+      ],
+      "caseStudy": {
+        "claim": "A 9:16 bouncing-ball melody reel where every wall impact plays the next note, then exports a vertical video ready to post.",
+        "role": "Sole engineer — physics, sequencing, MIDI flattening, WebAudio, export, and Worker deploy.",
+        "timeline": "December 2026 · live at bounce.humza.website",
+        "metrics": [
+          {
+            "value": "4",
+            "label": "pluggable scene styles in v1"
+          },
+          {
+            "value": "5",
+            "label": "built-in public-domain tunes"
+          },
+          {
+            "value": "1080×1920",
+            "label": "export resolution"
+          }
+        ],
+        "problem": "Short vertical music videos are usually edited by hand. Humza wanted a deterministic toy: drop a melody in, watch a ball bounce the rhythm, and leave with a 9:16 recording — without shipping audio samples or a heavy editor.",
+        "sections": [
+          {
+            "title": "Physics-driven notes",
+            "body": "The stage is a canvas with gravity, wall reflection, and energy control that eases speed toward a target after each impact. Bounces advance the song; they do not follow the MIDI clock. Impact speed drives WebAudio velocity on a synthesized piano-ish tone.\n\nAn original procedural acid-jazz / funk groove plays while idle and is kept out of exported videos. UI motion uses adapted React Bits components credited in REACT_BITS_CREDIT.md.",
+            "image": "/images/BounceReel/hero.png",
+            "imageAlt": "Generated portfolio card for Bounce Reel with ball-in-circle motif and export claim."
+          },
+          {
+            "title": "MIDI in, vertical video out",
+            "body": ".mid files are parsed in-browser with @tonejs/midi. The highest non-percussion track is flattened to the top note of each chord so one bounce equals one note. Export replays from the start through MediaRecorder (canvas.captureStream plus a WebAudio destination) with a short tail after the last note.\n\nDeploy is dispatch-only to the bounce-reel Worker. Known limits: export is real-time, and very long MIDI files make very long videos.",
+            "image": "/images/BounceReel/detail.png",
+            "imageAlt": "Generated portfolio card describing MIDI upload and 1080×1920 MediaRecorder export."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Bounces own the tempo",
+            "why": "The visual gag is the point: the ball is the metronome, so MIDI timing is flattened on purpose.",
+            "tradeoff": "Rests and held-note lengths are not preserved; a V2 note-length-aware mode is listed as future work."
+          },
+          {
+            "choice": "Real-time MediaRecorder export",
+            "why": "Ships in every modern browser without WebCodecs complexity for v1.",
+            "tradeoff": "A 30-second song takes 30 seconds to record, and backgrounding the tab can stutter the capture."
+          }
+        ],
+        "outcome": "Bounce Reel is live at https://bounce.humza.website. Source is https://github.com/Hum2a/bounce-reel. Vitest covers physics, sequencing, and MIDI flattening."
       }
     }
   ]

@@ -42,6 +42,10 @@ jobs:
 
       # Same build as `npm run deploy` / `npm run deploy:staging`.
       - name: Build
+        env:
+          # Licensed Persona 5 art for the Phantom Thieves easter egg.
+          # Never echoed; files land in gitignored public/p5/.
+          P5_ASSETS_KEY: ${{ secrets.P5_ASSETS_KEY }}
         run: npm run build
 
       # Same Wrangler flags as those scripts. Production on push to master;

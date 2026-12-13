@@ -32,4 +32,8 @@ jobs:
         run: npm run lint
 
       - name: Build
+        env:
+          # Optional. When set, pulls a curated licensed Persona 5 art set for
+          # the hidden Phantom Thieves easter egg. Missing key → text-only egg.
+          P5_ASSETS_KEY: ${{ secrets.P5_ASSETS_KEY }}
         run: npm run build

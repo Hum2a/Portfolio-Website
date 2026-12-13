@@ -50,6 +50,10 @@ const TARGETS = [
   ['BiasLens', 'https://biaslens.vercel.app'],
   ['LiberalDemocrats', 'https://ldmf.onrender.com'],
   ['Bgr8', 'https://bgr8.com'],
+  ['BounceReel', 'https://bounce.humza.website'],
+  ['Persona5Assets', 'https://personaassets.humza.website'],
+  // One More! / Playground Persona: prefer generated cards so the projects
+  // list never embeds licensed Persona character stills.
 ];
 
 const onlyArg = process.argv.find((a) => a.startsWith('--only='));
