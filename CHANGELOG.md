@@ -8,9 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Phantom Thieves easter egg (`src/easter/`) with optional licensed art via `P5_ASSETS_KEY` / `npm run assets:p5`, plus catalogue entries for Persona 5 Assets, Playground Persona, One More!, and Bounce Reel.
 - Repository guides under `docs/` (architecture, adding a project, deployment) and a README that matches the Vite app, Worker deploy, and `projects.json` schema.
 - Standard repo files: `LICENSE` (MIT), `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, issue forms, pull request template, `CODEOWNERS`, Dependabot, and `.editorconfig`.
 - README screenshots and a GitHub social-preview image under `.github/`. The social preview still has to be uploaded in the repository About settings.
+
+### Changed
+
+- Polished public documentation: hero README with shields.io badges, features (including a light easter-egg hint), sync workflow, scripts table, licensed-assets rules, and deploy notes. Companion docs (`AGENTS.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `docs/*`) updated for `humza.website` and `P5_ASSETS_KEY`.
 
 ## [v2.0.0] - 2026-08-04
 

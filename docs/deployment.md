@@ -21,7 +21,7 @@ Both scripts run `npm run build` first. See [Architecture](architecture.md#build
 - **Run workflow** (`workflow_dispatch`) chooses `production` or `staging`.
 - Concurrency group `portfolio-cloudflare-deploy` with `cancel-in-progress: false`. A second deploy waits.
 
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) runs on every push and pull request: Node 22, `npm ci`, the embed `frame-src` self-test, `npm run lint`, `npm run build`. CI does not deploy.
+[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) runs on every push and pull request: Node 22, `npm ci`, the embed `frame-src` self-test, `npm run lint`, `npm run build` (with optional `P5_ASSETS_KEY` for the easter-egg art pull). CI does not deploy.
 
 ### Secrets
 

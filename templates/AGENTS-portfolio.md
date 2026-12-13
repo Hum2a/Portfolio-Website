@@ -1,6 +1,6 @@
 ## Portfolio entry
 
-This repo is listed on https://humza-butt.space. Keep `portfolio.json` (or the `portfolio` object in `package.json`) accurate when behaviour, the live URL, or the npm package changes.
+This repo is listed on https://humza.website (also https://humza-butt.space). Keep `portfolio.json` (or the `portfolio` object in `package.json`) accurate when behaviour, the live URL, or the npm package changes.
 
 - Schema: `schemas/portfolio-entry.schema.json` in Hum2a/Portfolio-Website. A copy-paste starter is `templates/portfolio.json`.
 - `summary` is one sentence. `highlights` are short notes about what just shipped. Describe only what this repo contains.

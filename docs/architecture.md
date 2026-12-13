@@ -35,7 +35,7 @@ Canonical host is `humza-butt.space`. `www.humza-butt.space`, the older `humza-b
 
 The homepage highlight counts (“29 shipped”, and similar) are copy in `Homepage.tsx`. The Work page counts visible objects in `projects.json`. Those numbers are allowed to differ.
 
-Most routes are `React.lazy`. The homepage is eager. Comic-wipe navigation lives under `src/components/animations/comic-wipe/`.
+Most routes are `React.lazy`. The homepage is eager. Comic-wipe navigation lives under `src/components/animations/comic-wipe/`. The Phantom Thieves easter egg (`src/easter/`) listens for Konami / a typed alias / a footer mask; Esc exits.
 
 ## Catalogue
 
@@ -49,7 +49,9 @@ There is no per-project component under `src/projects/` for new work. `src/proje
 
 ## Build
 
-`npm run build` runs, in order:
+`prebuild` runs `npm run assets:p5` first (`scripts/p5-assets.mjs`). With `P5_ASSETS_KEY` it pulls a curated licensed Persona 5 set into gitignored `public/p5/` and regenerates `src/easter/p5AssetIndex.generated.ts`. Without the key it exits 0 and leaves a text-only easter-egg index. Never print or commit the key or the pulled binaries.
+
+Then `npm run build` runs, in order:
 
 1. `scripts/optimize-images.mjs` — WebP/AVIF variants (gitignored; rebuilt each build)
 2. `scripts/generate-og-images.mjs` — `public/og/<id>.png` (gitignored)
@@ -58,7 +60,7 @@ There is no per-project component under `src/projects/` for new work. `src/proje
 5. `scripts/prerender-shells.mjs` — HTML shells for routes
 6. `node scripts/embed-frame-src.mjs --check` — CSP matches embeddable origins
 
-[`vite.config.ts`](../vite.config.ts) adds the `embed-frame-src` plugin, Tailwind 4, Brotli compression, and manual chunks for React, Firebase, Framer Motion, and Recharts. The `@` alias points at `src/`. Dev server port is 3000.
+[`vite.config.ts`](../vite.config.ts) adds the `embed-frame-src` plugin, Tailwind 4, Brotli compression, and manual chunks for React, Firebase, Framer Motion, and Recharts. The `@` alias points at `src/`. Dev server port is 3000. Hidden Phantom Thieves UI under `src/easter/` is lazy-loaded after the egg triggers.
 
 ## Client data
 
