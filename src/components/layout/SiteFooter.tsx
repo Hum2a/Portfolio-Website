@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { useAuth } from '@/contexts/AuthContext';
 import { trackEvent } from '@/services/analyticsService';
+import { PhantomMaskButton } from '@/easter/PhantomMaskButton';
 import './SiteFooter.css';
 
 const NAV = [
@@ -84,6 +85,7 @@ const SiteFooter: React.FC = () => {
               {' '}
               · Updated {LAST_UPDATED}
             </span>
+            <PhantomMaskButton />
           </p>
           <nav className="site-footer-admin" aria-label="Admin">
             {role === 'humza' && (

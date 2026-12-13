@@ -35,6 +35,35 @@ const CARDS = [
   { id: 'pngtosvg', folder: 'PNGtoSVG', logo: 'PNGtoSVG.png', accent: '#22d3ee' },
   { id: 'ministryofjustice', folder: 'MinistryofJustice', logo: 'MinistryofJustice.png', accent: '#60a5fa' },
   { id: 'tindev', folder: 'Tindev', logo: 'Tindev.png', accent: '#f472b6' },
+  // Persona-related entries: abstract cards only — no character stills on the projects list.
+  {
+    id: 'persona5-assets',
+    folder: 'Persona5Assets',
+    logo: 'Persona5Assets.svg',
+    accent: '#e60012',
+    title: 'Persona 5 Assets',
+  },
+  {
+    id: 'playground-persona',
+    folder: 'PlaygroundPersona',
+    logo: 'PlaygroundPersona.svg',
+    accent: '#e60012',
+    title: 'Playground Persona',
+  },
+  {
+    id: 'one-more',
+    folder: 'OneMore',
+    logo: 'OneMore.svg',
+    accent: '#e60012',
+    title: 'One More!',
+  },
+  {
+    id: 'bounce-reel',
+    folder: 'BounceReel',
+    logo: 'BounceReel.svg',
+    accent: '#fbbf24',
+    title: 'Bounce Reel',
+  },
 ];
 
 function escapeXml(value) {
@@ -140,31 +169,46 @@ async function main() {
       console.error(`  ✗ ${card.id}: not found in projects.json`);
       continue;
     }
-    const svg = buildSvg({
-      name: card.title || project.name,
-      claim: project.caseStudy?.claim || project.description,
-      tags: project.tags || [],
-      accent: card.accent,
-    });
-
-    const layers = [{ input: svg, top: 0, left: 0 }];
-    const logo = await logoLayer(card.logo);
-    if (logo) layers.push(logo);
-
-    const out = join(IMAGES_DIR, card.folder, 'hero.png');
-    mkdirSync(dirname(out), { recursive: true });
-    await sharp({
-      create: {
-        width: WIDTH,
-        height: HEIGHT,
-        channels: 4,
-        background: BG,
+    const variants = [
+      {
+        file: 'hero.png',
+        claim: project.caseStudy?.claim || project.description,
       },
-    })
-      .composite(layers)
-      .png()
-      .toFile(out);
-    console.log(`  ✓ ${card.folder}/hero.png`);
+      {
+        file: 'detail.png',
+        claim:
+          project.caseStudy?.sections?.[1]?.title ||
+          project.caseStudy?.sections?.[0]?.title ||
+          project.description,
+      },
+    ];
+
+    const logo = await logoLayer(card.logo);
+    mkdirSync(join(IMAGES_DIR, card.folder), { recursive: true });
+
+    for (const variant of variants) {
+      const svg = buildSvg({
+        name: card.title || project.name,
+        claim: variant.claim,
+        tags: project.tags || [],
+        accent: card.accent,
+      });
+      const layers = [{ input: svg, top: 0, left: 0 }];
+      if (logo) layers.push(logo);
+      const out = join(IMAGES_DIR, card.folder, variant.file);
+      await sharp({
+        create: {
+          width: WIDTH,
+          height: HEIGHT,
+          channels: 4,
+          background: BG,
+        },
+      })
+        .composite(layers)
+        .png()
+        .toFile(out);
+      console.log(`  ✓ ${card.folder}/${variant.file}`);
+    }
   }
 }
 

@@ -10,6 +10,7 @@ import SiteHeader from './components/layout/SiteHeader';
 import SiteFooter from './components/layout/SiteFooter';
 import ComicWipeProvider from './components/animations/comic-wipe/ComicWipeProvider';
 import ComicWipeOverlay from './components/animations/comic-wipe/ComicWipeOverlay';
+import PhantomEgg from './easter/PhantomEgg';
 
 function App() {
   useEffect(() => {
@@ -40,6 +41,7 @@ function App() {
             </div>
             <ComicWipeOverlay />
             <SiteFooter />
+            <PhantomEgg />
           </div>
         </ComicWipeProvider>
       </AuthProvider>

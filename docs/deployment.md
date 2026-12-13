@@ -31,6 +31,7 @@ Add these under **Settings → Secrets and variables → Actions**. Do not commi
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Yes | API token from the **Edit Cloudflare Workers** template. Scope it to account `e6d408ebc85e159e6e22ee963641d342` and to the zones `humza-butt.space` and `humza.website`, because `wrangler.jsonc` attaches custom domains on those zones. |
 | `CLOUDFLARE_ACCOUNT_ID` | No | `e6d408ebc85e159e6e22ee963641d342`. If this secret is unset, the workflow uses that account id. The API token still has to be stored as a secret. |
+| `P5_ASSETS_KEY` | No | Build-time licence key for `@hum2a/persona5-assets` (Phantom Thieves easter egg). Never commit or print. Missing key → text-only egg. |
 
 The workflow passes the same Wrangler flags as the npm scripts (`deploy --keep-vars`, or `deploy --env staging --keep-vars`).
 
