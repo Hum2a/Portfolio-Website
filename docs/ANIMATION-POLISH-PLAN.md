@@ -162,6 +162,8 @@ Fix:
 
 ## Phase 3 — humza.website ("struggling")
 
+> **Resolved (historical note):** `humza.website` and `www.humza.website` now serve on the production Worker alongside `humza-butt.space`. See [architecture.md](architecture.md) — `humza.website` is a second public hostname, not a redirect to `.space`.
+
 `humza.website` failed to load at all in a fresh browser (navigation error), while `humza-butt.space` loads fine. It isn't in `worker/index.ts` `REDIRECT_HOSTS` and appears nowhere in config except `projects.json`, so it isn't served by this Worker. Likely causes: DNS still points at an old host (Render/Firebase), or there's no cert on the custom domain.
 - Code change (Claude Code): add `humza.website` and `www.humza.website` to `REDIRECT_HOSTS` so the Worker 301s them to the canonical domain. Update `.cursor/DOMAIN-REDIRECTS-2026.md`.
 - Dashboard step (Humza, manual): add both as Custom Domains on the `humza-butt-portfolio` Worker in Cloudflare. Then `curl -sI https://humza.website` should show `301` → `https://humza-butt.space/`.

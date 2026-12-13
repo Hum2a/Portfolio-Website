@@ -4,12 +4,12 @@ This repository is the source for a personal portfolio. It is not a staffed prod
 
 ## Site and work enquiries
 
-- Site: <https://humza-butt.space>
-- Contact form: <https://humza-butt.space/contact>
+- Site: <https://humza.website> · <https://humza-butt.space>
+- Contact form: <https://humza.website/contact>
 - Email: [Humzabutt1711@hotmail.com](mailto:Humzabutt1711@hotmail.com)
 - LinkedIn: <https://www.linkedin.com/in/humza-butt-201057208/>
 - GitHub: <https://github.com/Hum2a>
-- CV: <https://humza-butt.space/Humza-Butt-CV.pdf>
+- CV: <https://humza.website/Humza-Butt-CV.pdf>
 
 ## Bugs and ideas
 
