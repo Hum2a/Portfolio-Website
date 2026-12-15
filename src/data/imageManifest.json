@@ -17,14 +17,23 @@
     "height": 832,
     "dominantColor": "#282818"
   },
+  "/images/26BirthdayQuiz/hero-mobile.png": {
+    "src": "/images/26BirthdayQuiz/hero-mobile.png",
+    "webp": "/images/26BirthdayQuiz/hero-mobile.webp",
+    "avif": "/images/26BirthdayQuiz/hero-mobile.avif",
+    "blur": "/images/_blur/26BirthdayQuiz/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#282818"
+  },
   "/images/26BirthdayQuiz/hero.png": {
     "src": "/images/26BirthdayQuiz/hero.png",
     "webp": "/images/26BirthdayQuiz/hero.webp",
     "avif": "/images/26BirthdayQuiz/hero.avif",
     "blur": "/images/_blur/26BirthdayQuiz/hero.blur.webp",
     "width": 1280,
-    "height": 793,
-    "dominantColor": "#282818"
+    "height": 720,
+    "dominantColor": "#181808"
   },
   "/images/26BirthdayQuiz/themes.png": {
     "src": "/images/26BirthdayQuiz/themes.png",
@@ -260,6 +269,15 @@
     "height": 720,
     "dominantColor": "#f8f8f8"
   },
+  "/images/BakesByOlayide/hero-mobile.png": {
+    "src": "/images/BakesByOlayide/hero-mobile.png",
+    "webp": "/images/BakesByOlayide/hero-mobile.webp",
+    "avif": "/images/BakesByOlayide/hero-mobile.avif",
+    "blur": "/images/_blur/BakesByOlayide/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#a8a8a8"
+  },
   "/images/BakesByOlayide/hero.png": {
     "src": "/images/BakesByOlayide/hero.png",
     "webp": "/images/BakesByOlayide/hero.webp",
@@ -276,6 +294,15 @@
     "blur": "/images/_blur/BaseerPortfolio/detail.blur.webp",
     "width": 1280,
     "height": 720,
+    "dominantColor": "#e8e8e8"
+  },
+  "/images/BaseerPortfolio/hero-mobile.png": {
+    "src": "/images/BaseerPortfolio/hero-mobile.png",
+    "webp": "/images/BaseerPortfolio/hero-mobile.webp",
+    "avif": "/images/BaseerPortfolio/hero-mobile.avif",
+    "blur": "/images/_blur/BaseerPortfolio/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
     "dominantColor": "#e8e8e8"
   },
   "/images/BaseerPortfolio/hero.png": {
@@ -395,6 +422,24 @@
     "height": 631,
     "dominantColor": "#f8f8f8"
   },
+  "/images/BiasLens/hero-mobile.png": {
+    "src": "/images/BiasLens/hero-mobile.png",
+    "webp": "/images/BiasLens/hero-mobile.webp",
+    "avif": "/images/BiasLens/hero-mobile.avif",
+    "blur": "/images/_blur/BiasLens/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#181818"
+  },
+  "/images/BiasLens/hero.png": {
+    "src": "/images/BiasLens/hero.png",
+    "webp": "/images/BiasLens/hero.webp",
+    "avif": "/images/BiasLens/hero.avif",
+    "blur": "/images/_blur/BiasLens/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#181818"
+  },
   "/images/BiasLens/Homepage 1.png": {
     "src": "/images/BiasLens/Homepage 1.png",
     "webp": "/images/BiasLens/Homepage 1.webp",
@@ -431,6 +476,15 @@
     "height": 720,
     "dominantColor": "#080808"
   },
+  "/images/Blitz/hero-mobile.png": {
+    "src": "/images/Blitz/hero-mobile.png",
+    "webp": "/images/Blitz/hero-mobile.webp",
+    "avif": "/images/Blitz/hero-mobile.avif",
+    "blur": "/images/_blur/Blitz/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080808"
+  },
   "/images/Blitz/hero.png": {
     "src": "/images/Blitz/hero.png",
     "webp": "/images/Blitz/hero.webp",
@@ -463,8 +517,8 @@
     "webp": "/images/Bombaclart/hero-mobile.webp",
     "avif": "/images/Bombaclart/hero-mobile.avif",
     "blur": "/images/_blur/Bombaclart/hero-mobile.blur.webp",
-    "width": 390,
-    "height": 844,
+    "width": 780,
+    "height": 1688,
     "dominantColor": "#f8f8e8"
   },
   "/images/Bombaclart/hero.png": {
@@ -475,6 +529,33 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#f8f8e8"
+  },
+  "/images/BounceReel/detail.png": {
+    "src": "/images/BounceReel/detail.png",
+    "webp": "/images/BounceReel/detail.webp",
+    "avif": "/images/BounceReel/detail.avif",
+    "blur": "/images/_blur/BounceReel/detail.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#181828"
+  },
+  "/images/BounceReel/hero-mobile.png": {
+    "src": "/images/BounceReel/hero-mobile.png",
+    "webp": "/images/BounceReel/hero-mobile.webp",
+    "avif": "/images/BounceReel/hero-mobile.avif",
+    "blur": "/images/_blur/BounceReel/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080818"
+  },
+  "/images/BounceReel/hero.png": {
+    "src": "/images/BounceReel/hero.png",
+    "webp": "/images/BounceReel/hero.webp",
+    "avif": "/images/BounceReel/hero.avif",
+    "blur": "/images/_blur/BounceReel/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#081828"
   },
   "/images/Breathapplyser/breathapp.png": {
     "src": "/images/Breathapplyser/breathapp.png",
@@ -584,6 +665,24 @@
     "height": 2856,
     "dominantColor": "#f8f8f8"
   },
+  "/images/BreathapplyserV2/hero-mobile.png": {
+    "src": "/images/BreathapplyserV2/hero-mobile.png",
+    "webp": "/images/BreathapplyserV2/hero-mobile.webp",
+    "avif": "/images/BreathapplyserV2/hero-mobile.avif",
+    "blur": "/images/_blur/BreathapplyserV2/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/BreathapplyserV2/hero.png": {
+    "src": "/images/BreathapplyserV2/hero.png",
+    "webp": "/images/BreathapplyserV2/hero.webp",
+    "avif": "/images/BreathapplyserV2/hero.avif",
+    "blur": "/images/_blur/BreathapplyserV2/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/BreathapplyserV2/History Screen Recent Drinks.png": {
     "src": "/images/BreathapplyserV2/History Screen Recent Drinks.png",
     "webp": "/images/BreathapplyserV2/History Screen Recent Drinks.webp",
@@ -665,6 +764,15 @@
     "height": 2856,
     "dominantColor": "#f8f8f8"
   },
+  "/images/BruteForcer/hero-mobile.png": {
+    "src": "/images/BruteForcer/hero-mobile.png",
+    "webp": "/images/BruteForcer/hero-mobile.webp",
+    "avif": "/images/BruteForcer/hero-mobile.avif",
+    "blur": "/images/_blur/BruteForcer/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/BruteForcer/hero.png": {
     "src": "/images/BruteForcer/hero.png",
     "webp": "/images/BruteForcer/hero.webp",
@@ -674,6 +782,15 @@
     "height": 720,
     "dominantColor": "#f8f8f8"
   },
+  "/images/Buzzer/hero-mobile.png": {
+    "src": "/images/Buzzer/hero-mobile.png",
+    "webp": "/images/Buzzer/hero-mobile.webp",
+    "avif": "/images/Buzzer/hero-mobile.avif",
+    "blur": "/images/_blur/Buzzer/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Buzzer/hero.png": {
     "src": "/images/Buzzer/hero.png",
     "webp": "/images/Buzzer/hero.webp",
@@ -681,7 +798,7 @@
     "blur": "/images/_blur/Buzzer/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#f8f8f8"
+    "dominantColor": "#e8f8f8"
   },
   "/images/Contrarian/Homepage.png": {
     "src": "/images/Contrarian/Homepage.png",
@@ -726,6 +843,24 @@
     "blur": "/images/_blur/CulinAIry/Dietary Pref.blur.webp",
     "width": 670,
     "height": 232,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/CulinAIry/hero-mobile.png": {
+    "src": "/images/CulinAIry/hero-mobile.png",
+    "webp": "/images/CulinAIry/hero-mobile.webp",
+    "avif": "/images/CulinAIry/hero-mobile.avif",
+    "blur": "/images/_blur/CulinAIry/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1687,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/CulinAIry/hero.png": {
+    "src": "/images/CulinAIry/hero.png",
+    "webp": "/images/CulinAIry/hero.webp",
+    "avif": "/images/CulinAIry/hero.avif",
+    "blur": "/images/_blur/CulinAIry/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
     "dominantColor": "#f8f8f8"
   },
   "/images/CulinAIry/Homepage.png": {
@@ -854,6 +989,15 @@
     "height": 720,
     "dominantColor": "#e8e8f8"
   },
+  "/images/DocketBaseer/hero-mobile.png": {
+    "src": "/images/DocketBaseer/hero-mobile.png",
+    "webp": "/images/DocketBaseer/hero-mobile.webp",
+    "avif": "/images/DocketBaseer/hero-mobile.avif",
+    "blur": "/images/_blur/DocketBaseer/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/DocketBaseer/hero.png": {
     "src": "/images/DocketBaseer/hero.png",
     "webp": "/images/DocketBaseer/hero.webp",
@@ -880,6 +1024,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#080808"
+  },
+  "/images/Doppelgancar/hero-mobile.png": {
+    "src": "/images/Doppelgancar/hero-mobile.png",
+    "webp": "/images/Doppelgancar/hero-mobile.webp",
+    "avif": "/images/Doppelgancar/hero-mobile.avif",
+    "blur": "/images/_blur/Doppelgancar/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#081828"
   },
   "/images/Doppelgancar/hero.png": {
     "src": "/images/Doppelgancar/hero.png",
@@ -908,13 +1061,22 @@
     "height": 900,
     "dominantColor": "#f8f8f8"
   },
+  "/images/Encore/hero-mobile.png": {
+    "src": "/images/Encore/hero-mobile.png",
+    "webp": "/images/Encore/hero-mobile.webp",
+    "avif": "/images/Encore/hero-mobile.avif",
+    "blur": "/images/_blur/Encore/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Encore/hero.png": {
     "src": "/images/Encore/hero.png",
     "webp": "/images/Encore/hero.webp",
     "avif": "/images/Encore/hero.avif",
     "blur": "/images/_blur/Encore/hero.blur.webp",
     "width": 1280,
-    "height": 738,
+    "height": 720,
     "dominantColor": "#f8f8f8"
   },
   "/images/FeatureCards/detail.png": {
@@ -953,14 +1115,23 @@
     "height": 750,
     "dominantColor": "#182818"
   },
+  "/images/Finance/hero-mobile.png": {
+    "src": "/images/Finance/hero-mobile.png",
+    "webp": "/images/Finance/hero-mobile.webp",
+    "avif": "/images/Finance/hero-mobile.avif",
+    "blur": "/images/_blur/Finance/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Finance/hero.png": {
     "src": "/images/Finance/hero.png",
     "webp": "/images/Finance/hero.webp",
     "avif": "/images/Finance/hero.avif",
     "blur": "/images/_blur/Finance/hero.blur.webp",
     "width": 1280,
-    "height": 750,
-    "dominantColor": "#182818"
+    "height": 720,
+    "dominantColor": "#e8e8e8"
   },
   "/images/FireWatch/hero.png": {
     "src": "/images/FireWatch/hero.png",
@@ -980,6 +1151,15 @@
     "height": 720,
     "dominantColor": "#c8d8e8"
   },
+  "/images/Flashcards/hero-mobile.png": {
+    "src": "/images/Flashcards/hero-mobile.png",
+    "webp": "/images/Flashcards/hero-mobile.webp",
+    "avif": "/images/Flashcards/hero-mobile.avif",
+    "blur": "/images/_blur/Flashcards/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Flashcards/hero.png": {
     "src": "/images/Flashcards/hero.png",
     "webp": "/images/Flashcards/hero.webp",
@@ -998,13 +1178,22 @@
     "height": 800,
     "dominantColor": "#d8c8d8"
   },
+  "/images/FreeParkingFinder/hero-mobile.png": {
+    "src": "/images/FreeParkingFinder/hero-mobile.png",
+    "webp": "/images/FreeParkingFinder/hero-mobile.webp",
+    "avif": "/images/FreeParkingFinder/hero-mobile.avif",
+    "blur": "/images/_blur/FreeParkingFinder/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080818"
+  },
   "/images/FreeParkingFinder/hero.png": {
     "src": "/images/FreeParkingFinder/hero.png",
     "webp": "/images/FreeParkingFinder/hero.webp",
     "avif": "/images/FreeParkingFinder/hero.avif",
     "blur": "/images/_blur/FreeParkingFinder/hero.blur.webp",
     "width": 1280,
-    "height": 800,
+    "height": 720,
     "dominantColor": "#080818"
   },
   "/images/FreeParkingFinder/kerb-lines.png": {
@@ -1061,6 +1250,15 @@
     "height": 1029,
     "dominantColor": "#282838"
   },
+  "/images/Gremlins/hero-mobile.png": {
+    "src": "/images/Gremlins/hero-mobile.png",
+    "webp": "/images/Gremlins/hero-mobile.webp",
+    "avif": "/images/Gremlins/hero-mobile.avif",
+    "blur": "/images/_blur/Gremlins/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080808"
+  },
   "/images/Gremlins/hero.png": {
     "src": "/images/Gremlins/hero.png",
     "webp": "/images/Gremlins/hero.webp",
@@ -1096,6 +1294,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#181818"
+  },
+  "/images/Herald/hero-mobile.png": {
+    "src": "/images/Herald/hero-mobile.png",
+    "webp": "/images/Herald/hero-mobile.webp",
+    "avif": "/images/Herald/hero-mobile.avif",
+    "blur": "/images/_blur/Herald/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080808"
   },
   "/images/Herald/hero.png": {
     "src": "/images/Herald/hero.png",
@@ -1142,14 +1349,23 @@
     "height": 1200,
     "dominantColor": "#f8f8f8"
   },
+  "/images/InvoiceUI/hero-mobile.png": {
+    "src": "/images/InvoiceUI/hero-mobile.png",
+    "webp": "/images/InvoiceUI/hero-mobile.webp",
+    "avif": "/images/InvoiceUI/hero-mobile.avif",
+    "blur": "/images/_blur/InvoiceUI/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/InvoiceUI/hero.png": {
     "src": "/images/InvoiceUI/hero.png",
     "webp": "/images/InvoiceUI/hero.webp",
     "avif": "/images/InvoiceUI/hero.avif",
     "blur": "/images/_blur/InvoiceUI/hero.blur.webp",
     "width": 1280,
-    "height": 1596,
-    "dominantColor": "#181818"
+    "height": 720,
+    "dominantColor": "#f8f8f8"
   },
   "/images/InvoiceUI/ledger.png": {
     "src": "/images/InvoiceUI/ledger.png",
@@ -1230,6 +1446,24 @@
     "blur": "/images/_blur/Liberal Democrats/Equality.blur.webp",
     "width": 1280,
     "height": 600,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/Liberal Democrats/hero-mobile.png": {
+    "src": "/images/Liberal Democrats/hero-mobile.png",
+    "webp": "/images/Liberal Democrats/hero-mobile.webp",
+    "avif": "/images/Liberal Democrats/hero-mobile.avif",
+    "blur": "/images/_blur/Liberal Democrats/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#a89878"
+  },
+  "/images/Liberal Democrats/hero.png": {
+    "src": "/images/Liberal Democrats/hero.png",
+    "webp": "/images/Liberal Democrats/hero.webp",
+    "avif": "/images/Liberal Democrats/hero.avif",
+    "blur": "/images/_blur/Liberal Democrats/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
     "dominantColor": "#f8f8f8"
   },
   "/images/Liberal Democrats/Homepage.png": {
@@ -1691,6 +1925,15 @@
     "height": 697,
     "dominantColor": "#f8f8f8"
   },
+  "/images/LifeSmartHub/hero-mobile.png": {
+    "src": "/images/LifeSmartHub/hero-mobile.png",
+    "webp": "/images/LifeSmartHub/hero-mobile.webp",
+    "avif": "/images/LifeSmartHub/hero-mobile.avif",
+    "blur": "/images/_blur/LifeSmartHub/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#383878"
+  },
   "/images/LifeSmartHub/hero.png": {
     "src": "/images/LifeSmartHub/hero.png",
     "webp": "/images/LifeSmartHub/hero.webp",
@@ -1745,14 +1988,23 @@
     "height": 800,
     "dominantColor": "#080808"
   },
+  "/images/Locations/hero-mobile.png": {
+    "src": "/images/Locations/hero-mobile.png",
+    "webp": "/images/Locations/hero-mobile.webp",
+    "avif": "/images/Locations/hero-mobile.avif",
+    "blur": "/images/_blur/Locations/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Locations/hero.png": {
     "src": "/images/Locations/hero.png",
     "webp": "/images/Locations/hero.webp",
     "avif": "/images/Locations/hero.avif",
     "blur": "/images/_blur/Locations/hero.blur.webp",
     "width": 1280,
-    "height": 800,
-    "dominantColor": "#080808"
+    "height": 720,
+    "dominantColor": "#f8f8f8"
   },
   "/images/Locations/routes.png": {
     "src": "/images/Locations/routes.png",
@@ -1799,6 +2051,24 @@
     "height": 828,
     "dominantColor": "#f8f8f8"
   },
+  "/images/Mentage/hero-mobile.png": {
+    "src": "/images/Mentage/hero-mobile.png",
+    "webp": "/images/Mentage/hero-mobile.webp",
+    "avif": "/images/Mentage/hero-mobile.avif",
+    "blur": "/images/_blur/Mentage/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/Mentage/hero.png": {
+    "src": "/images/Mentage/hero.png",
+    "webp": "/images/Mentage/hero.webp",
+    "avif": "/images/Mentage/hero.avif",
+    "blur": "/images/_blur/Mentage/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Mentage/Homepage.png": {
     "src": "/images/Mentage/Homepage.png",
     "webp": "/images/Mentage/Homepage.webp",
@@ -1835,6 +2105,15 @@
     "height": 675,
     "dominantColor": "#081828"
   },
+  "/images/Monzo/hero-mobile.png": {
+    "src": "/images/Monzo/hero-mobile.png",
+    "webp": "/images/Monzo/hero-mobile.webp",
+    "avif": "/images/Monzo/hero-mobile.avif",
+    "blur": "/images/_blur/Monzo/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
   "/images/Monzo/hero.png": {
     "src": "/images/Monzo/hero.png",
     "webp": "/images/Monzo/hero.webp",
@@ -1862,6 +2141,15 @@
     "height": 720,
     "dominantColor": "#181828"
   },
+  "/images/Oche/hero-mobile.png": {
+    "src": "/images/Oche/hero-mobile.png",
+    "webp": "/images/Oche/hero-mobile.webp",
+    "avif": "/images/Oche/hero-mobile.avif",
+    "blur": "/images/_blur/Oche/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#181828"
+  },
   "/images/Oche/hero.png": {
     "src": "/images/Oche/hero.png",
     "webp": "/images/Oche/hero.webp",
@@ -1870,6 +2158,87 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#081818"
+  },
+  "/images/OneMore/detail.png": {
+    "src": "/images/OneMore/detail.png",
+    "webp": "/images/OneMore/detail.webp",
+    "avif": "/images/OneMore/detail.avif",
+    "blur": "/images/_blur/OneMore/detail.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#180828"
+  },
+  "/images/OneMore/hero-mobile.png": {
+    "src": "/images/OneMore/hero-mobile.png",
+    "webp": "/images/OneMore/hero-mobile.webp",
+    "avif": "/images/OneMore/hero-mobile.avif",
+    "blur": "/images/_blur/OneMore/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#181818"
+  },
+  "/images/OneMore/hero.png": {
+    "src": "/images/OneMore/hero.png",
+    "webp": "/images/OneMore/hero.webp",
+    "avif": "/images/OneMore/hero.avif",
+    "blur": "/images/_blur/OneMore/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#181818"
+  },
+  "/images/Persona5Assets/detail.png": {
+    "src": "/images/Persona5Assets/detail.png",
+    "webp": "/images/Persona5Assets/detail.webp",
+    "avif": "/images/Persona5Assets/detail.avif",
+    "blur": "/images/_blur/Persona5Assets/detail.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#180828"
+  },
+  "/images/Persona5Assets/hero-mobile.png": {
+    "src": "/images/Persona5Assets/hero-mobile.png",
+    "webp": "/images/Persona5Assets/hero-mobile.webp",
+    "avif": "/images/Persona5Assets/hero-mobile.avif",
+    "blur": "/images/_blur/Persona5Assets/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/Persona5Assets/hero.png": {
+    "src": "/images/Persona5Assets/hero.png",
+    "webp": "/images/Persona5Assets/hero.webp",
+    "avif": "/images/Persona5Assets/hero.avif",
+    "blur": "/images/_blur/Persona5Assets/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/PlaygroundPersona/detail.png": {
+    "src": "/images/PlaygroundPersona/detail.png",
+    "webp": "/images/PlaygroundPersona/detail.webp",
+    "avif": "/images/PlaygroundPersona/detail.avif",
+    "blur": "/images/_blur/PlaygroundPersona/detail.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#180828"
+  },
+  "/images/PlaygroundPersona/hero-mobile.png": {
+    "src": "/images/PlaygroundPersona/hero-mobile.png",
+    "webp": "/images/PlaygroundPersona/hero-mobile.webp",
+    "avif": "/images/PlaygroundPersona/hero-mobile.avif",
+    "blur": "/images/_blur/PlaygroundPersona/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#e8e8d8"
+  },
+  "/images/PlaygroundPersona/hero.png": {
+    "src": "/images/PlaygroundPersona/hero.png",
+    "webp": "/images/PlaygroundPersona/hero.webp",
+    "avif": "/images/PlaygroundPersona/hero.avif",
+    "blur": "/images/_blur/PlaygroundPersona/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#e8e8d8"
   },
   "/images/PngToSvg/hero-mobile.png": {
     "src": "/images/PngToSvg/hero-mobile.png",
@@ -1898,13 +2267,22 @@
     "height": 1130,
     "dominantColor": "#080818"
   },
+  "/images/PokemonBattleSimulator/hero-mobile.png": {
+    "src": "/images/PokemonBattleSimulator/hero-mobile.png",
+    "webp": "/images/PokemonBattleSimulator/hero-mobile.webp",
+    "avif": "/images/PokemonBattleSimulator/hero-mobile.avif",
+    "blur": "/images/_blur/PokemonBattleSimulator/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080818"
+  },
   "/images/PokemonBattleSimulator/hero.png": {
     "src": "/images/PokemonBattleSimulator/hero.png",
     "webp": "/images/PokemonBattleSimulator/hero.webp",
     "avif": "/images/PokemonBattleSimulator/hero.avif",
     "blur": "/images/_blur/PokemonBattleSimulator/hero.blur.webp",
-    "width": 1240,
-    "height": 1040,
+    "width": 1280,
+    "height": 720,
     "dominantColor": "#080818"
   },
   "/images/PokemonBattleSimulator/tournament.png": {
@@ -1924,6 +2302,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#f8f8e8"
+  },
+  "/images/PokemonJs/hero-mobile.png": {
+    "src": "/images/PokemonJs/hero-mobile.png",
+    "webp": "/images/PokemonJs/hero-mobile.webp",
+    "avif": "/images/PokemonJs/hero-mobile.avif",
+    "blur": "/images/_blur/PokemonJs/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#d80828"
   },
   "/images/PokemonJs/hero.png": {
     "src": "/images/PokemonJs/hero.png",
@@ -1959,7 +2346,7 @@
     "blur": "/images/_blur/PostmarkValley/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#182828"
+    "dominantColor": "#284838"
   },
   "/images/PostmarkValley/pickup.png": {
     "src": "/images/PostmarkValley/pickup.png",
@@ -1969,6 +2356,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#284828"
+  },
+  "/images/Recount/hero-mobile.png": {
+    "src": "/images/Recount/hero-mobile.png",
+    "webp": "/images/Recount/hero-mobile.webp",
+    "avif": "/images/Recount/hero-mobile.avif",
+    "blur": "/images/_blur/Recount/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#080808"
   },
   "/images/Recount/hero.png": {
     "src": "/images/Recount/hero.png",
@@ -2060,6 +2456,15 @@
     "height": 720,
     "dominantColor": "#280808"
   },
+  "/images/TakeYourDay/hero-mobile.png": {
+    "src": "/images/TakeYourDay/hero-mobile.png",
+    "webp": "/images/TakeYourDay/hero-mobile.webp",
+    "avif": "/images/TakeYourDay/hero-mobile.avif",
+    "blur": "/images/_blur/TakeYourDay/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#f8f8e8"
+  },
   "/images/TakeYourDay/hero.png": {
     "src": "/images/TakeYourDay/hero.png",
     "webp": "/images/TakeYourDay/hero.webp",
@@ -2067,7 +2472,7 @@
     "blur": "/images/_blur/TakeYourDay/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#380818"
+    "dominantColor": "#180808"
   },
   "/images/TakeYourDay/settings.png": {
     "src": "/images/TakeYourDay/settings.png",
@@ -2085,6 +2490,15 @@
     "blur": "/images/_blur/Tetris/detail.blur.webp",
     "width": 1280,
     "height": 860,
+    "dominantColor": "#080808"
+  },
+  "/images/Tetris/hero-mobile.png": {
+    "src": "/images/Tetris/hero-mobile.png",
+    "webp": "/images/Tetris/hero-mobile.webp",
+    "avif": "/images/Tetris/hero-mobile.avif",
+    "blur": "/images/_blur/Tetris/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
     "dominantColor": "#080808"
   },
   "/images/Tetris/hero.png": {
@@ -2140,6 +2554,24 @@
     "width": 1024,
     "height": 1024,
     "dominantColor": "#080808"
+  },
+  "/images/Therabot/hero-mobile.png": {
+    "src": "/images/Therabot/hero-mobile.png",
+    "webp": "/images/Therabot/hero-mobile.webp",
+    "avif": "/images/Therabot/hero-mobile.avif",
+    "blur": "/images/_blur/Therabot/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1687,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/Therabot/hero.png": {
+    "src": "/images/Therabot/hero.png",
+    "webp": "/images/Therabot/hero.webp",
+    "avif": "/images/Therabot/hero.avif",
+    "blur": "/images/_blur/Therabot/hero.blur.webp",
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#f8f8f8"
   },
   "/images/Therabot/Login page.png": {
     "src": "/images/Therabot/Login page.png",

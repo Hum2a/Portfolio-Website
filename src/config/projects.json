@@ -99,6 +99,65 @@
           }
         ],
         "outcome": "Live in production at locations.aden.website with an interactive, read-only public demo account (Manhattan and Boston sample landmarks) and full MIT-licensed self-hosting support.\n\nIncludes Better Auth (email/password, OTP, magic link, optional Google OAuth), optional Stripe billing and customer portal, GDPR ZIP/GPX/GeoJSON exports, 30 dark/light colour moods, and a staff ops panel."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:37.412Z",
+          "repo": "Arbzy1/locations",
+          "description": "Your Google Timeline as a private map journal: heatmaps, journeys drawn from your GPS, train detection and insights. React, MapLibre, Cloudflare Workers, Neon.",
+          "topics": [
+            "better-auth",
+            "cloudflare-workers",
+            "drizzle",
+            "google-takeout",
+            "google-timeline",
+            "gps",
+            "hono",
+            "location-history",
+            "maplibre",
+            "neon",
+            "openstreetmap",
+            "postgresql",
+            "react",
+            "shadcn-ui",
+            "tailwindcss",
+            "typescript"
+          ],
+          "homepage": "https://locations.aden.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-15T05:17:52Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 83,
+              "title": "Photos on the Day view (read in the browser, never uploaded)",
+              "mergedAt": "2026-12-11T18:15:21Z"
+            },
+            {
+              "number": 81,
+              "title": "Two-step sign-in with an authenticator app",
+              "mergedAt": "2026-12-11T17:14:20Z"
+            },
+            {
+              "number": 82,
+              "title": "World map and explored area on Where you've been",
+              "mergedAt": "2026-12-11T17:06:31Z"
+            },
+            {
+              "number": 80,
+              "title": "Features doc: bring it up to date with the stack",
+              "mergedAt": "2026-12-10T19:33:27Z"
+            },
+            {
+              "number": 79,
+              "title": "Error reports to Sentry, scrubbed, off until SENTRY_DSN is set",
+              "mergedAt": "2026-12-10T19:33:20Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -201,6 +260,22 @@
           }
         ],
         "outcome": "The application is deployed in production at https://finance.humza.website, operating as a fully functional, private personal finance ledger. Users can register via passwordless email authentication, attach WebAuthn passkeys, track all accounts/debts/investments, import Emma/Monzo CSVs, reconcile recurring subscriptions, calculate take-home payroll and tax pots, and export full tax-year reports.\n\nAutomated morning email reminders (via cron) are intentionally disabled in the current Cloudflare Worker configuration, though the underlying reminder logic and on-demand test dispatch remain fully implemented in Settings. Open Banking API sync was researched (docs/decisions/2026-10-01-open-banking-ais.md) and consciously deferred in favor of statement snapshots and CSV imports."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:37.652Z",
+          "repo": "Hum2a/Finance",
+          "description": null,
+          "topics": [],
+          "homepage": null,
+          "defaultBranch": null,
+          "lastPush": null,
+          "latestRelease": null,
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": "repository not found"
+        }
       }
     },
     {
@@ -308,6 +383,30 @@
           }
         ],
         "outcome": "Shipped and deployed live to production at invoiceui.humza.website as a verified private invoicing workspace. Running entirely within free tiers across Cloudflare Workers, Neon PostgreSQL, Cloudflare R2, and Resend.\n\nThe system has 71 automated tests verifying passwordless owner authentication, multi-currency accounting, idempotent email dispatch, and full workspace JSON/ZIP exports with disaster recovery."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:38.872Z",
+          "repo": "Hum2a/InvoiceUI",
+          "description": "Private invoicing for a single owner: draft and issue invoices, download PDFs, track payments, and keep historical documents immutable.",
+          "topics": [
+            "betterauth",
+            "cloudflare",
+            "hono",
+            "neondb",
+            "react",
+            "resend",
+            "vite"
+          ],
+          "homepage": "https://invoiceui.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-13T23:33:45Z",
+          "latestRelease": null,
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -418,6 +517,57 @@
           }
         ],
         "outcome": "26.humza.website shipped to production at https://26.humza.website for Humza's 26th birthday on 21 November 2026, with standalone /kart and /chess solo practice, synced /host projector views, live /admin operator controls, and immutable Neon-backed /r/:gameId archive pages.\n\nPublic visitors without a room code can browse the landing page and play solo kart or chess immediately, while live quiz rooms remain gated by room codes and allow-listed administrator sign-in."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:40.266Z",
+          "repo": "Hum2a/26",
+          "description": "Humza's birthday party game",
+          "topics": [
+            "birthday",
+            "jackbox",
+            "mario-kart",
+            "quiz"
+          ],
+          "homepage": "https://26.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-06T00:03:11Z",
+          "latestRelease": {
+            "tag": "v1.0.1",
+            "name": "v1.0.1",
+            "publishedAt": "2026-12-05T23:23:33Z"
+          },
+          "recentPulls": [
+            {
+              "number": 92,
+              "title": "Fix release.sh production deploy script name",
+              "mergedAt": "2026-12-06T00:03:09Z"
+            },
+            {
+              "number": 91,
+              "title": "Save & close finished nights without Destroy",
+              "mergedAt": "2026-12-05T23:23:19Z"
+            },
+            {
+              "number": 90,
+              "title": "Add private room response analytics",
+              "mergedAt": "2026-11-25T15:19:35Z"
+            },
+            {
+              "number": 78,
+              "title": "Five more Humza quotes and live talking points",
+              "mergedAt": "2026-11-21T10:43:33Z"
+            },
+            {
+              "number": 77,
+              "title": "Party night: Neither bucket, wall pop-ups, troll steps, Prettier",
+              "mergedAt": "2026-11-21T09:13:28Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -546,21 +696,34 @@
       ],
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-11T13:25:00.000Z",
+          "syncedAt": "2026-12-15T06:21:42.093Z",
           "repo": "Hum2a/playground",
-          "description": "A catalogue of portable motion specimens with sandboxed previews and recreation prompts.",
+          "description": "Portable motion specimens with sandboxed previews, recreation prompts, and a Persona 5 gallery - plus the @hum2a/playground React kit.",
           "topics": [
+            "accessibility",
             "animation",
             "catalogue",
+            "cloudflare-pages",
             "css",
             "design-system",
+            "iframe",
             "motion",
+            "npm-package",
+            "persona-5",
+            "playwright",
+            "react",
+            "sandbox",
             "specimens",
-            "ui"
+            "static-site",
+            "typescript",
+            "ui",
+            "ui-kit",
+            "vite",
+            "web-animation"
           ],
           "homepage": "https://playground.humza.website",
           "defaultBranch": "master",
-          "lastPush": "2026-12-11T11:39:36Z",
+          "lastPush": "2026-12-14T21:09:08Z",
           "latestRelease": {
             "tag": "playground-v0.3.0",
             "name": "playground: v0.3.0",
@@ -568,31 +731,36 @@
           },
           "recentPulls": [
             {
-              "number": 19,
-              "title": "Publish @hum2a/playground from the Release Please job",
-              "mergedAt": "2026-12-11T11:39:30Z"
+              "number": 37,
+              "title": "Add mobile Lighthouse CI budgets for pull requests",
+              "mergedAt": "2026-12-14T21:09:08Z"
             },
             {
-              "number": 18,
-              "title": "chore: release master",
-              "mergedAt": "2026-12-11T10:45:36Z"
+              "number": 41,
+              "title": "Get mobile LCP under 3s: subset fonts, stream specimen registry",
+              "mergedAt": "2026-12-14T20:59:13Z"
             },
             {
-              "number": 17,
-              "title": "Cut npm releases from Actions without a second publish",
-              "mergedAt": "2026-12-11T10:00:52Z"
+              "number": 39,
+              "title": "Stop Cloudflare Pages preview deploys on pull requests",
+              "mergedAt": "2026-12-14T08:19:32Z"
             },
             {
-              "number": 16,
-              "title": "Ship React components in @hum2a/playground 0.2.0",
-              "mergedAt": "2026-12-10T08:37:35Z"
+              "number": 36,
+              "title": "Add mobile and tablet Playwright overflow and tap-target checks",
+              "mergedAt": "2026-12-14T08:01:25Z"
+            },
+            {
+              "number": 34,
+              "title": "MUD-135+MUD-136+MUD-139+MUD-145: static shell, skeletons, fewer live previews, retry",
+              "mergedAt": "2026-12-13T21:05:17Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "@hum2a/playground",
             "version": "0.2.0",
-            "weeklyDownloads": 457
+            "weeklyDownloads": 514
           },
           "error": null
         }
@@ -784,6 +952,43 @@
           }
         ],
         "outcome": "Live at baseer.co.uk: marketing site, sector case studies, R2-backed media, a Better Auth-protected visual CMS, and first-party analytics on a single Cloudflare deploy."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:43.357Z",
+          "repo": "Hum2a/Baseer-Portfolio",
+          "description": "Marketing CV and case-study site for Baseer, with a single-admin visual CMS, first-party analytics, and one Cloudflare Worker.",
+          "topics": [
+            "better-auth",
+            "cloudflare-workers",
+            "css",
+            "drizzle-orm",
+            "hono",
+            "html",
+            "javascript",
+            "neon",
+            "plpgsql",
+            "portfolio",
+            "react",
+            "tailwindcss",
+            "typescript",
+            "vite"
+          ],
+          "homepage": "https://baseer.co.uk",
+          "defaultBranch": "develop",
+          "lastPush": "2026-12-08T12:38:46Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 1,
+              "title": "Document the portfolio for GitHub visitors",
+              "mergedAt": "2026-12-08T12:38:46Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -869,6 +1074,42 @@
           }
         ],
         "outcome": "Live at jobtracker.humza-butt.space with Kanban and list tracking, Zod-validated writes, Recharts stats, R2 document storage, reminders, and Resend email alerts."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:45.715Z",
+          "repo": "Hum2a/jobtracker",
+          "description": "Personal job-application tracker and B2B outreach desk. React SPA on a Cloudflare Worker, with Neon Postgres, R2, and Resend.",
+          "topics": [
+            "cloudflare-workers",
+            "crm",
+            "css",
+            "hono",
+            "html",
+            "javascript",
+            "job-tracker",
+            "neon",
+            "outreach",
+            "postgres",
+            "react",
+            "typescript",
+            "vite"
+          ],
+          "homepage": "https://docket.humza-butt.space",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T12:37:49Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 1,
+              "title": "Polish GitHub docs for a public Docket repo",
+              "mergedAt": "2026-12-08T12:37:50Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -956,6 +1197,42 @@
           }
         ],
         "outcome": "Live at docket.baseer.co.uk with kanban and list tools, R2 document storage, Recharts stats, and Resend alerts running on Baseer’s own domain and data."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:46.967Z",
+          "repo": "Hum2a/Docket--Baseer",
+          "description": "Personal job-application tracker for Baseer: kanban, list, notes, reminders, documents, and stats. React and Hono on Cloudflare, with Neon Postgres.",
+          "topics": [
+            "cloudflare-workers",
+            "css",
+            "drizzle-orm",
+            "hono",
+            "html",
+            "javascript",
+            "job-tracker",
+            "kanban",
+            "neon",
+            "react",
+            "sql",
+            "tailwindcss",
+            "typescript"
+          ],
+          "homepage": "https://docket.baseer.co.uk",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-08T12:38:52Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 1,
+              "title": "Polish GitHub docs for Docket",
+              "mergedAt": "2026-12-08T12:38:53Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -1038,6 +1315,22 @@
           }
         ],
         "outcome": "Live at buzzer.lifesmartfinance.com as LifeSmart’s teacher-led classroom game: anonymous team join, server-ordered buzz-in, projected front screen, and live scoring on Cloudflare Durable Objects."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:47.193Z",
+          "repo": "lifesmart-financial-literacy/Buzzer",
+          "description": null,
+          "topics": [],
+          "homepage": null,
+          "defaultBranch": null,
+          "lastPush": null,
+          "latestRelease": null,
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": "repository not found"
+        }
       }
     },
     {
@@ -1128,6 +1421,32 @@
           }
         ],
         "outcome": "Live at oche.humza-butt.space with real-time session scoring on Durable Objects, match history persisted to Neon Postgres, game video on R2, and an installable PWA for venue screens."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:48.670Z",
+          "repo": "Hum2a/oche",
+          "description": "A live scoreboard for competitive-socialising sessions (darts, golf, and friends): see players and scores update in real time, edit scores, browse past matches, and watch the game video. Built for the 501 Cloud Developer take-home.",
+          "topics": [
+            "cloudflare-workers",
+            "hono",
+            "neon-postgres",
+            "react",
+            "take-home-project"
+          ],
+          "homepage": "https://oche.humza-butt.space",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-14T16:44:50Z",
+          "latestRelease": {
+            "tag": "v1.0.0",
+            "name": "v1.0.0",
+            "publishedAt": "2026-07-06T19:06:07Z"
+          },
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -1210,6 +1529,31 @@
           }
         ],
         "outcome": "Shipped a Chrome extension that tailors a CV per posting using the user’s own key and fills applications on major ATS boards after review, with the marketing and account site live at blitzai.online."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:49.991Z",
+          "repo": "Hum2a/blitz-extension",
+          "description": "Apply faster. Land sooner. Blitz is a Chrome extension that AI-tailors your CV and cover letter for each job (using your own API key), lets you review everything, then fills application forms on major job boards.",
+          "topics": [
+            "cloudflare",
+            "css",
+            "html",
+            "javascript",
+            "script",
+            "sql",
+            "tailwindcss",
+            "typescript"
+          ],
+          "homepage": "https://blitzai.online",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-10T07:34:41Z",
+          "latestRelease": null,
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -1408,6 +1752,31 @@
           }
         ],
         "outcome": "The public web edition offers matchup setup, team building, a Pokédex, and browser-based analysis of imported results. Running simulations on the server and saving them to an account require sign-in. The command-line workflow is still available in the public repository."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:51.447Z",
+          "repo": "Hum2a/Pokemon_Battle_Simulator",
+          "description": "Large-scale Pokémon Showdown simulations: trainer vs trainer, Pokémon vs leaders, and 1v1 matchup matrices. Parses results to PNG/CSV. Web UI for config, team building, and running simulations.",
+          "topics": [
+            "css",
+            "dockerfile",
+            "html",
+            "javascript",
+            "makefile",
+            "python",
+            "tailwindcss",
+            "typescript"
+          ],
+          "homepage": "https://pokesim.netlify.app",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-10T07:35:03Z",
+          "latestRelease": null,
+          "recentPulls": [],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -1494,7 +1863,51 @@
         ],
         "outcome": "Published as an installable npm Web Component with a live editor demo at 501fun.humza-butt.space, replacing hard-coded stat cards with accessible, CMS-editable ones."
       },
-      "npm": "@techystuff/feature-cards"
+      "npm": "@techystuff/feature-cards",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:53.312Z",
+          "repo": "Hum2a/501Fun-feature-cards",
+          "description": "One accessible, responsive, CMS-agnostic Web Component that replaces hard-coded feature-card images. Native browser APIs only - Shadow DOM, container queries, constructable stylesheets - authored in strict TypeScript, shipped as zero-framework vanilla JS.",
+          "topics": [
+            "accessibility",
+            "cms",
+            "custom-elements",
+            "npm-package",
+            "shadow-dom",
+            "typescript",
+            "vite",
+            "web-components"
+          ],
+          "homepage": "https://501fun.humza-butt.space",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-11T21:50:48Z",
+          "latestRelease": {
+            "tag": "v1.1.1",
+            "name": "v1.1.1",
+            "publishedAt": "2026-06-14T21:52:27Z"
+          },
+          "recentPulls": [
+            {
+              "number": 59,
+              "title": "Disable Worker preview URLs and point smoke CMS at workers.dev",
+              "mergedAt": "2026-12-11T10:24:08Z"
+            },
+            {
+              "number": 58,
+              "title": "Add on-demand npm release workflow",
+              "mergedAt": "2026-12-11T10:00:54Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@techystuff/feature-cards",
+            "version": "1.1.0",
+            "weeklyDownloads": 20
+          },
+          "error": null
+        }
+      }
     },
     {
       "id": "monzo1pchallenge",
@@ -1575,7 +1988,63 @@
         ],
         "outcome": "Live at monzo-1p-challenge-calculator.online with three calculation modes, magic-link accounts, saved plans, Vitest and Playwright coverage, and offline-capable PWA install."
       },
-      "repoUrl": "https://github.com/Hum2a/Monzo-1p-Challenge-Calculator"
+      "repoUrl": "https://github.com/Hum2a/Monzo-1p-Challenge-Calculator",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:55.038Z",
+          "repo": "Hum2a/Monzo-1p-Challenge-Calculator",
+          "description": "A production-ready web app for the 1p Accumulator / Penny Challenge savings plan. Calculate deposits for any date range, month, or custom period—with Monzo branding, mobile-first design, and optional account saving.",
+          "topics": [
+            "cloudflare",
+            "cloudflare-pages",
+            "cloudflare-workers",
+            "css",
+            "hono",
+            "html",
+            "javascript",
+            "neondb",
+            "psql",
+            "python",
+            "shell",
+            "tailwind",
+            "typescript"
+          ],
+          "homepage": "https://monzo-1p-challenge-calculator.online",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-11T21:38:09Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 22,
+              "title": "Fix Worker secret sync and disable preview URLs",
+              "mergedAt": "2026-12-10T10:34:38Z"
+            },
+            {
+              "number": 15,
+              "title": "Updates",
+              "mergedAt": "2026-02-28T16:57:34Z"
+            },
+            {
+              "number": 14,
+              "title": "chore: update routes import path and enhance README with Monzo emblem",
+              "mergedAt": "2026-02-28T16:06:48Z"
+            },
+            {
+              "number": 13,
+              "title": "chore: update security headers in middleware to allow embedding in portfolio iframe",
+              "mergedAt": "2026-02-28T15:59:57Z"
+            },
+            {
+              "number": 12,
+              "title": "Updates",
+              "mergedAt": "2026-02-27T20:49:45Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
+      }
     },
     {
       "id": "brute-forcer",
@@ -1808,6 +2277,55 @@
           }
         ],
         "outcome": "A working analyst dashboard — Angular and OpenLayers client, Express API, PostGIS proximity queries — running from Docker with the source public on GitHub."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:56.354Z",
+          "repo": "Hum2a/fire-intelligence-dashboard",
+          "description": "A geospatial fire intelligence platform for monitoring wildfire perimeters, risk indicators, and 1 km proximity checks.",
+          "topics": [
+            "angular",
+            "docker",
+            "html",
+            "postgis",
+            "scss",
+            "typescript"
+          ],
+          "homepage": "",
+          "defaultBranch": "master",
+          "lastPush": "2026-05-06T21:13:20Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 5,
+              "title": "Deploy-setup",
+              "mergedAt": "2026-05-06T21:04:38Z"
+            },
+            {
+              "number": 4,
+              "title": "Touch-ups",
+              "mergedAt": "2026-05-06T17:45:30Z"
+            },
+            {
+              "number": 2,
+              "title": "Angular-scaffold",
+              "mergedAt": "2026-05-06T10:55:09Z"
+            },
+            {
+              "number": 1,
+              "title": "Map-component",
+              "mergedAt": "2026-05-06T10:53:57Z"
+            },
+            {
+              "number": 3,
+              "title": "Api-routes",
+              "mergedAt": "2026-05-06T10:56:36Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -1890,7 +2408,48 @@
         ],
         "outcome": "Live at recount.world: an MV3 extension capturing time by domain, a Next.js dashboard and admin, a Supabase-backed API on Express and Hono, Stripe billing, and AI-written activity reports."
       },
-      "repoUrl": "https://github.com/Hum2a/Recount"
+      "repoUrl": "https://github.com/Hum2a/Recount",
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:21:57.731Z",
+          "repo": "Hum2a/Recount",
+          "description": "Honest productivity tracking with intentions, tab time, and AI accountability",
+          "topics": [
+            "css",
+            "extension-chrome",
+            "html",
+            "javascript",
+            "nextjs",
+            "psql",
+            "supabase",
+            "typescript"
+          ],
+          "homepage": "https://recount.world",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-14T21:00:50Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 19,
+              "title": "fix(admin): validate patch-intention goals like the user route (MUD-276)",
+              "mergedAt": "2026-12-14T21:00:50Z"
+            },
+            {
+              "number": 18,
+              "title": "test(api-worker): shared contracts and Express/Worker contract tests (MUD-275)",
+              "mergedAt": "2026-12-14T21:00:32Z"
+            },
+            {
+              "number": 17,
+              "title": "test(web,extension): first component tests and Playwright login smoke (MUD-274)",
+              "mergedAt": "2026-12-14T21:00:16Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
+      }
     },
     {
       "id": "imposter",
@@ -1997,7 +2556,7 @@
       ],
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:12:58.032Z",
+          "syncedAt": "2026-12-15T06:21:59.109Z",
           "repo": "Hum2a/imposter-game",
           "description": "Real-time “imposter” word game for Discord Activities: React + Vite client, Partykit game server, Discord Embedded App SDK, and a small Cloudflare Worker for OAuth token exchange.",
           "topics": [
@@ -2010,18 +2569,33 @@
           ],
           "homepage": "https://imposter-game.site",
           "defaultBranch": "master",
-          "lastPush": "2026-12-10T10:16:18Z",
+          "lastPush": "2026-12-14T22:06:57Z",
           "latestRelease": null,
           "recentPulls": [
             {
-              "number": 28,
-              "title": "Move the game server from PartyKit to PartyServer",
-              "mergedAt": "2026-12-10T10:16:14Z"
+              "number": 34,
+              "title": "feat: friends MVP to decided spec + Supabase RLS migration (MUD-279)",
+              "mergedAt": "2026-12-14T22:06:58Z"
             },
             {
-              "number": 27,
-              "title": "Restyle Imposter so it feels like a party game",
-              "mergedAt": "2026-12-10T07:32:36Z"
+              "number": 33,
+              "title": "test(a11y): axe audit in Playwright + contrast/heading fixes (MUD-255)",
+              "mergedAt": "2026-12-14T22:02:36Z"
+            },
+            {
+              "number": 32,
+              "title": "feat: strict turn order game mode for clue writing (MUD-254)",
+              "mergedAt": "2026-12-14T21:32:11Z"
+            },
+            {
+              "number": 31,
+              "title": "feat: round timeline on the reveal screen (MUD-253)",
+              "mergedAt": "2026-12-14T21:29:55Z"
+            },
+            {
+              "number": 44,
+              "title": "feat(seo): share preview, canonical and PWA manifest (MUD-256)",
+              "mergedAt": "2026-12-14T21:28:34Z"
             }
           ],
           "portfolio": false,
@@ -3115,7 +3689,7 @@
       "status": "live",
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:12:59.647Z",
+          "syncedAt": "2026-12-15T06:22:00.876Z",
           "repo": "Hum2a/dad-joke-generator",
           "description": "Ember app that shows one dad joke at a time from the icanhazdadjoke API.",
           "topics": [
@@ -3133,9 +3707,19 @@
           ],
           "homepage": "https://dadjokes.humza.website",
           "defaultBranch": "master",
-          "lastPush": "2026-12-08T17:18:12Z",
+          "lastPush": "2026-12-11T10:21:57Z",
           "latestRelease": null,
           "recentPulls": [
+            {
+              "number": 5,
+              "title": "Remove obsolete GitHub Pages deploy workflow",
+              "mergedAt": "2026-12-11T10:21:57Z"
+            },
+            {
+              "number": 4,
+              "title": "Add an on-demand npm release workflow for @hum2a/dadjoke",
+              "mergedAt": "2026-12-11T10:00:52Z"
+            },
             {
               "number": 3,
               "title": "Deploy to dadjokes.humza.website on Cloudflare Workers",
@@ -3156,7 +3740,7 @@
           "npm": {
             "name": "@hum2a/dadjoke",
             "version": "0.1.0",
-            "weeklyDownloads": 203
+            "weeklyDownloads": 276
           },
           "error": null
         }
@@ -3231,7 +3815,7 @@
       "status": "live",
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:13:00.852Z",
+          "syncedAt": "2026-12-15T06:22:02.423Z",
           "repo": "Hum2a/infinite-scroll-facts",
           "description": "Cyberpunk React app that endlessly scrolls random facts from the Useless Facts API.",
           "topics": [
@@ -3251,30 +3835,40 @@
           ],
           "homepage": "https://doomscroll.humza.website",
           "defaultBranch": "master",
-          "lastPush": "2026-12-08T17:18:24Z",
+          "lastPush": "2026-12-14T21:26:23Z",
           "latestRelease": null,
           "recentPulls": [
+            {
+              "number": 7,
+              "title": "build: migrate from Create React App to Vite + Vitest (MUD-264)",
+              "mergedAt": "2026-12-14T21:26:24Z"
+            },
+            {
+              "number": 6,
+              "title": "Replace the broken Create React App sample test with real tests (MUD-263)",
+              "mergedAt": "2026-12-14T20:59:06Z"
+            },
+            {
+              "number": 5,
+              "title": "Fix duplicate fact keys, feed ending on one failed request, and stray console.log (MUD-262)",
+              "mergedAt": "2026-12-14T20:58:51Z"
+            },
+            {
+              "number": 4,
+              "title": "Add an on-demand npm release workflow for doomscroll-facts",
+              "mergedAt": "2026-12-11T10:00:52Z"
+            },
             {
               "number": 3,
               "title": "Deploy to doomscroll.humza.website on Cloudflare Workers",
               "mergedAt": "2026-12-08T17:18:24Z"
-            },
-            {
-              "number": 2,
-              "title": "Add the doomscroll-facts npm package",
-              "mergedAt": "2026-12-08T13:38:13Z"
-            },
-            {
-              "number": 1,
-              "title": "Document DoomScroll and add GitHub community files",
-              "mergedAt": "2026-12-08T12:37:05Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "doomscroll-facts",
             "version": "0.1.0",
-            "weeklyDownloads": null
+            "weeklyDownloads": 349
           },
           "error": null
         }
@@ -3490,7 +4084,7 @@
       "status": "live",
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:13:02.179Z",
+          "syncedAt": "2026-12-15T06:22:03.896Z",
           "repo": "Hum2a/PNGtoSVG",
           "description": "Angular and Express app that traces a PNG with Potrace and previews the SVG.",
           "topics": [
@@ -3512,9 +4106,24 @@
           ],
           "homepage": "https://pngtosvg.humza.website",
           "defaultBranch": "master",
-          "lastPush": "2026-12-08T21:39:57Z",
+          "lastPush": "2026-12-14T21:26:29Z",
           "latestRelease": null,
           "recentPulls": [
+            {
+              "number": 5,
+              "title": "feat(seo): share card, canonical, manifest and security headers (MUD-266)",
+              "mergedAt": "2026-12-14T21:26:30Z"
+            },
+            {
+              "number": 4,
+              "title": "Move tracing into a Web Worker with progress and cancel (MUD-265)",
+              "mergedAt": "2026-12-14T20:59:15Z"
+            },
+            {
+              "number": 3,
+              "title": "Publish pngtosvg.js from a Release workflow dispatch",
+              "mergedAt": "2026-12-11T10:00:52Z"
+            },
             {
               "number": 2,
               "title": "Trace PNG, JPG, and WebP to SVG in the browser",
@@ -3530,7 +4139,7 @@
           "npm": {
             "name": "pngtosvg.js",
             "version": "1.0.0",
-            "weeklyDownloads": 278
+            "weeklyDownloads": 352
           },
           "error": null
         }
@@ -3757,7 +4366,7 @@
       "status": "live",
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-10T10:13:03.901Z",
+          "syncedAt": "2026-12-15T06:22:05.857Z",
           "repo": "Hum2a/Stockfish",
           "description": "On-device Stockfish 19 chess studio for teaching: local analysis board, a Chromium extension that records and comments on broadcasts and finished games. Engine help stays off during your own games.",
           "topics": [
@@ -3774,9 +4383,19 @@
           ],
           "homepage": "https://stockfish.humza.website/",
           "defaultBranch": "master",
-          "lastPush": "2026-12-08T13:38:34Z",
+          "lastPush": "2026-12-14T21:26:41Z",
           "latestRelease": null,
           "recentPulls": [
+            {
+              "number": 6,
+              "title": "feat(seo): share card, canonical, manifest and report-only CSP (MUD-277)",
+              "mergedAt": "2026-12-14T21:26:41Z"
+            },
+            {
+              "number": 5,
+              "title": "Publish @hum2a/stockfish-studio from Actions on demand",
+              "mergedAt": "2026-12-11T10:00:52Z"
+            },
             {
               "number": 4,
               "title": "Add @hum2a/stockfish-studio analysis package",
@@ -3791,18 +4410,13 @@
               "number": 2,
               "title": "Follow a chosen tab and detect the page automatically",
               "mergedAt": "2026-11-28T16:48:12Z"
-            },
-            {
-              "number": 1,
-              "title": "Add a Chess.com commentary overlay for spectating and streams",
-              "mergedAt": "2026-11-28T14:47:30Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "@hum2a/stockfish-studio",
             "version": "0.1.0",
-            "weeklyDownloads": 193
+            "weeklyDownloads": 269
           },
           "error": null
         }
@@ -4034,7 +4648,7 @@
       ],
       "sync": {
         "observed": {
-          "syncedAt": "2026-12-11T13:25:00.000Z",
+          "syncedAt": "2026-12-15T06:22:07.331Z",
           "repo": "Hum2a/bombaclart.js",
           "description": "Thirty bombaclart noises, typed for the browser, Node, and the terminal.",
           "topics": [
@@ -4049,35 +4663,40 @@
           ],
           "homepage": "https://bombaclart.humza.website",
           "defaultBranch": "main",
-          "lastPush": "2026-12-11T10:00:52Z",
+          "lastPush": "2026-12-14T20:57:48Z",
           "latestRelease": null,
           "recentPulls": [
+            {
+              "number": 14,
+              "title": "Relax the CI smoke check past the wallahi clip count",
+              "mergedAt": "2026-12-14T07:33:15Z"
+            },
+            {
+              "number": 13,
+              "title": "Add wallahi anthem (31 sounds)",
+              "mergedAt": "2026-12-12T11:27:50Z"
+            },
             {
               "number": 12,
               "title": "Publish bombaclart.js from the Actions tab",
               "mergedAt": "2026-12-11T10:00:52Z"
             },
             {
-              "number": 4,
-              "title": "Add 12 new synthetic Kokoro voices (18 -> 30 sounds)",
-              "mergedAt": "2026-12-08T10:00:08Z"
+              "number": 6,
+              "title": "Document the package and add the standard community files",
+              "mergedAt": "2026-12-08T12:28:14Z"
             },
             {
               "number": 5,
               "title": "Add Cloudflare deploy workflow for the docs site",
               "mergedAt": "2026-12-08T10:49:32Z"
-            },
-            {
-              "number": 6,
-              "title": "Document the package and add the standard community files",
-              "mergedAt": "2026-12-08T12:28:14Z"
             }
           ],
           "portfolio": false,
           "npm": {
             "name": "bombaclart.js",
             "version": "1.0.1",
-            "weeklyDownloads": 473
+            "weeklyDownloads": 513
           },
           "error": null
         }
@@ -4168,6 +4787,53 @@
           }
         ],
         "outcome": "Published on npm as @hum2a/pokemon.js. The docs, Pokédex, and playground are at https://pokemonjs.humza.website. ESM and CommonJS, with full TypeScript types. It is an unofficial fan project and is not affiliated with or endorsed by Nintendo, Creatures, or GAME FREAK."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:09.066Z",
+          "repo": "Hum2a/pokemon.js",
+          "description": "Import any Pokémon and get everything: typed, tree-shakeable Pokédex data, learnsets, stats, teams, damage calc and real Showdown battles.",
+          "topics": [
+            "battle-simulator",
+            "damage-calculator",
+            "javascript",
+            "npm-package",
+            "pokedex",
+            "pokemon",
+            "pokemon-api",
+            "pokemon-showdown",
+            "smogon",
+            "typescript"
+          ],
+          "homepage": "https://pokemonjs.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-11T10:00:53Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 3,
+              "title": "Add an on-demand npm release workflow",
+              "mergedAt": "2026-12-11T10:00:54Z"
+            },
+            {
+              "number": 2,
+              "title": "Fix release, data refresh, and CI review findings",
+              "mergedAt": "2026-12-08T12:18:23Z"
+            },
+            {
+              "number": 1,
+              "title": "Make pokemon.js release-ready: docs, CI, Changesets, and deploys",
+              "mergedAt": "2026-12-08T12:11:20Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@hum2a/pokemon.js",
+            "version": "0.1.0",
+            "weeklyDownloads": 354
+          },
+          "error": null
+        }
       }
     },
     {
@@ -4265,6 +4931,69 @@
           }
         ],
         "outcome": "Live at https://take-your-day.humza.website, with https://take-your-day-api.humzab.workers.dev as the workers.dev fallback. /api/health returns ok, database neon, and auth for magic link and Google. The footer is v0.0.1. Signed out, the day stays on the device. Email reminders are present and stay off until an account turns them on."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:10.183Z",
+          "repo": "Hum2a/take-your-day",
+          "description": "Take Your Day - Persona-inspired habit tracker. Three slots, five stats, Confidants & Mementos. Live on one Cloudflare Worker.",
+          "topics": [
+            "better-auth",
+            "cloudflare-workers",
+            "drizzle",
+            "fan-project",
+            "gamification",
+            "habit-tracker",
+            "hono",
+            "neon",
+            "offline-first",
+            "persona",
+            "persona-5",
+            "portrait",
+            "productivity",
+            "pwa",
+            "react",
+            "resend",
+            "typescript",
+            "vite",
+            "vitest",
+            "web-audio"
+          ],
+          "homepage": "https://take-your-day.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-15T05:38:08Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 41,
+              "title": "Add security response headers (CSP report-only)",
+              "mergedAt": "2026-12-15T05:38:09Z"
+            },
+            {
+              "number": 40,
+              "title": "fix(lint): clear the three React warnings (MUD-249)",
+              "mergedAt": "2026-12-14T21:26:18Z"
+            },
+            {
+              "number": 39,
+              "title": "Split App.tsx into per-tab modules (MUD-248)",
+              "mergedAt": "2026-12-14T20:58:54Z"
+            },
+            {
+              "number": 38,
+              "title": "Add Playwright e2e smoke suite (MUD-250)",
+              "mergedAt": "2026-12-14T20:58:33Z"
+            },
+            {
+              "number": 37,
+              "title": "Polish docs: README hero, badges, architecture, related projects",
+              "mergedAt": "2026-12-13T14:08:57Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -4354,6 +5083,56 @@
           }
         ],
         "outcome": "Live docs at https://herald-docs.pages.dev. On npm: @techystuff/herald-core 0.1.0, @techystuff/herald-adapter-json 0.1.0, @techystuff/herald-adapter-github 0.1.0, and @techystuff/herald-adapter-rss 0.1.0, published 10 Dec 2026. @techystuff/herald-react remains 0.0.6. Vue, Svelte, and the Atom adapter are in the repo and on the docs site, and they are not in the registry. heraldjs.dev does not resolve."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:12.144Z",
+          "repo": "Hum2a/herald-npm",
+          "description": "Framework-agnostic \"What's New\" and update boards for any JavaScript application.",
+          "topics": [
+            "css",
+            "npm-package",
+            "typescript"
+          ],
+          "homepage": "https://heraldjs.humza-butt.space",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-14T21:00:08Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 7,
+              "title": "docs(web): metadata, robots.txt and sitemap for heraldjs.humza-butt.space (MUD-273)",
+              "mergedAt": "2026-12-14T21:00:08Z"
+            },
+            {
+              "number": 6,
+              "title": "docs: point Herald docs links at heraldjs.humza-butt.space",
+              "mergedAt": "2026-12-14T07:40:33Z"
+            },
+            {
+              "number": 5,
+              "title": "Publish selected npm packages from the Release workflow",
+              "mergedAt": "2026-12-11T10:00:53Z"
+            },
+            {
+              "number": 4,
+              "title": "Deploy docs with wrangler-action",
+              "mergedAt": "2026-12-10T11:02:39Z"
+            },
+            {
+              "number": 3,
+              "title": "Make Herald 0.1.0 release-ready",
+              "mergedAt": "2026-12-10T10:57:23Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": {
+            "name": "@techystuff/herald-core",
+            "version": "0.1.0",
+            "weeklyDownloads": 275
+          },
+          "error": null
+        }
       }
     },
     {
@@ -4453,6 +5232,58 @@
           }
         ],
         "outcome": "An early web build is live at https://postmark.humza.website and plays in a desktop browser with the keyboard. It boots to the title screen, a round can be started and ridden, and a quick save survives a page reload. The game is still a work in progress: touch controls don't exist yet, and the desktop builds for Windows and Linux are built from the repository."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:13.347Z",
+          "repo": "Hum2a/postmark-valley",
+          "description": "A cosy low-poly 3D village postman game for Steam, built in Godot 4 — delivery rounds on a bike, seasons change the routes.",
+          "topics": [
+            "3d",
+            "cozy-game",
+            "game",
+            "gdscript",
+            "godot",
+            "godot4",
+            "indie-game",
+            "low-poly",
+            "steam"
+          ],
+          "homepage": "https://postmark.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-15T05:47:00Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 295,
+              "title": "Add a non-blocking GDScript lint and format check",
+              "mergedAt": "2026-12-15T05:47:01Z"
+            },
+            {
+              "number": 294,
+              "title": "Cache Godot and its export templates in CI",
+              "mergedAt": "2026-12-15T05:46:59Z"
+            },
+            {
+              "number": 293,
+              "title": "Attach Windows and Linux builds to each CI run",
+              "mergedAt": "2026-12-15T05:43:38Z"
+            },
+            {
+              "number": 292,
+              "title": "Keep expanded title text inside the window",
+              "mergedAt": "2026-12-15T05:09:56Z"
+            },
+            {
+              "number": 291,
+              "title": "Record local playtest time by in-game day",
+              "mergedAt": "2026-12-15T01:06:19Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -4627,6 +5458,73 @@
           }
         ],
         "outcome": "The gallery is part of the playground Pages project and is linked at https://playground.humza.website/persona. Licensed stills appear only when the deploy secret is present; otherwise the UI stays in placeholder mode. Character art is not shown on this portfolio’s project cards — only abstract generated cards."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:14.453Z",
+          "repo": "Hum2a/playground",
+          "description": "Portable motion specimens with sandboxed previews, recreation prompts, and a Persona 5 gallery - plus the @hum2a/playground React kit.",
+          "topics": [
+            "accessibility",
+            "animation",
+            "catalogue",
+            "cloudflare-pages",
+            "css",
+            "design-system",
+            "iframe",
+            "motion",
+            "npm-package",
+            "persona-5",
+            "playwright",
+            "react",
+            "sandbox",
+            "specimens",
+            "static-site",
+            "typescript",
+            "ui",
+            "ui-kit",
+            "vite",
+            "web-animation"
+          ],
+          "homepage": "https://playground.humza.website",
+          "defaultBranch": "master",
+          "lastPush": "2026-12-14T21:09:08Z",
+          "latestRelease": {
+            "tag": "playground-v0.3.0",
+            "name": "playground: v0.3.0",
+            "publishedAt": "2026-12-11T10:45:45Z"
+          },
+          "recentPulls": [
+            {
+              "number": 37,
+              "title": "Add mobile Lighthouse CI budgets for pull requests",
+              "mergedAt": "2026-12-14T21:09:08Z"
+            },
+            {
+              "number": 41,
+              "title": "Get mobile LCP under 3s: subset fonts, stream specimen registry",
+              "mergedAt": "2026-12-14T20:59:13Z"
+            },
+            {
+              "number": 39,
+              "title": "Stop Cloudflare Pages preview deploys on pull requests",
+              "mergedAt": "2026-12-14T08:19:32Z"
+            },
+            {
+              "number": 36,
+              "title": "Add mobile and tablet Playwright overflow and tap-target checks",
+              "mergedAt": "2026-12-14T08:01:25Z"
+            },
+            {
+              "number": 34,
+              "title": "MUD-135+MUD-136+MUD-139+MUD-145: static shell, skeletons, fewer live previews, retry",
+              "mergedAt": "2026-12-13T21:05:17Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -4710,6 +5608,69 @@
           }
         ],
         "outcome": "One More! is live at https://one-more.humza.website as an unofficial fan project, not affiliated with Atlus. Source is https://github.com/Hum2a/one-more. This portfolio’s cards deliberately omit Persona character screenshots."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:15.685Z",
+          "repo": "Hum2a/one-more",
+          "description": "Unofficial Persona 5-style turn-based battle simulator - phone-first PWA with One More, Baton Pass, and All-Out Attacks",
+          "topics": [
+            "all-out-attack",
+            "battle-simulator",
+            "cloudflare-workers",
+            "fan-game",
+            "game-engine",
+            "jrpg",
+            "one-more",
+            "oxlint",
+            "persona",
+            "persona-5",
+            "phantom-thieves",
+            "progressive-web-app",
+            "pwa",
+            "react",
+            "rpg",
+            "turn-based",
+            "typescript",
+            "vite",
+            "vitest",
+            "web-audio"
+          ],
+          "homepage": "https://one-more.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-15T05:22:12Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 123,
+              "title": "Versioned save system with autosave, slots, and import/export",
+              "mergedAt": "2026-12-15T05:22:13Z"
+            },
+            {
+              "number": 122,
+              "title": "Decompose App.tsx into screens and a battle session reducer",
+              "mergedAt": "2026-12-15T05:11:31Z"
+            },
+            {
+              "number": 121,
+              "title": "Performance baseline: overlay, harness, and budgets",
+              "mergedAt": "2026-12-15T05:09:06Z"
+            },
+            {
+              "number": 120,
+              "title": "Add responsive layout breakpoints and lift the phone column",
+              "mergedAt": "2026-12-15T05:05:50Z"
+            },
+            {
+              "number": 118,
+              "title": "[Infra 05] Make battle state deterministic and serialisable",
+              "mergedAt": "2026-12-14T08:02:24Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     },
     {
@@ -4794,6 +5755,58 @@
           }
         ],
         "outcome": "Bounce Reel is live at https://bounce.humza.website. Source is https://github.com/Hum2a/bounce-reel. Vitest covers physics, sequencing, and MIDI flattening."
+      },
+      "sync": {
+        "observed": {
+          "syncedAt": "2026-12-15T06:22:16.914Z",
+          "repo": "Hum2a/bounce-reel",
+          "description": "Bouncing-ball melody reel maker: each bounce plays the next note. MIDI upload, built-in tunes, 1080x1920 video export.",
+          "topics": [
+            "canvas",
+            "cloudflare-workers",
+            "midi",
+            "react",
+            "satisfying",
+            "typescript",
+            "video-export",
+            "vite",
+            "web-audio"
+          ],
+          "homepage": "bounce.humza.website",
+          "defaultBranch": "main",
+          "lastPush": "2026-12-15T05:39:04Z",
+          "latestRelease": null,
+          "recentPulls": [
+            {
+              "number": 39,
+              "title": "JSON job spec and batch export for the CLI",
+              "mergedAt": "2026-12-15T05:39:04Z"
+            },
+            {
+              "number": 38,
+              "title": "Always produce MP4 (H.264 + AAC), including on Linux",
+              "mergedAt": "2026-12-15T05:32:41Z"
+            },
+            {
+              "number": 36,
+              "title": "Christmas pack: Jingle Bells, Deck the Halls, Silent Night + festive theme",
+              "mergedAt": "2026-12-14T07:45:04Z"
+            },
+            {
+              "number": 37,
+              "title": "Add headless export CLI (`npm run export`) for agents",
+              "mergedAt": "2026-12-14T05:34:05Z"
+            },
+            {
+              "number": 35,
+              "title": "Public-domain Shorts melodies, licence flags, and automation catalogue",
+              "mergedAt": "2026-12-13T16:11:22Z"
+            }
+          ],
+          "portfolio": false,
+          "npm": null,
+          "error": null
+        }
       }
     }
   ]
