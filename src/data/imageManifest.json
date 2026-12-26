@@ -951,7 +951,7 @@
     "blur": "/images/_blur/DadJokeGenerator/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#f86868"
+    "dominantColor": "#180828"
   },
   "/images/DadJokeGenerator/hero.png": {
     "src": "/images/DadJokeGenerator/hero.png",
@@ -960,7 +960,7 @@
     "blur": "/images/_blur/DadJokeGenerator/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#f86868"
+    "dominantColor": "#080808"
   },
   "/images/Docket/detail.png": {
     "src": "/images/Docket/detail.png",
@@ -1014,7 +1014,7 @@
     "blur": "/images/_blur/DoomScroll/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#080808"
+    "dominantColor": "#180828"
   },
   "/images/DoomScroll/hero.png": {
     "src": "/images/DoomScroll/hero.png",
@@ -1023,7 +1023,7 @@
     "blur": "/images/_blur/DoomScroll/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#080808"
+    "dominantColor": "#080818"
   },
   "/images/Doppelgancar/hero-mobile.png": {
     "src": "/images/Doppelgancar/hero-mobile.png",
@@ -1086,6 +1086,15 @@
     "blur": "/images/_blur/FeatureCards/detail.blur.webp",
     "width": 1280,
     "height": 720,
+    "dominantColor": "#f8f8f8"
+  },
+  "/images/FeatureCards/hero-mobile.png": {
+    "src": "/images/FeatureCards/hero-mobile.png",
+    "webp": "/images/FeatureCards/hero-mobile.webp",
+    "avif": "/images/FeatureCards/hero-mobile.avif",
+    "blur": "/images/_blur/FeatureCards/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
     "dominantColor": "#f8f8f8"
   },
   "/images/FeatureCards/hero.png": {
@@ -1329,7 +1338,7 @@
     "blur": "/images/_blur/Imposter/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#f8f8f8"
+    "dominantColor": "#d8f8d8"
   },
   "/images/Imposter/hero.png": {
     "src": "/images/Imposter/hero.png",
@@ -1338,7 +1347,7 @@
     "blur": "/images/_blur/Imposter/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#f8f8f8"
+    "dominantColor": "#d8f8d8"
   },
   "/images/InvoiceUI/detail.png": {
     "src": "/images/InvoiceUI/detail.png",
@@ -2148,7 +2157,7 @@
     "blur": "/images/_blur/Oche/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#181828"
+    "dominantColor": "#f8f8f8"
   },
   "/images/Oche/hero.png": {
     "src": "/images/Oche/hero.png",
@@ -2157,7 +2166,7 @@
     "blur": "/images/_blur/Oche/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#081818"
+    "dominantColor": "#f8f8f8"
   },
   "/images/OneMore/detail.png": {
     "src": "/images/OneMore/detail.png",
@@ -2229,7 +2238,7 @@
     "blur": "/images/_blur/PlaygroundPersona/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#e8e8d8"
+    "dominantColor": "#180808"
   },
   "/images/PlaygroundPersona/hero.png": {
     "src": "/images/PlaygroundPersona/hero.png",
@@ -2238,7 +2247,7 @@
     "blur": "/images/_blur/PlaygroundPersona/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#e8e8d8"
+    "dominantColor": "#181818"
   },
   "/images/PngToSvg/hero-mobile.png": {
     "src": "/images/PngToSvg/hero-mobile.png",
@@ -2338,6 +2347,15 @@
     "width": 1280,
     "height": 720,
     "dominantColor": "#284828"
+  },
+  "/images/PostmarkValley/hero-mobile.png": {
+    "src": "/images/PostmarkValley/hero-mobile.png",
+    "webp": "/images/PostmarkValley/hero-mobile.webp",
+    "avif": "/images/PostmarkValley/hero-mobile.avif",
+    "blur": "/images/_blur/PostmarkValley/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#484848"
   },
   "/images/PostmarkValley/hero.png": {
     "src": "/images/PostmarkValley/hero.png",
