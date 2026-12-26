@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaFlag, FaChevronDown, FaChevronUp } from 'react-icons/fa';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 
 export function TrafficStats() {
   const {

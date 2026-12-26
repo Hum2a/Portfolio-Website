@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import { formatDate } from '../utils';
 import { sendTestNotifyEmail } from '../../../services/trafficNotifyService';
 import { Button } from '@/components/ui/button';

@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaUserShield, FaEyeSlash, FaRobot } from 'react-icons/fa';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import { OwnerDevicesPanel } from './VisitorDataAdmin';
 
 export function TrafficFilters() {

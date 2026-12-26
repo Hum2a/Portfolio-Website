@@ -1,5 +1,5 @@
 import React from 'react';
-import { useAuth } from '../../contexts/AuthContext';
+import { useAuth } from '../../contexts/useAuth';
 import NavigateWithoutWipe from '../animations/comic-wipe/NavigateWithoutWipe';
 
 const ProtectedRoute = ({ children, requiredRole = null }) => {

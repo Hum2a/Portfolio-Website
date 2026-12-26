@@ -13,7 +13,7 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from 'recharts';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import {
   COLORS,
   CHART_ACCENT,

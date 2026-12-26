@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaEye } from 'react-icons/fa';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Badge } from '@/components/ui/badge';
 

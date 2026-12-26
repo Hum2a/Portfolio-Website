@@ -1,5 +1,5 @@
 import React from 'react';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 
 export function RefCodeCompare({ tokens }) {
   const { getRefTokenAnalytics } = useTraffic();

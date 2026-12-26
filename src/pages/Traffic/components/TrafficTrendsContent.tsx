@@ -12,7 +12,7 @@ import {
   ResponsiveContainer,
   ReferenceLine,
 } from 'recharts';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import {
   CHART_ACCENT,
   CHART_ACCENT_SOFT,

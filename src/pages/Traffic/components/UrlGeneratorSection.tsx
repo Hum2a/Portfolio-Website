@@ -1,5 +1,5 @@
 import React from 'react';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import { ReferenceCodesList } from './ReferenceCodesList';
 import { ANALYTICS_LANDING_PAGES } from '../../../utils/analyticsPaths';
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useAuth } from '../../contexts/AuthContext';
+import { useAuth } from '../../contexts/useAuth';
 import { TrafficProvider } from './TrafficContext';
 import { TrafficDashboard } from './TrafficDashboard';
 import Seo from '../../components/seo/Seo';

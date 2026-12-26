@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import { RefCodeRowDetails } from './RefCodeRowDetails';
 import { RefCodeCompare } from './RefCodeCompare';
 import { Button } from '@/components/ui/button';

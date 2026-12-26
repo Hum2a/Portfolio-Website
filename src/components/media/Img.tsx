@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import imageManifest from '../../data/imageManifest.json';
 import './Img.css';
+import { encodePublicPath } from './utils';
 
 export type ImageManifestEntry = {
   src: string;
@@ -15,18 +16,6 @@ export type ImageManifestEntry = {
 type ManifestMap = Record<string, ImageManifestEntry>;
 
 const manifest = imageManifest as ManifestMap;
-
-/**
- * Encode a public path for use in src/href while preserving `/` separators.
- * Handles spaces and other special characters in filenames.
- */
-export function encodePublicPath(path: string): string {
-  if (!path) return path;
-  return path
-    .split('/')
-    .map((segment) => (segment ? encodeURIComponent(segment) : ''))
-    .join('/');
-}
 
 function normalizeSrc(src: string): string {
   if (!src) return src;

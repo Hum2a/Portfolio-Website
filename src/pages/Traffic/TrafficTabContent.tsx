@@ -22,7 +22,7 @@ import {
   ResponsiveContainer,
 } from 'recharts';
 import { FaMapMarkerAlt, FaChevronDown, FaChevronUp, FaGlobe, FaEye } from 'react-icons/fa';
-import { useTraffic } from './TrafficContext';
+import { useTraffic } from './useTraffic';
 import {
   COLORS,
   CHART_ACCENT,

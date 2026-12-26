@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { signInWithGoogle } from '../services/authService';
-import { useAuth } from '../contexts/AuthContext';
+import { useAuth } from '../contexts/useAuth';
 import { useComicWipe } from '../components/animations/comic-wipe/useComicWipe';
 import Seo from '../components/seo/Seo';
 import './HumzaLogin.css';

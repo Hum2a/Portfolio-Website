@@ -121,7 +121,7 @@ const anonymizeIP = async () => {
       return anonymized;
     }
     return null;
-  } catch (error) {
+  } catch {
     return null;
   }
 };
@@ -800,7 +800,7 @@ const trackPageView = async (path, title) => {
     });
     
     return pageViewId;
-  } catch (error) {
+  } catch {
     // Silent fail
     return null;
   }
@@ -871,7 +871,7 @@ const trackPageTime = async (path, pageViewId = null) => {
     sessionStorage.removeItem(startTimeKey);
     sessionStorage.removeItem(pageViewIdKey);
     
-  } catch (error) {
+  } catch {
     // Silent fail
   }
 };
@@ -919,7 +919,7 @@ const trackEvent = async (category, action, label = null, value = null) => {
     await setDoc(doc(eventsRef, eventId), eventData);
     
     trackEventStats(category, action, environment);
-  } catch (error) {
+  } catch {
     // Silent fail
   }
 };
@@ -966,7 +966,7 @@ const trackMediaClick = async (mediaType, mediaSrc, mediaCaption, projectPath) =
     // Also track as a regular event for consistency
     await trackEvent('media', 'click', `${mediaType}: ${mediaCaption || mediaSrc}`, null);
     
-  } catch (error) {
+  } catch {
     // Silent fail
   }
 };
@@ -1022,7 +1022,7 @@ const trackSessionEnd = async () => {
     }, { merge: true });
 
     trackEngagementStats({ duration, pageCount, environment });
-  } catch (error) {
+  } catch {
     // Silent fail
   }
 };
@@ -1048,7 +1048,7 @@ const initAnalytics = async () => {
     }
     
     return visitorData;
-  } catch (error) {
+  } catch {
     return null;
   }
 };

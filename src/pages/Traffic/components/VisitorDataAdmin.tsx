@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { FaTrash, FaUserTag, FaRobot, FaChevronDown, FaChevronRight } from 'react-icons/fa';
-import { useTraffic } from '../TrafficContext';
+import { useTraffic } from '../useTraffic';
 import {
   OWNER_TAG_CLAUDE_COWORK,
   OWNER_TAG_MINE,

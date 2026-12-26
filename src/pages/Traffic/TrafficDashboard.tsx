@@ -1,7 +1,7 @@
 import React from 'react';
-import { useAuth } from '../../contexts/AuthContext';
+import { useAuth } from '../../contexts/useAuth';
 import { signOutUser } from '../../services/authService';
-import { useTraffic } from './TrafficContext';
+import { useTraffic } from './useTraffic';
 import { UrlGeneratorSection } from './components/UrlGeneratorSection';
 import { NotifyRecipientsSection } from './components/NotifyRecipientsSection';
 import { TrafficFilters } from './components/TrafficFilters';

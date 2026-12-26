@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
-import { useAuth } from '@/contexts/AuthContext';
+import { useAuth } from '@/contexts/useAuth';
 import { trackEvent } from '@/services/analyticsService';
 import { PhantomMaskButton } from '@/easter/PhantomMaskButton';
 import './SiteFooter.css';

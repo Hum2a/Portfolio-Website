@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import imageManifest from '../../data/imageManifest.json';
-import { encodePublicPath } from './Img';
+import { encodePublicPath } from './utils';
 import './SectionBackdrop.css';
 import { useReducedMotion } from '@/lib/motion';
 
@@ -36,7 +36,7 @@ function normalizeSrc(src: string): string {
 }
 
 /** Prefer build-time blur placeholder; fall back to source path */
-export function getBackdropImageUrl(src: string): string {
+function getBackdropImageUrl(src: string): string {
   const key = normalizeSrc(src);
   const entry = manifest[key];
   if (entry?.blur) return encodePublicPath(entry.blur);

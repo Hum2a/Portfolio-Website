@@ -11,7 +11,7 @@ export function formatDate(timestamp) {
     const date = timestamp instanceof Date ? timestamp : new Date(timestamp);
     if (isNaN(date.getTime())) return 'N/A';
     return date.toLocaleString();
-  } catch (error) {
+  } catch {
     return 'N/A';
   }
 }
