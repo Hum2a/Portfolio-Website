@@ -181,7 +181,8 @@
         "Passkeys",
         "FinTech",
         "WebApp",
-        "PWA"
+        "PWA",
+        "MCP"
       ],
       "visible": true,
       "featured": true,
@@ -190,7 +191,7 @@
         "website"
       ],
       "dateAdded": "2026-10-01",
-      "dateUpdated": "2026-10-06",
+      "dateUpdated": "2026-12-26",
       "embeddable": false,
       "liveUrl": "https://finance.humza.website",
       "repoUrl": "https://github.com/Hum2a/Finance",
@@ -313,7 +314,12 @@
           "npm": null,
           "error": null
         }
-      }
+      },
+      "highlights": [
+        "Since mid-December: a bills cash-flow view with upcoming occurrences and shortfall warnings, plus bulk reconciliation for bills, savings and card statements.",
+        "The API gained standard filtering, sorting, pagination and compact views, and the MCP server now has typed domain tools with dry-run previews and confirmations for anything destructive.",
+        "Security work added step-up sign-in for sensitive actions, a versioned token-encryption keyring, and backup restores that preview the diff and keep an undo snapshot first."
+      ]
     },
     {
       "id": "invoiceui",
@@ -346,7 +352,8 @@
         "SaaS",
         "WebApp",
         "Decimal.js",
-        "Playwright"
+        "Playwright",
+        "MCP"
       ],
       "visible": true,
       "featured": true,
@@ -355,7 +362,7 @@
         "website"
       ],
       "dateAdded": "2026-09-12",
-      "dateUpdated": "2026-09-12",
+      "dateUpdated": "2026-12-26",
       "embeddable": false,
       "liveUrl": "https://invoiceui.humza.website",
       "repoUrl": "https://github.com/Hum2a/InvoiceUI",
@@ -455,7 +462,11 @@
           "npm": null,
           "error": null
         }
-      }
+      },
+      "highlights": [
+        "Agent API tokens with per-area permissions and an MCP endpoint, so assistants can work with invoices safely.",
+        "Deploys to Cloudflare from master and runs Neon schema migrations before each Worker deploy."
+      ]
     },
     {
       "id": "26-birthday-quiz",
@@ -654,7 +665,7 @@
         "library"
       ],
       "dateAdded": "2026-08-06",
-      "dateUpdated": "2026-12-13",
+      "dateUpdated": "2026-12-23",
       "embeddable": false,
       "liveUrl": "https://playground.humza.website",
       "repoUrl": "https://github.com/Hum2a/playground",
@@ -735,12 +746,12 @@
       "npm": "@hum2a/playground",
       "status": "live",
       "highlights": [
+        "Mobile overhaul: bottom-sheet filters, sticky copy bar, 44px touch targets, a phone-friendly Playground and deferred editor, with Playwright overflow and tap-target checks.",
+        "Mobile LCP brought under 3 seconds with subset fonts and a streamed specimen registry, guarded by a Lighthouse CI budget on every pull request.",
         "Persona gallery at https://playground.humza.website/persona (627 curated licensed assets, 34 React Bits components) — see the Playground Persona portfolio entry.",
         "@hum2a/playground 0.2.0 ships a typed React kit: PlaygroundRoot, Button, IconButton, Card, Badge, Meter, Stat, Dialogue, SelectList, Tabs, TextField, Toggle, Notice, Dialog, ResultBanner, Countdown, Chip, Kbd, Spinner, Tooltip, LockPlate, Portrait, Tray, and SpecimenEmbed.",
         "Styles ship as @hum2a/playground/styles.css, in @layer components, for use on its own or after Tailwind v4.",
-        "The package bundles the 651-specimen catalogue with source, spec, contract, recreate prompts, and adapt prompts, plus a React-free @hum2a/playground/catalog API.",
-        "The CLI is `npx playground specimen` with list, search, show, prompt, source, and copy. The package bin name is playground.",
-        "GitHub release playground-v0.3.0 (11 Dec 2026) tags the package at 0.3.0, including the kit accessibility fixes for dialog focus and meter readouts. The npm registry latest is still 0.2.0. Release Please now publishes from that release job (pull request #19); the 0.3.0 GitHub release was created before that publish step existed."
+        "The package bundles the 651-specimen catalogue with source, spec, contract, recreate prompts, and adapt prompts, plus a React-free @hum2a/playground/catalog API."
       ],
       "sync": {
         "observed": {
@@ -853,7 +864,7 @@
         "game"
       ],
       "dateAdded": "2026-07-24",
-      "dateUpdated": "2026-10-17",
+      "dateUpdated": "2026-12-24",
       "embeddable": false,
       "liveUrl": "https://encore.casa",
       "caseStudy": {
@@ -913,7 +924,11 @@
           }
         ],
         "outcome": "Encore is live with no-account play, daily and archived challenges, catalogues, and practice. The original grid games now sit alongside additional puzzle families, including letter guessing and geography. The build includes account progress sync, and the production account flag is enabled. Stripe Premium is disabled in production."
-      }
+      },
+      "highlights": [
+        "Summit update: import and export Sandbox Showdown teams, a shareable monthly wrap card from local stats, and a seasonal shiny-week home treatment.",
+        "Daily challenges are pinned through March, with cross-browser determinism tests and music tests."
+      ]
     },
     {
       "id": "baseer-portfolio",
@@ -2537,7 +2552,7 @@
         "game"
       ],
       "dateAdded": "2023-06-07",
-      "dateUpdated": "2026-12-10",
+      "dateUpdated": "2026-12-26",
       "embeddable": false,
       "liveUrl": "https://imposter-game.site",
       "caseStudy": {
@@ -2597,10 +2612,12 @@
       "repoUrl": "https://github.com/Hum2a/imposter-game",
       "status": "live",
       "highlights": [
+        "Release 0.2.0: tables of up to 20 players with a queue at the door, tables that sleep when nobody plays, and a host-style voice across the whole game in three languages.",
+        "Players can download or delete everything about them; names, words and pictures are cleaned before anyone else sees them, and join passes work for one table and one use.",
+        "Nightly encrypted database backups prove themselves by restoring, and usage of the free plans is tracked with warnings before anything stops.",
         "Landing, about, how to play, and a 404 sit around the table. /play and ?room= still enter the game. Discord and the Playwright mock still load the table from /.",
         "Each socket receives only that player’s word and isImposter flag. Both words and every flag go out only in the reveal phase (redactSecretsForViewer).",
-        "The UI pass uses React Bits, Magic UI, and Motion. @hum2a/playground specimens on the marketing pages stay in sandboxed iframes.",
-        "The game server is a PartyServer Durable Object on imposter-party.humzab.workers.dev. The Discord OAuth Worker is deployed. Activity sockets are ready for the /party mapping; that Discord portal URL is still pending, so /imposter is not live in Discord yet."
+        "The UI pass uses React Bits, Magic UI, and Motion. @hum2a/playground specimens on the marketing pages stay in sandboxed iframes."
       ],
       "sync": {
         "observed": {
@@ -4343,7 +4360,7 @@
         "library"
       ],
       "dateAdded": "2026-10-20",
-      "dateUpdated": "2026-12-08",
+      "dateUpdated": "2026-12-24",
       "embeddable": true,
       "liveUrl": "https://stockfish.humza.website/",
       "repoUrl": "https://github.com/Hum2a/Stockfish",
@@ -4463,7 +4480,10 @@
           },
           "error": null
         }
-      }
+      },
+      "highlights": [
+        "Share cards, canonical URLs, a web manifest and a report-only CSP, plus a GitHub Actions workflow that applies the Neon schema."
+      ]
     },
     {
       "id": "free-parking-finder",
@@ -4759,7 +4779,8 @@
         "npm",
         "Vitest",
         "tsup",
-        "Pokémon Showdown"
+        "Pokémon Showdown",
+        "Cloudflare Workers"
       ],
       "visible": true,
       "featured": false,
@@ -4769,7 +4790,7 @@
         "website"
       ],
       "dateAdded": "2026-12-08",
-      "dateUpdated": "2026-12-08",
+      "dateUpdated": "2026-12-24",
       "embeddable": false,
       "liveUrl": "https://pokemonjs.humza.website",
       "repoUrl": "https://github.com/Hum2a/pokemon.js",
@@ -4891,7 +4912,12 @@
           },
           "error": null
         }
-      }
+      },
+      "highlights": [
+        "Live online PvP battles on Cloudflare Workers, with spectating, chat, a battle timer and keyboard shortcuts.",
+        "A Showdown-style teambuilder on the docs site, chiptune battle music, and a persistent battle-animations option.",
+        "Releases now go out through npm trusted publishing, with exhaustive multiplayer battle tests in CI."
+      ]
     },
     {
       "id": "take-your-day",
@@ -4920,12 +4946,13 @@
         "website"
       ],
       "dateAdded": "2026-12-11",
-      "dateUpdated": "2026-12-11",
+      "dateUpdated": "2026-12-15",
       "embeddable": false,
       "liveUrl": "https://take-your-day.humza.website",
       "repoUrl": "https://github.com/Hum2a/take-your-day",
       "status": "live",
       "highlights": [
+        "The app was split into per-tab modules, gained a Playwright end-to-end smoke suite, and ships baseline security headers.",
         "One Worker, take-your-day-api, serves the app and /api at https://take-your-day.humza.website. /api/health reports database neon, magic-link sign-in, and Google.",
         "Signed out, the app stays on this device and says \"Local only, not saved to an account.\"",
         "A 9–5 life stage renames the three slots to Before work, Work + lunch, and After work. Persona 5, 3, and 4 themes each have their own sound pack.",
@@ -5078,16 +5105,16 @@
         "website"
       ],
       "dateAdded": "2026-12-11",
-      "dateUpdated": "2026-12-11",
+      "dateUpdated": "2026-12-14",
       "embeddable": false,
-      "liveUrl": "https://herald-docs.pages.dev",
+      "liveUrl": "https://heraldjs.humza-butt.space",
       "repoUrl": "https://github.com/Hum2a/herald-npm",
       "npm": "@techystuff/herald-core",
       "status": "live",
       "highlights": [
+        "The docs moved to https://heraldjs.humza-butt.space, with metadata, robots.txt and a sitemap.",
         "@techystuff/herald-core 0.1.0, @techystuff/herald-adapter-json 0.1.0, @techystuff/herald-adapter-github 0.1.0, and @techystuff/herald-adapter-rss 0.1.0 were published on 10 Dec 2026.",
-        "@techystuff/herald-react is still 0.0.6 from June 2026. @techystuff/herald-vue, @techystuff/herald-svelte, and @techystuff/herald-adapter-atom are not on the registry.",
-        "The docs site https://herald-docs.pages.dev is live. Its changelog widget loads /releases/0.1.0.json. heraldjs.dev does not resolve."
+        "@techystuff/herald-react is still 0.0.6 from June 2026. @techystuff/herald-vue, @techystuff/herald-svelte, and @techystuff/herald-adapter-atom are not on the registry."
       ],
       "caseStudy": {
         "claim": "A zero-dependency core for What's New boards, with docs that render their own release notes through Herald.",
@@ -5211,7 +5238,8 @@
         "Keyboard Controls",
         "Low Poly",
         "Cosy Game",
-        "GitHub Actions"
+        "GitHub Actions",
+        "Steam"
       ],
       "visible": true,
       "featured": false,
@@ -5221,16 +5249,18 @@
         "website"
       ],
       "dateAdded": "2026-12-12",
-      "dateUpdated": "2026-12-12",
+      "dateUpdated": "2026-12-25",
       "embeddable": false,
       "liveUrl": "https://postmark.humza.website",
       "repoUrl": "https://github.com/Hum2a/postmark-valley",
       "status": "live",
       "highlights": [
+        "Steam prep is under way: beta-only SteamPipe upload workflow, Linux and Steam Deck launch options, Auto-Cloud saves and a release-candidate runbook.",
+        "Performance pass: precomputed title music, batched village meshes, and the web build no longer redraws the sky, lamps and HUD text every frame.",
+        "A headless riding soak test checks memory over a two-hour run, and exported Linux builds are verified in CI.",
         "Work in progress. Development started on 10 December 2026, and the web build at https://postmark.humza.website is an early version.",
         "Daily rounds: pick up the parcels at the post office, ride to the cottages, deliver, and come back for the day summary.",
-        "Seasons turn every three days. In spring the low riverside path floods, and in winter the pond freezes into a shortcut and the hill turns icy.",
-        "The web build runs in a desktop browser with keyboard controls; there are no touch controls yet. Saves live in the browser's IndexedDB and survive a page reload."
+        "Seasons turn every three days. In spring the low riverside path floods, and in winter the pond freezes into a shortcut and the hill turns icy."
       ],
       "caseStudy": {
         "claim": "A cosy, low-poly 3D postman game where you ride a bike around a valley and the seasons change your routes. Early and in active development.",
@@ -5608,16 +5638,18 @@
         "website"
       ],
       "dateAdded": "2026-12-13",
-      "dateUpdated": "2026-12-13",
+      "dateUpdated": "2026-12-25",
       "embeddable": false,
       "liveUrl": "https://one-more.humza.website",
       "repoUrl": "https://github.com/Hum2a/one-more",
       "status": "live",
       "highlights": [
+        "Multiplayer foundations: private lobbies and matchmaking, a spectator viewer, deterministic replays, and a ranked profile with a gated leaderboard.",
+        "A raid mode board with server-checked commands, plus moderation and reporting tools behind role gates.",
+        "Accessibility, input, scene and performance work consolidated across every game mode.",
         "Live on the Cloudflare Worker one-more at https://one-more.humza.website.",
         "Quick Battle, Wave Mode, and boss fights (The Reaper, Alice); pick any four of eight Phantom Thieves.",
-        "Official art is not stored in the repository. With P5_ASSETS_KEY, predev/prebuild pulls a curated 26-asset set via @hum2a/persona5-assets into gitignored public/p5/; without the key the original SVG sprites remain.",
-        "Every sound is synthesized with WebAudio — no Atlus music or SFX."
+        "Official art is not stored in the repository. With P5_ASSETS_KEY, predev/prebuild pulls a curated 26-asset set via @hum2a/persona5-assets into gitignored public/p5/; without the key the original SVG sprites remain."
       ],
       "caseStudy": {
         "claim": "A phone-first Persona-style battle simulator with a pure TypeScript engine, original SVG presentation, and optional licensed art at deploy time.",
@@ -5720,7 +5752,8 @@
         "MediaRecorder",
         "Cloudflare Workers",
         "Vitest",
-        "MIDI"
+        "MIDI",
+        "MCP"
       ],
       "visible": true,
       "featured": false,
@@ -5729,16 +5762,18 @@
         "website"
       ],
       "dateAdded": "2026-12-13",
-      "dateUpdated": "2026-12-13",
+      "dateUpdated": "2026-12-27",
       "embeddable": false,
       "liveUrl": "https://bounce.humza.website",
       "repoUrl": "https://github.com/Hum2a/bounce-reel",
       "status": "live",
       "highlights": [
+        "Now 15 overhauled styles on a shared polish layer, plus 67 new deterministic reel formats.",
+        "Audio grew a multitrack model, MIDI v2, a synth library, sound effects, instruments, panning and mastering, and exports run at a true 60fps in MP4.",
+        "Built for automation: a headless export CLI, JSON job specs and batch export, a seed scorer and QA gate, captions, and a live Bounce MCP server.",
+        "Editor upgrades include 4K presets, trim with ETA, undo and redo, and share links; a Christmas pack added three carols.",
         "Live on the Cloudflare Worker bounce-reel at https://bounce.humza.website.",
-        "Styles: Classic, Ring Escape, Grow, and Gravity Flip — deterministic from a seed on a fixed simulation clock.",
-        "Built-in public-domain tunes plus in-browser MIDI upload via @tonejs/midi; melody track flattened to the top note of each chord.",
-        "Export records canvas + audio with MediaRecorder at 1080×1920 (preview is 540×960)."
+        "Styles: Classic, Ring Escape, Grow, and Gravity Flip — deterministic from a seed on a fixed simulation clock."
       ],
       "caseStudy": {
         "claim": "A 9:16 bouncing-ball melody reel where every wall impact plays the next note, then exports a vertical video ready to post.",
@@ -5846,6 +5881,89 @@
           "npm": null,
           "error": null
         }
+      }
+    },
+    {
+      "id": "kart-party",
+      "name": "Kart Party",
+      "description": "An original, zero-asset browser kart racer: drift, slipstream and throw items across eight tracks, solo against CPU rivals or online with up to eight players.",
+      "logo": "KartParty.svg",
+      "gradient": "linear-gradient(135deg, #111827 0%, #7c2d12 50%, #ff5a36 100%)",
+      "route": "/kart-party",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Three.js",
+        "Web Audio",
+        "Cloudflare Workers",
+        "Durable Objects",
+        "Vitest",
+        "Playwright"
+      ],
+      "visible": true,
+      "featured": false,
+      "priority": 2,
+      "categories": [
+        "website"
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-25",
+      "embeddable": false,
+      "liveUrl": "https://kart.humza.website",
+      "repoUrl": "https://github.com/Hum2a/kart-party",
+      "status": "live",
+      "highlights": [
+        "Live at https://kart.humza.website, with Quick practice, solo races, Grand Prix cups, ghost time trials and a Driving school.",
+        "Race friends by sharing a four-letter room code; rooms run on Cloudflare Durable Objects for up to eight racers.",
+        "Every track, kart, helmet, spark and engine sound is generated in code, and the 3D stage only loads when a race starts.",
+        "Works on phones with touch pedals and a thumb pad or steering slider, and with keyboards and gamepads."
+      ],
+      "caseStudy": {
+        "claim": "A full kart racer that runs in the browser with no downloaded art or audio, solo or online with friends.",
+        "role": "Sole engineer: driving physics, track generation, netcode, audio synthesis, testing and deploy.",
+        "timeline": "November to December 2026 · live at kart.humza.website",
+        "metrics": [
+          {
+            "value": "8",
+            "label": "original tracks"
+          },
+          {
+            "value": "8",
+            "label": "racers per online room"
+          },
+          {
+            "value": "0",
+            "label": "downloaded art or audio assets"
+          }
+        ],
+        "problem": "Browser racers usually mean heavy downloads or no multiplayer. The goal was something you can open on a phone or laptop, share a code, and race friends in seconds.",
+        "sections": [
+          {
+            "title": "Built from code, not assets",
+            "body": "Track ribbons, kart chassis, driver helmets, particles and the engine synth are all generated at runtime. The home screen stays light because Three.js is lazy-loaded only when a race begins, and a Data Saver mode keeps the lobby engine lazy too.",
+            "image": "/images/KartParty/hero.png",
+            "imageAlt": "Generated portfolio card for Kart Party with a kart-on-track motif."
+          },
+          {
+            "title": "Online rooms",
+            "body": "Each room is a Cloudflare Durable Object holding up to eight racers, with room-creation rate limits documented against the free plan. Determinism, protocol fuzz and CPU sweep tests, a load test for 50 rooms of 8 bots, mobile touch tests and visual regression baselines keep it stable, and every deploy runs a post-deploy smoke check.",
+            "image": "/images/KartParty/detail.png",
+            "imageAlt": "Generated portfolio card describing Kart Party online rooms."
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Generate every asset in code",
+            "why": "No downloads means the game opens fast on phones and the repo stays free of licensed art.",
+            "tradeoff": "Visuals are stylised rather than detailed, and every model and sound has to be authored as code."
+          },
+          {
+            "choice": "One Durable Object per room",
+            "why": "Each room gets a single authoritative place to run the race without a separate game server.",
+            "tradeoff": "Rooms are capped at eight racers and creation is rate limited to stay inside the free plan."
+          }
+        ],
+        "outcome": "Kart Party is live at https://kart.humza.website. Source is https://github.com/Hum2a/kart-party. Vitest and Playwright cover determinism, the network protocol, solo journeys, settings and mobile touch controls."
       }
     }
   ]
