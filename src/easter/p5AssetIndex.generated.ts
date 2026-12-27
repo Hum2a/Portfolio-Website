@@ -17,20 +17,20 @@ export type P5ArtSlot =
   | 'egg.oracleAllOut'
 
 export const P5_ART_INDEX: Record<P5ArtSlot, string | null> = {
-  'ui.ptLogo': null,
-  'ui.p5Logo': null,
-  'ui.groupKeyArt': null,
-  'egg.jokerPortrait': null,
-  'egg.jokerAllOut': null,
-  'egg.jokerFinish': null,
-  'egg.arsene': null,
-  'egg.skullAllOut': null,
-  'egg.pantherAllOut': null,
-  'egg.monaAllOut': null,
-  'egg.foxAllOut': null,
-  'egg.queenAllOut': null,
-  'egg.noirAllOut': null,
-  'egg.oracleAllOut': null,
+  'ui.ptLogo': '/p5/opt/ui-ptLogo.webp',
+  'ui.p5Logo': '/p5/opt/ui-p5Logo.webp',
+  'ui.groupKeyArt': '/p5/opt/ui-groupKeyArt.webp',
+  'egg.jokerPortrait': '/p5/opt/egg-jokerPortrait.webp',
+  'egg.jokerAllOut': '/p5/opt/egg-jokerAllOut.webp',
+  'egg.jokerFinish': '/p5/opt/egg-jokerFinish.webp',
+  'egg.arsene': '/p5/opt/egg-arsene.webp',
+  'egg.skullAllOut': '/p5/opt/egg-skullAllOut.webp',
+  'egg.pantherAllOut': '/p5/opt/egg-pantherAllOut.webp',
+  'egg.monaAllOut': '/p5/opt/egg-monaAllOut.webp',
+  'egg.foxAllOut': '/p5/opt/egg-foxAllOut.webp',
+  'egg.queenAllOut': '/p5/opt/egg-queenAllOut.webp',
+  'egg.noirAllOut': '/p5/opt/egg-noirAllOut.webp',
+  'egg.oracleAllOut': '/p5/opt/egg-oracleAllOut.webp',
 }
 
 export const P5_ART_AVAILABLE = Object.values(P5_ART_INDEX).some((path) => path != null)

@@ -64,6 +64,13 @@ const CARDS = [
     accent: '#fbbf24',
     title: 'Bounce Reel',
   },
+  {
+    id: 'kart-party',
+    folder: 'KartParty',
+    logo: 'KartParty.svg',
+    accent: '#ff5a36',
+    title: 'Kart Party',
+  },
 ];
 
 function escapeXml(value) {

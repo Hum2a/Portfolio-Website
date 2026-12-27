@@ -1394,6 +1394,24 @@
     "height": 1009,
     "dominantColor": "#181818"
   },
+  "/images/KartParty/detail.png": {
+    "src": "/images/KartParty/detail.png",
+    "webp": "/images/KartParty/detail.webp",
+    "avif": "/images/KartParty/detail.avif",
+    "blur": "/images/_blur/KartParty/detail.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#181828"
+  },
+  "/images/KartParty/hero.png": {
+    "src": "/images/KartParty/hero.png",
+    "webp": "/images/KartParty/hero.webp",
+    "avif": "/images/KartParty/hero.avif",
+    "blur": "/images/_blur/KartParty/hero.blur.webp",
+    "width": 1200,
+    "height": 675,
+    "dominantColor": "#181828"
+  },
   "/images/Liberal Democrats/AboutUs.png": {
     "src": "/images/Liberal Democrats/AboutUs.png",
     "webp": "/images/Liberal Democrats/AboutUs.webp",
