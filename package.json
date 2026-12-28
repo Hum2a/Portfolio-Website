@@ -91,7 +91,7 @@
     "@hum2a/persona5-assets": "^2.0.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.0.0",
     "ajv": "^8.20.0",
