@@ -104,7 +104,7 @@
     "lighthouse": "^12.8.2",
     "playwright": "^1.65.2",
     "rollup-plugin-visualizer": "^7.3.0",
-    "sharp": "^0.35.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.65.0",
