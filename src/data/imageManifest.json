@@ -429,7 +429,7 @@
     "blur": "/images/_blur/BiasLens/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#181818"
+    "dominantColor": "#f8f8f8"
   },
   "/images/BiasLens/hero.png": {
     "src": "/images/BiasLens/hero.png",
@@ -438,7 +438,7 @@
     "blur": "/images/_blur/BiasLens/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#181818"
+    "dominantColor": "#f8f8f8"
   },
   "/images/BiasLens/Homepage 1.png": {
     "src": "/images/BiasLens/Homepage 1.png",
@@ -1403,14 +1403,23 @@
     "height": 675,
     "dominantColor": "#181828"
   },
+  "/images/KartParty/hero-mobile.png": {
+    "src": "/images/KartParty/hero-mobile.png",
+    "webp": "/images/KartParty/hero-mobile.webp",
+    "avif": "/images/KartParty/hero-mobile.avif",
+    "blur": "/images/_blur/KartParty/hero-mobile.blur.webp",
+    "width": 780,
+    "height": 1688,
+    "dominantColor": "#081828"
+  },
   "/images/KartParty/hero.png": {
     "src": "/images/KartParty/hero.png",
     "webp": "/images/KartParty/hero.webp",
     "avif": "/images/KartParty/hero.avif",
     "blur": "/images/_blur/KartParty/hero.blur.webp",
-    "width": 1200,
-    "height": 675,
-    "dominantColor": "#181828"
+    "width": 1280,
+    "height": 720,
+    "dominantColor": "#081828"
   },
   "/images/Liberal Democrats/AboutUs.png": {
     "src": "/images/Liberal Democrats/AboutUs.png",
@@ -2256,7 +2265,7 @@
     "blur": "/images/_blur/PlaygroundPersona/hero-mobile.blur.webp",
     "width": 780,
     "height": 1688,
-    "dominantColor": "#180808"
+    "dominantColor": "#e8e8d8"
   },
   "/images/PlaygroundPersona/hero.png": {
     "src": "/images/PlaygroundPersona/hero.png",
@@ -2265,7 +2274,7 @@
     "blur": "/images/_blur/PlaygroundPersona/hero.blur.webp",
     "width": 1280,
     "height": 720,
-    "dominantColor": "#181818"
+    "dominantColor": "#887878"
   },
   "/images/PngToSvg/hero-mobile.png": {
     "src": "/images/PngToSvg/hero-mobile.png",
